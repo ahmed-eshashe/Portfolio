@@ -1,0 +1,31 @@
+Removed Pin From Net: NetName=+3.3V Pin=C2.2mF-+
+Remove Pin from Net: Failed to remove Pin
+Remove Pin from Net: Failed to remove Pin
+Removed Pin From Net: NetName=GND Pin=C2.2mF--
+Remove Pin from Net: Failed to remove Pin
+Remove Pin from Net: Failed to remove Pin
+Added Component: Designator=C3(MY_E2.5-6mm)
+Add component (AddParameter): Name = "ASiD Part Number"; Value = "C-AS"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "2200u"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Volte"; Value = "25v"; VariantName = "[No Variations]"
+Added Component: Designator=C4(MY_E2.5-6mm)
+Add component (AddParameter): Name = "ASiD Part Number"; Value = "C-AS"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "2200u"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Volte"; Value = "25v"; VariantName = "[No Variations]"
+Added Component: Designator=C5(MY_E2.5-6mm)
+Add component (AddParameter): Name = "ASiD Part Number"; Value = "C-AS"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "2200u"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Volte"; Value = "25v"; VariantName = "[No Variations]"
+Added Pin To Net: NetName=+12 Pin=C3-+
+Added Pin To Net: NetName=GND Pin=C3--
+Added Pin To Net: NetName=+3.3V Pin=C4-+
+Added Pin To Net: NetName=GND Pin=C4--
+Added Pin To Net: NetName=+5 Pin=C5-+
+Added Pin To Net: NetName=GND Pin=C5--
+Added Member To Class: ClassName=LVS1_SCH_SAMEH Member=Component C3
+Added Member To Class: ClassName=LVS1_SCH_SAMEH Member=Component C4
+Added Member To Class: ClassName=LVS1_SCH_SAMEH Member=Component C5 2200u
+Added Member To Class: ClassName=LVS1_SCH_SAMEH Member=Component J? 1935174
+Added Member To Class: ClassName=LVS1_SCH_SAMEH Member=Component P? Header 7
+Added Member To Class: ClassName=LVS1_SCH_SAMEH Member=Component U? PC817X3NSZ9F
+Added Room: Name=LVS1_SCH_SAMEH

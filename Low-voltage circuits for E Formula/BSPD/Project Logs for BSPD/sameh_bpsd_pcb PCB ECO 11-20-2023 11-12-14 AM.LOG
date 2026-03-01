@@ -1,0 +1,84 @@
+Add Component: Footprint Not Found MY_E2.5-5mm
+Add Component: Footprint Not Found MY_TRIM3296W
+Add Component: Footprint Not Found 691214110003
+Add Component: Footprint Not Found My_DO41
+Add Component: Footprint Not Found MY_LED5MM
+Add Component: Footprint Not Found My_DO41
+Added Component: Designator=D?(DO-41)
+Add component (AddParameter): Name = "Code_JEDEC"; Value = "DO-204-AL"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1Description"; Value = "Manufacturer Link"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1URL"; Value = "http://www.fairchildsemi.com/"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink2Description"; Value = "Datasheet"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink2URL"; Value = "http://www.fairchildsemi.com/ds/1N%2F1N4001.pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "DatasheetVersion"; Value = "1998"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LatestRevisionDate"; Value = "17-Jul-2002"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LatestRevisionNote"; Value = "Re-released for DXP Platform."; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PackageDescription"; Value = "Diode, Axial; Body 5.2 x 2.7 mm (LxDia. max), Lead Dia. 0.86 mm (max)"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PackageReference"; Value = "DO-41"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PackageVersion"; Value = "Aug-1999"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Published"; Value = "8-Jun-2000"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Publisher"; Value = "Altium Limited"; VariantName = "[No Variations]"
+Add Component: Footprint Not Found 691111710002
+Add Component: Footprint Not Found 691214110003
+Add Component: Footprint Not Found MY_TRIM3296W
+Add Component: Footprint Not Found 691214110003
+Add Component: Footprint Not Found MY_(0.25w)_0207_10
+Add Component: Footprint Not Found MY_(0.25w)_0207_10
+Add Component: Footprint Not Found MY_(0.25w)_0207_10
+Add Component: Footprint Not Found My_rel
+Add Component: Footprint Not Found MY_TO220V_heatsink
+Add Pin To Net: Unknown Pin: Pin C1-+
+Add Pin To Net: Unknown Pin: Pin C1--
+Add Pin To Net: Unknown Pin: Pin CURRENT POT-1
+Add Pin To Net: Unknown Pin: Pin CURRENT POT-2
+Add Pin To Net: Unknown Pin: Pin CURRENT POT-3
+Add Pin To Net: Unknown Pin: Pin CURRENT SENSOR-1
+Add Pin To Net: Unknown Pin: Pin CURRENT SENSOR-2
+Add Pin To Net: Unknown Pin: Pin CURRENT SENSOR-3
+Add Pin To Net: Unknown Pin: Pin D1-A
+Add Pin To Net: Unknown Pin: Pin D1-K
+Add Pin To Net: Unknown Pin: Pin D2-A
+Add Pin To Net: Unknown Pin: Pin D2-K
+Add Pin To Net: Unknown Pin: Pin D4-A
+Add Pin To Net: Unknown Pin: Pin D4-K
+Add Pin To Net: Unknown Pin: Pin J1-1
+Add Pin To Net: Unknown Pin: Pin J1-2
+Add Pin To Net: Unknown Pin: Pin J2-1
+Add Pin To Net: Unknown Pin: Pin J2-2
+Add Pin To Net: Unknown Pin: Pin J2-3
+Add Pin To Net: Unknown Pin: Pin P POT-1
+Add Pin To Net: Unknown Pin: Pin P POT-2
+Add Pin To Net: Unknown Pin: Pin P POT-3
+Add Pin To Net: Unknown Pin: Pin P SENSOR-1
+Add Pin To Net: Unknown Pin: Pin P SENSOR-2
+Add Pin To Net: Unknown Pin: Pin P SENSOR-3
+Add Pin To Net: Unknown Pin: Pin R1-1
+Add Pin To Net: Unknown Pin: Pin R1-2
+Add Pin To Net: Unknown Pin: Pin R2-1
+Add Pin To Net: Unknown Pin: Pin R2-2
+Add Pin To Net: Unknown Pin: Pin R3-1
+Add Pin To Net: Unknown Pin: Pin R3-2
+Add Pin To Net: Unknown Pin: Pin RL1-1
+Add Pin To Net: Unknown Pin: Pin RL1-2
+Add Pin To Net: Unknown Pin: Pin RL1-3
+Add Pin To Net: Unknown Pin: Pin RL1-4
+Add Pin To Net: Unknown Pin: Pin RL1-5
+Add Pin To Net: Unknown Pin: Pin U3-1
+Add Pin To Net: Unknown Pin: Pin U3-2
+Add Pin To Net: Unknown Pin: Pin U3-3
+Add Class Member: Failed to add class member : Component C1 1u
+Add Class Member: Failed to add class member : Component CURRENT POT 100K
+Add Class Member: Failed to add class member : Component CURRENT SENSOR TBLOCK-I3
+Add Class Member: Failed to add class member : Component D1 1N4007
+Add Class Member: Failed to add class member : Component D2 LED
+Add Class Member: Failed to add class member : Component D4 1N4007
+Added Member To Class: ClassName=BSPD_task Member=Component D? Diode 1N4007
+Add Class Member: Failed to add class member : Component J1 POWER 12V
+Add Class Member: Failed to add class member : Component J2 BSPD SDC RELAY
+Add Class Member: Failed to add class member : Component P POT 100K
+Add Class Member: Failed to add class member : Component P SENSOR TBLOCK-I3
+Add Class Member: Failed to add class member : Component R1 10K
+Add Class Member: Failed to add class member : Component R2 220
+Add Class Member: Failed to add class member : Component R3 220
+Add Class Member: Failed to add class member : Component RL1 TEXTELL-KBE-12V
+Add Class Member: Failed to add class member : Component U3 7805

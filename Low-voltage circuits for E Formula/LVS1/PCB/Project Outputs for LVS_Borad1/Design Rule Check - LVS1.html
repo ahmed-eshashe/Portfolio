@@ -1,0 +1,704 @@
+<html>
+<head>
+<META http-equiv="Content-Type" content="text/html">
+<style type="text/css">
+		h1, h2, h3, h4, h5, h6 {
+			font-family : segoe ui;
+			color : black;
+			background-color : #EDE7D9;
+			padding: 0.3em;
+		}
+
+		h1 {
+			font-size: 1.2em;
+		}		
+
+		h2 {
+			font-size: 1.2em;
+		}
+
+		body {
+			font-family : segoe ui;
+		}
+
+		td, th {
+			padding: 0.5em;
+			text-align : left;
+			width: 10em;
+		}
+		th {
+			background-color : #EEEEEE;
+
+		}
+		th.column1, td.column1 {
+			text-align: left;
+			width : auto;
+		}
+		table {
+			width : 100%;
+			font-size: 0.9em;
+		}
+
+		.DRC_summary_header {
+			padding-bottom : 0.1em;
+			border : 0px solid black;
+			width: 100%;
+			align: left;
+		}
+
+		.DRC_summary_header_col1,
+		.DRC_summary_header_col2, 
+		.DRC_summary_header_col3 {
+			color : black;
+			font-size:100%;
+			padding : 0em;
+			padding-top : 0.2em;
+			padding-bottom 0.2em;
+			border : 0px solid black;
+			vertical-align: top;
+			text-align: left;
+		}
+
+		.DRC_summary_header_col1 {
+			font-weight: bold;
+			width: 8em;
+		}
+
+		.DRC_summary_header_col2 {
+			width: 0.1em;
+		
+		}
+
+		.DRC_summary_header_col3 {
+			width : auto;
+		}
+
+		.header_holder {
+		    Width = 100%;
+		    border = 0px solid green;
+		    padding = 0;
+		}
+
+
+		.front_matter, .front_matter_column1, .front_matter_column2, .front_matter_column3
+		{
+			left : 0;
+			top : 0;
+			padding: 0em;
+			padding-top : 0.1em;
+			border : 0px solid black;
+			width : 100%;
+			vertical-align: top;
+			text-align: left;
+		}
+
+		.front_matter_column1 {
+			width : 8em;
+			font-weight: bold;
+		}
+
+		.front_matter_column2 {
+			width: 0.1em;
+		}
+
+		.front_matter_column3 {
+			width : auto;
+		}
+
+		.total_column1, .total_column {
+			font-weight : bold;
+		}
+		.total_column1 {
+			text-align : left;
+		}
+		.warning, .error {
+			color : red;
+			font-weight : bold;
+		}
+		tr.onmouseout_odd {
+			background-color : #white;
+		}
+		tr.onmouseout_even { 
+			background-color : #FAFAFA;
+		}
+		tr.onmouseover_odd, tr.onmouseover_even { 
+			background-color : #EEEEEE;
+		} 
+		a:link, a:visited, .q a:link,.q a:active,.q {
+			color: #21489e; 
+		}
+		a:link.callback, a:visited.callback { 
+			color: #21489e;
+		}
+		a:link.customize, a:visited.customize {
+			color: #C0C0C0;
+			position: absolute; 
+			right: 10px;
+		}	
+		p.contents_level1 {
+			font-weight : bold;
+			font-size : 110%;
+			margin : 0.5em;
+		}
+		p.contents_level2 {
+			position : relative;
+			left : 20px;
+			margin : 0.5em;
+		}
+	</style><script type="text/javascript">
+		function coordToMils(coord) {
+			var number = coord / 10000;
+			
+			if (number != number.toFixed(3))
+				number = number.toFixed(3);
+
+			return number + 'mil'
+		}
+
+		function coordToMM(coord) {
+			var number = 0.0254 * coord / 10000;
+			
+			if (number != number.toFixed(4))
+				number = number.toFixed(4);
+			
+			return number + 'mm'
+		}
+	
+		function convertCoord(coordNode, units) {
+			for (var i = 0; i < coordNode.childNodes.length; i++) {
+				coordNode.removeChild(coordNode.childNodes[i]);
+			}
+
+			var coord = coordNode.getAttribute('value');
+			if (coord != null) {
+				if (units == 'mm') {
+					textNode = document.createTextNode(coordToMM(coord));
+					coordNode.appendChild(textNode);
+				} else if (units == 'mil') {
+					textNode = document.createTextNode(coordToMils(coord));		
+					coordNode.appendChild(textNode);	
+				}
+			}
+		}
+	
+		function convertUnits(unitNode, units) {
+			for (var i = 0; i < unitNode.childNodes.length; i++) {
+				unitNode.removeChild(unitNode.childNodes[i]);		
+			}
+		
+			textNode = document.createTextNode(units); 
+			unitNode.appendChild(textNode);
+		}
+	
+		function changeUnits(radio_input, units) {
+			if (radio_input.checked) {
+			
+				var elements = document.getElementsByName('coordinate');
+				if (elements) {
+					for (var i = 0; i < elements.length; i++) {
+						convertCoord(elements[i], units);
+					}
+				}
+	
+				var elements = document.getElementsByName('units');
+				if (elements) {
+					for (var i = 0; i < elements.length; i++) {
+						convertUnits(elements[i], units);
+					}
+				}
+			}
+		}
+	</script><title>Design Rule Verification Report</title>
+</head>
+<body onload=""><img ALT="Altium" src="
+			file://D:\altium\shared documents\Templates\AD_logo.png
+		"><h1>Design Rule Verification Report</h1>
+<table class="header_holder">
+<td class="column1">
+<table class="front_matter">
+<tr class="front_matter">
+<td class="front_matter_column1">Date:</td>
+<td class="front_matter_column2"></td>
+<td class="front_matter_column3">26/06/2022</td>
+</tr>
+<tr class="front_matter">
+<td class="front_matter_column1">Time:</td>
+<td class="front_matter_column2"></td>
+<td class="front_matter_column3">20:41:04</td>
+</tr>
+<tr class="front_matter">
+<td class="front_matter_column1">Elapsed Time:</td>
+<td class="front_matter_column2"></td>
+<td class="front_matter_column3">00:00:01</td>
+</tr>
+<tr class="front_matter">
+<td class="front_matter_column1">Filename:</td>
+<td class="front_matter_column2"></td>
+<td class="front_matter_column3"><a href="file:///F:\aloshka\F1 files\2022\2021 modified designs\LVS_Board1\LVS_Borad1\LVS1.PcbDoc" class="file"><acronym title="F:\aloshka\F1 files\2022\2021 modified designs\LVS_Board1\LVS_Borad1\LVS1.PcbDoc">F:\aloshka\F1 files\2022\2021 modified designs\LVS_Board1\LVS_Borad1\LVS1.PcbDoc</acronym></a></td>
+</tr>
+</table>
+</td>
+<td class="column2">
+<table class="DRC_summary_header">
+<tr>
+<td class="DRC_summary_header_col1">Warnings:</td>
+<td class="DRC_summary_header_col2"></td>
+<td class="DRC_summary_header_col3">0</td></tr>
+<tr>
+<td class="DRC_summary_header_col1">Rule Violations:</td>
+<td class="DRC_summary_header_col2"></td>
+<td class="DRC_summary_header_col3" style="color : red">124</td></tr>
+</table>
+</td>
+</table><a name="ID3FOERPFT0WICMTF02BFUO2WETG2K23MQ2BPG4XM0UC5LJMKUVHAP"><h2>Summary</h2></a><table>
+<tr>
+<th class="column1">Warnings</th>
+<th class="column2">Count</th>
+</tr>
+<tr>
+<td style="font-weight : bold; text-align : right" class="column1">Total</td>
+<td style="font-weight : bold" class="column2">0</td>
+</tr>
+</table><br><table>
+<tr>
+<th class="column1">Rule Violations</th>
+<th class="column2">Count</th>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="#IDVXLZL14GBSPCPNEGOMRTGTUVPMQU5LB4HNON0AGLSV0EUUW50FTO">Clearance Constraint (Gap=1mm) (All),(All)</a></td>
+<td class="column2">0</td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="#IDWOCSDZO34OUOKHWLQBLI5VHDGP5KRV5OCR4KJSAECCYA3LYSF4N">Short-Circuit Constraint (Allowed=No) (All),(All)</a></td>
+<td class="column2">0</td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="#IDAXJEYNGXJ0GOLWXL4KTJFNWSLFMB4JCQGPDVVOIZY3YFVSM01STO">Un-Routed Net Constraint ( (All) )</a></td>
+<td class="column2">0</td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="#IDC53RLVWZJF3GJQ53CLJXKOGXVNJOAQGFJ22BNBBYAJNOOET0KFFM">Modified Polygon (Allow modified: No), (Allow shelved: No)</a></td>
+<td class="column2">0</td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="#IDS3VG5LUH3OY0N0CY2523TY33GOBMIJXLRLMEDISAT5SWCNIELQD">Width Constraint (Min=1mm) (Max=2mm) (Preferred=1mm) (All)</a></td>
+<td class="column2">0</td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="#ID41CWZIL1GPJYJCV5D2NYWBH3QBPEDIMVZQMFPXDSHKXZNDFSHK1M">Power Plane Connect Rule(Relief Connect )(Expansion=0.508mm) (Conductor Width=0.254mm) (Air Gap=0.254mm) (Entries=4) (All)</a></td>
+<td class="column2">0</td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="#IDXUCI2VD3YGJSDSDWJG0WPIZ5JVADPVO453JGLJ5WZIILNBBNY2E">Hole Size Constraint (Min=0.025mm) (Max=2.54mm) (All)</a></td>
+<td class="column2">0</td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="#IDAJUJ0WYFPMTNPHGKNMFGES1JBNF5JHZ35UWFVGK0XYESYJJPHHI">Hole To Hole Clearance (Gap=0.254mm) (All),(All)</a></td>
+<td class="column2">0</td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="#IDEDHH33ADY51JKRP4QRY4OY2ATPJ3XK4SJUIRW5NRV0MKJKTVD0AB">Minimum Solder Mask Sliver (Gap=0.254mm) (All),(All)</a></td>
+<td class="column2">0</td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="#IDV24CJCW0PJFYPE3LLCNNLYBUSC2ADEKDET02CJPDZNGQPDJIZEEF">Silk To Solder Mask (Clearance=0.254mm) (IsPad),(All)</a></td>
+<td class="column2">123</td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="#IDOEAHHJCIRFSDNDJO3D0P5QT3YLROYSHFG4JY22DWQRNAEHE3MXOK">Silk to Silk (Clearance=0.254mm) (All),(All)</a></td>
+<td class="column2">1</td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="#IDUC4UWRSN0PQUD23LITRY1MIE0CUBJEUQYRKCLAN0Z44DD225GGHM">Net Antennae (Tolerance=0mm) (All)</a></td>
+<td class="column2">0</td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="#IDDBVSYMBTZDFIIASI42CIN5YVXKMDNBRDFE5ASWEXEDKG5TONN4KE">Height Constraint (Min=0mm) (Max=25.4mm) (Prefered=12.7mm) (All)</a></td>
+<td class="column2">0</td>
+</tr>
+<tr>
+<td style="font-weight : bold; text-align : right" class="column1">Total</td>
+<td style="font-weight : bold" class="column2">124</td>
+</tr>
+</table><br><a name="IDV24CJCW0PJFYPE3LLCNNLYBUSC2ADEKDET02CJPDZNGQPDJIZEEF"><table>
+<tr>
+<th style="text-align : left" colspan="1" class="rule">Silk To Solder Mask (Clearance=0.254mm) (IsPad),(All)</th>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=F:\aloshka\F1 files\2022\2021 modified designs\LVS_Board1\LVS_Borad1\LVS1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3976.126mil|Location2.X=3987.376mil|Location1.Y=4953.913mil|Location2.Y=4965.163mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=F:\aloshka\F1 files\2022\2021 modified designs\LVS_Board1\LVS_Borad1\LVS1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3976.126mil|Location2.X=3987.376mil|Location1.Y=4953.913mil|Location2.Y=4965.163mil|Absolute=True">Silk To Solder Mask Clearance Constraint: (0.182mm &lt; 0.254mm) Between Arc (102.362mm,125.222mm) on Top Overlay And Pad LED10-A(101.092mm,125.222mm) on Multi-Layer [Top Overlay] to [Top Solder] clearance [0.182mm]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=F:\aloshka\F1 files\2022\2021 modified designs\LVS_Board1\LVS_Borad1\LVS1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3976.459mil|Location2.X=3987.709mil|Location1.Y=4894.423mil|Location2.Y=4905.673mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=F:\aloshka\F1 files\2022\2021 modified designs\LVS_Board1\LVS_Borad1\LVS1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3976.459mil|Location2.X=3987.709mil|Location1.Y=4894.423mil|Location2.Y=4905.673mil|Absolute=True">Silk To Solder Mask Clearance Constraint: (0.204mm &lt; 0.254mm) Between Arc (102.362mm,125.222mm) on Top Overlay And Pad LED10-A(101.092mm,125.222mm) on Multi-Layer [Top Overlay] to [Top Solder] clearance [0.204mm]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=F:\aloshka\F1 files\2022\2021 modified designs\LVS_Board1\LVS_Borad1\LVS1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=4073.1mil|Location2.X=4084.35mil|Location1.Y=4953.497mil|Location2.Y=4964.747mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=F:\aloshka\F1 files\2022\2021 modified designs\LVS_Board1\LVS_Borad1\LVS1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=4073.1mil|Location2.X=4084.35mil|Location1.Y=4953.497mil|Location2.Y=4964.747mil|Absolute=True">Silk To Solder Mask Clearance Constraint: (0.16mm &lt; 0.254mm) Between Arc (102.362mm,125.222mm) on Top Overlay And Pad LED10-K(103.632mm,125.222mm) on Multi-Layer [Top Overlay] to [Top Solder] clearance [0.16mm]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=F:\aloshka\F1 files\2022\2021 modified designs\LVS_Board1\LVS_Borad1\LVS1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=4072.29mil|Location2.X=4083.54mil|Location1.Y=4894.423mil|Location2.Y=4905.673mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=F:\aloshka\F1 files\2022\2021 modified designs\LVS_Board1\LVS_Borad1\LVS1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=4072.29mil|Location2.X=4083.54mil|Location1.Y=4894.423mil|Location2.Y=4905.673mil|Absolute=True">Silk To Solder Mask Clearance Constraint: (0.204mm &lt; 0.254mm) Between Arc (102.362mm,125.222mm) on Top Overlay And Pad LED10-K(103.632mm,125.222mm) on Multi-Layer [Top Overlay] to [Top Solder] clearance [0.204mm]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=F:\aloshka\F1 files\2022\2021 modified designs\LVS_Board1\LVS_Borad1\LVS1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=4006.126mil|Location2.X=4017.376mil|Location1.Y=4028.914mil|Location2.Y=4040.164mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=F:\aloshka\F1 files\2022\2021 modified designs\LVS_Board1\LVS_Borad1\LVS1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=4006.126mil|Location2.X=4017.376mil|Location1.Y=4028.914mil|Location2.Y=4040.164mil|Absolute=True">Silk To Solder Mask Clearance Constraint: (0.182mm &lt; 0.254mm) Between Arc (103.124mm,101.727mm) on Top Overlay And Pad LED8-A(101.854mm,101.727mm) on Multi-Layer [Top Overlay] to [Top Solder] clearance [0.182mm]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=F:\aloshka\F1 files\2022\2021 modified designs\LVS_Board1\LVS_Borad1\LVS1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=4006.459mil|Location2.X=4017.709mil|Location1.Y=3969.423mil|Location2.Y=3980.673mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=F:\aloshka\F1 files\2022\2021 modified designs\LVS_Board1\LVS_Borad1\LVS1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=4006.459mil|Location2.X=4017.709mil|Location1.Y=3969.423mil|Location2.Y=3980.673mil|Absolute=True">Silk To Solder Mask Clearance Constraint: (0.204mm &lt; 0.254mm) Between Arc (103.124mm,101.727mm) on Top Overlay And Pad LED8-A(101.854mm,101.727mm) on Multi-Layer [Top Overlay] to [Top Solder] clearance [0.204mm]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=F:\aloshka\F1 files\2022\2021 modified designs\LVS_Board1\LVS_Borad1\LVS1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=4103.1mil|Location2.X=4114.35mil|Location1.Y=4028.497mil|Location2.Y=4039.747mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=F:\aloshka\F1 files\2022\2021 modified designs\LVS_Board1\LVS_Borad1\LVS1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=4103.1mil|Location2.X=4114.35mil|Location1.Y=4028.497mil|Location2.Y=4039.747mil|Absolute=True">Silk To Solder Mask Clearance Constraint: (0.16mm &lt; 0.254mm) Between Arc (103.124mm,101.727mm) on Top Overlay And Pad LED8-K(104.394mm,101.727mm) on Multi-Layer [Top Overlay] to [Top Solder] clearance [0.16mm]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=F:\aloshka\F1 files\2022\2021 modified designs\LVS_Board1\LVS_Borad1\LVS1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=4102.29mil|Location2.X=4113.54mil|Location1.Y=3969.423mil|Location2.Y=3980.673mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=F:\aloshka\F1 files\2022\2021 modified designs\LVS_Board1\LVS_Borad1\LVS1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=4102.29mil|Location2.X=4113.54mil|Location1.Y=3969.423mil|Location2.Y=3980.673mil|Absolute=True">Silk To Solder Mask Clearance Constraint: (0.204mm &lt; 0.254mm) Between Arc (103.124mm,101.727mm) on Top Overlay And Pad LED8-K(104.394mm,101.727mm) on Multi-Layer [Top Overlay] to [Top Solder] clearance [0.204mm]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=F:\aloshka\F1 files\2022\2021 modified designs\LVS_Board1\LVS_Borad1\LVS1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=446.126mil|Location2.X=457.376mil|Location1.Y=4913.913mil|Location2.Y=4925.163mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=F:\aloshka\F1 files\2022\2021 modified designs\LVS_Board1\LVS_Borad1\LVS1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=446.126mil|Location2.X=457.376mil|Location1.Y=4913.913mil|Location2.Y=4925.163mil|Absolute=True">Silk To Solder Mask Clearance Constraint: (0.182mm &lt; 0.254mm) Between Arc (12.7mm,124.206mm) on Top Overlay And Pad LED11-A(11.43mm,124.206mm) on Multi-Layer [Top Overlay] to [Top Solder] clearance [0.182mm]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=F:\aloshka\F1 files\2022\2021 modified designs\LVS_Board1\LVS_Borad1\LVS1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=446.459mil|Location2.X=457.709mil|Location1.Y=4854.423mil|Location2.Y=4865.673mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=F:\aloshka\F1 files\2022\2021 modified designs\LVS_Board1\LVS_Borad1\LVS1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=446.459mil|Location2.X=457.709mil|Location1.Y=4854.423mil|Location2.Y=4865.673mil|Absolute=True">Silk To Solder Mask Clearance Constraint: (0.204mm &lt; 0.254mm) Between Arc (12.7mm,124.206mm) on Top Overlay And Pad LED11-A(11.43mm,124.206mm) on Multi-Layer [Top Overlay] to [Top Solder] clearance [0.204mm]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=F:\aloshka\F1 files\2022\2021 modified designs\LVS_Board1\LVS_Borad1\LVS1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=543.1mil|Location2.X=554.35mil|Location1.Y=4913.497mil|Location2.Y=4924.747mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=F:\aloshka\F1 files\2022\2021 modified designs\LVS_Board1\LVS_Borad1\LVS1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=543.1mil|Location2.X=554.35mil|Location1.Y=4913.497mil|Location2.Y=4924.747mil|Absolute=True">Silk To Solder Mask Clearance Constraint: (0.16mm &lt; 0.254mm) Between Arc (12.7mm,124.206mm) on Top Overlay And Pad LED11-K(13.97mm,124.206mm) on Multi-Layer [Top Overlay] to [Top Solder] clearance [0.16mm]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=F:\aloshka\F1 files\2022\2021 modified designs\LVS_Board1\LVS_Borad1\LVS1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=542.29mil|Location2.X=553.54mil|Location1.Y=4854.423mil|Location2.Y=4865.673mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=F:\aloshka\F1 files\2022\2021 modified designs\LVS_Board1\LVS_Borad1\LVS1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=542.29mil|Location2.X=553.54mil|Location1.Y=4854.423mil|Location2.Y=4865.673mil|Absolute=True">Silk To Solder Mask Clearance Constraint: (0.204mm &lt; 0.254mm) Between Arc (12.7mm,124.206mm) on Top Overlay And Pad LED11-K(13.97mm,124.206mm) on Multi-Layer [Top Overlay] to [Top Solder] clearance [0.204mm]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=F:\aloshka\F1 files\2022\2021 modified designs\LVS_Board1\LVS_Borad1\LVS1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=587.624mil|Location2.X=598.874mil|Location1.Y=3274.836mil|Location2.Y=3286.086mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=F:\aloshka\F1 files\2022\2021 modified designs\LVS_Board1\LVS_Borad1\LVS1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=587.624mil|Location2.X=598.874mil|Location1.Y=3274.836mil|Location2.Y=3286.086mil|Absolute=True">Silk To Solder Mask Clearance Constraint: (0.182mm &lt; 0.254mm) Between Arc (13.843mm,84.074mm) on Top Overlay And Pad LED7-A(15.113mm,84.074mm) on Multi-Layer [Top Overlay] to [Top Solder] clearance [0.182mm]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=F:\aloshka\F1 files\2022\2021 modified designs\LVS_Board1\LVS_Borad1\LVS1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=587.29mil|Location2.X=598.54mil|Location1.Y=3334.326mil|Location2.Y=3345.576mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=F:\aloshka\F1 files\2022\2021 modified designs\LVS_Board1\LVS_Borad1\LVS1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=587.29mil|Location2.X=598.54mil|Location1.Y=3334.326mil|Location2.Y=3345.576mil|Absolute=True">Silk To Solder Mask Clearance Constraint: (0.204mm &lt; 0.254mm) Between Arc (13.843mm,84.074mm) on Top Overlay And Pad LED7-A(15.113mm,84.074mm) on Multi-Layer [Top Overlay] to [Top Solder] clearance [0.204mm]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=F:\aloshka\F1 files\2022\2021 modified designs\LVS_Board1\LVS_Borad1\LVS1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=490.649mil|Location2.X=501.899mil|Location1.Y=3275.253mil|Location2.Y=3286.503mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=F:\aloshka\F1 files\2022\2021 modified designs\LVS_Board1\LVS_Borad1\LVS1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=490.649mil|Location2.X=501.899mil|Location1.Y=3275.253mil|Location2.Y=3286.503mil|Absolute=True">Silk To Solder Mask Clearance Constraint: (0.16mm &lt; 0.254mm) Between Arc (13.843mm,84.074mm) on Top Overlay And Pad LED7-K(12.573mm,84.074mm) on Multi-Layer [Top Overlay] to [Top Solder] clearance [0.16mm]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=F:\aloshka\F1 files\2022\2021 modified designs\LVS_Board1\LVS_Borad1\LVS1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=491.459mil|Location2.X=502.709mil|Location1.Y=3334.326mil|Location2.Y=3345.576mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=F:\aloshka\F1 files\2022\2021 modified designs\LVS_Board1\LVS_Borad1\LVS1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=491.459mil|Location2.X=502.709mil|Location1.Y=3334.326mil|Location2.Y=3345.576mil|Absolute=True">Silk To Solder Mask Clearance Constraint: (0.204mm &lt; 0.254mm) Between Arc (13.843mm,84.074mm) on Top Overlay And Pad LED7-K(12.573mm,84.074mm) on Multi-Layer [Top Overlay] to [Top Solder] clearance [0.204mm]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=F:\aloshka\F1 files\2022\2021 modified designs\LVS_Board1\LVS_Borad1\LVS1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=5214.836mil|Location2.X=5226.086mil|Location1.Y=6341.126mil|Location2.Y=6352.376mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=F:\aloshka\F1 files\2022\2021 modified designs\LVS_Board1\LVS_Borad1\LVS1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=5214.836mil|Location2.X=5226.086mil|Location1.Y=6341.126mil|Location2.Y=6352.376mil|Absolute=True">Silk To Solder Mask Clearance Constraint: (0.182mm &lt; 0.254mm) Between Arc (133.35mm,162.433mm) on Top Overlay And Pad LED2-A(133.35mm,161.163mm) on Multi-Layer [Top Overlay] to [Top Solder] clearance [0.182mm]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=F:\aloshka\F1 files\2022\2021 modified designs\LVS_Board1\LVS_Borad1\LVS1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=5274.326mil|Location2.X=5285.576mil|Location1.Y=6341.459mil|Location2.Y=6352.709mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=F:\aloshka\F1 files\2022\2021 modified designs\LVS_Board1\LVS_Borad1\LVS1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=5274.326mil|Location2.X=5285.576mil|Location1.Y=6341.459mil|Location2.Y=6352.709mil|Absolute=True">Silk To Solder Mask Clearance Constraint: (0.204mm &lt; 0.254mm) Between Arc (133.35mm,162.433mm) on Top Overlay And Pad LED2-A(133.35mm,161.163mm) on Multi-Layer [Top Overlay] to [Top Solder] clearance [0.204mm]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=F:\aloshka\F1 files\2022\2021 modified designs\LVS_Board1\LVS_Borad1\LVS1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=5215.253mil|Location2.X=5226.503mil|Location1.Y=6438.1mil|Location2.Y=6449.35mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=F:\aloshka\F1 files\2022\2021 modified designs\LVS_Board1\LVS_Borad1\LVS1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=5215.253mil|Location2.X=5226.503mil|Location1.Y=6438.1mil|Location2.Y=6449.35mil|Absolute=True">Silk To Solder Mask Clearance Constraint: (0.16mm &lt; 0.254mm) Between Arc (133.35mm,162.433mm) on Top Overlay And Pad LED2-K(133.35mm,163.703mm) on Multi-Layer [Top Overlay] to [Top Solder] clearance [0.16mm]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=F:\aloshka\F1 files\2022\2021 modified designs\LVS_Board1\LVS_Borad1\LVS1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=5274.326mil|Location2.X=5285.576mil|Location1.Y=6437.29mil|Location2.Y=6448.54mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=F:\aloshka\F1 files\2022\2021 modified designs\LVS_Board1\LVS_Borad1\LVS1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=5274.326mil|Location2.X=5285.576mil|Location1.Y=6437.29mil|Location2.Y=6448.54mil|Absolute=True">Silk To Solder Mask Clearance Constraint: (0.204mm &lt; 0.254mm) Between Arc (133.35mm,162.433mm) on Top Overlay And Pad LED2-K(133.35mm,163.703mm) on Multi-Layer [Top Overlay] to [Top Solder] clearance [0.204mm]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=F:\aloshka\F1 files\2022\2021 modified designs\LVS_Board1\LVS_Borad1\LVS1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=549.836mil|Location2.X=561.086mil|Location1.Y=6486.126mil|Location2.Y=6497.376mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=F:\aloshka\F1 files\2022\2021 modified designs\LVS_Board1\LVS_Borad1\LVS1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=549.836mil|Location2.X=561.086mil|Location1.Y=6486.126mil|Location2.Y=6497.376mil|Absolute=True">Silk To Solder Mask Clearance Constraint: (0.182mm &lt; 0.254mm) Between Arc (14.859mm,166.116mm) on Top Overlay And Pad LED3-A(14.859mm,164.846mm) on Multi-Layer [Top Overlay] to [Top Solder] clearance [0.182mm]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=F:\aloshka\F1 files\2022\2021 modified designs\LVS_Board1\LVS_Borad1\LVS1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=609.326mil|Location2.X=620.576mil|Location1.Y=6486.459mil|Location2.Y=6497.709mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=F:\aloshka\F1 files\2022\2021 modified designs\LVS_Board1\LVS_Borad1\LVS1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=609.326mil|Location2.X=620.576mil|Location1.Y=6486.459mil|Location2.Y=6497.709mil|Absolute=True">Silk To Solder Mask Clearance Constraint: (0.204mm &lt; 0.254mm) Between Arc (14.859mm,166.116mm) on Top Overlay And Pad LED3-A(14.859mm,164.846mm) on Multi-Layer [Top Overlay] to [Top Solder] clearance [0.204mm]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=F:\aloshka\F1 files\2022\2021 modified designs\LVS_Board1\LVS_Borad1\LVS1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=550.253mil|Location2.X=561.503mil|Location1.Y=6583.1mil|Location2.Y=6594.35mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=F:\aloshka\F1 files\2022\2021 modified designs\LVS_Board1\LVS_Borad1\LVS1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=550.253mil|Location2.X=561.503mil|Location1.Y=6583.1mil|Location2.Y=6594.35mil|Absolute=True">Silk To Solder Mask Clearance Constraint: (0.16mm &lt; 0.254mm) Between Arc (14.859mm,166.116mm) on Top Overlay And Pad LED3-K(14.859mm,167.386mm) on Multi-Layer [Top Overlay] to [Top Solder] clearance [0.16mm]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=F:\aloshka\F1 files\2022\2021 modified designs\LVS_Board1\LVS_Borad1\LVS1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=609.326mil|Location2.X=620.576mil|Location1.Y=6582.29mil|Location2.Y=6593.54mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=F:\aloshka\F1 files\2022\2021 modified designs\LVS_Board1\LVS_Borad1\LVS1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=609.326mil|Location2.X=620.576mil|Location1.Y=6582.29mil|Location2.Y=6593.54mil|Absolute=True">Silk To Solder Mask Clearance Constraint: (0.204mm &lt; 0.254mm) Between Arc (14.859mm,166.116mm) on Top Overlay And Pad LED3-K(14.859mm,167.386mm) on Multi-Layer [Top Overlay] to [Top Solder] clearance [0.204mm]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=F:\aloshka\F1 files\2022\2021 modified designs\LVS_Board1\LVS_Borad1\LVS1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=6169.836mil|Location2.X=6181.086mil|Location1.Y=6341.126mil|Location2.Y=6352.376mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=F:\aloshka\F1 files\2022\2021 modified designs\LVS_Board1\LVS_Borad1\LVS1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=6169.836mil|Location2.X=6181.086mil|Location1.Y=6341.126mil|Location2.Y=6352.376mil|Absolute=True">Silk To Solder Mask Clearance Constraint: (0.182mm &lt; 0.254mm) Between Arc (157.607mm,162.433mm) on Top Overlay And Pad LED6-A(157.607mm,161.163mm) on Multi-Layer [Top Overlay] to [Top Solder] clearance [0.182mm]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=F:\aloshka\F1 files\2022\2021 modified designs\LVS_Board1\LVS_Borad1\LVS1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=6229.326mil|Location2.X=6240.576mil|Location1.Y=6341.459mil|Location2.Y=6352.709mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=F:\aloshka\F1 files\2022\2021 modified designs\LVS_Board1\LVS_Borad1\LVS1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=6229.326mil|Location2.X=6240.576mil|Location1.Y=6341.459mil|Location2.Y=6352.709mil|Absolute=True">Silk To Solder Mask Clearance Constraint: (0.204mm &lt; 0.254mm) Between Arc (157.607mm,162.433mm) on Top Overlay And Pad LED6-A(157.607mm,161.163mm) on Multi-Layer [Top Overlay] to [Top Solder] clearance [0.204mm]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=F:\aloshka\F1 files\2022\2021 modified designs\LVS_Board1\LVS_Borad1\LVS1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=6170.253mil|Location2.X=6181.503mil|Location1.Y=6438.1mil|Location2.Y=6449.35mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=F:\aloshka\F1 files\2022\2021 modified designs\LVS_Board1\LVS_Borad1\LVS1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=6170.253mil|Location2.X=6181.503mil|Location1.Y=6438.1mil|Location2.Y=6449.35mil|Absolute=True">Silk To Solder Mask Clearance Constraint: (0.16mm &lt; 0.254mm) Between Arc (157.607mm,162.433mm) on Top Overlay And Pad LED6-K(157.607mm,163.703mm) on Multi-Layer [Top Overlay] to [Top Solder] clearance [0.16mm]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=F:\aloshka\F1 files\2022\2021 modified designs\LVS_Board1\LVS_Borad1\LVS1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=6229.326mil|Location2.X=6240.576mil|Location1.Y=6437.29mil|Location2.Y=6448.54mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=F:\aloshka\F1 files\2022\2021 modified designs\LVS_Board1\LVS_Borad1\LVS1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=6229.326mil|Location2.X=6240.576mil|Location1.Y=6437.29mil|Location2.Y=6448.54mil|Absolute=True">Silk To Solder Mask Clearance Constraint: (0.204mm &lt; 0.254mm) Between Arc (157.607mm,162.433mm) on Top Overlay And Pad LED6-K(157.607mm,163.703mm) on Multi-Layer [Top Overlay] to [Top Solder] clearance [0.204mm]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=F:\aloshka\F1 files\2022\2021 modified designs\LVS_Board1\LVS_Borad1\LVS1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=6273.913mil|Location2.X=6285.163mil|Location1.Y=3857.624mil|Location2.Y=3868.874mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=F:\aloshka\F1 files\2022\2021 modified designs\LVS_Board1\LVS_Borad1\LVS1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=6273.913mil|Location2.X=6285.163mil|Location1.Y=3857.624mil|Location2.Y=3868.874mil|Absolute=True">Silk To Solder Mask Clearance Constraint: (0.182mm &lt; 0.254mm) Between Arc (158.75mm,96.901mm) on Top Overlay And Pad LED12-A(158.75mm,98.171mm) on Multi-Layer [Top Overlay] to [Top Solder] clearance [0.182mm]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=F:\aloshka\F1 files\2022\2021 modified designs\LVS_Board1\LVS_Borad1\LVS1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=6214.423mil|Location2.X=6225.673mil|Location1.Y=3857.29mil|Location2.Y=3868.54mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=F:\aloshka\F1 files\2022\2021 modified designs\LVS_Board1\LVS_Borad1\LVS1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=6214.423mil|Location2.X=6225.673mil|Location1.Y=3857.29mil|Location2.Y=3868.54mil|Absolute=True">Silk To Solder Mask Clearance Constraint: (0.204mm &lt; 0.254mm) Between Arc (158.75mm,96.901mm) on Top Overlay And Pad LED12-A(158.75mm,98.171mm) on Multi-Layer [Top Overlay] to [Top Solder] clearance [0.204mm]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=F:\aloshka\F1 files\2022\2021 modified designs\LVS_Board1\LVS_Borad1\LVS1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=6273.497mil|Location2.X=6284.747mil|Location1.Y=3760.649mil|Location2.Y=3771.899mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=F:\aloshka\F1 files\2022\2021 modified designs\LVS_Board1\LVS_Borad1\LVS1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=6273.497mil|Location2.X=6284.747mil|Location1.Y=3760.649mil|Location2.Y=3771.899mil|Absolute=True">Silk To Solder Mask Clearance Constraint: (0.16mm &lt; 0.254mm) Between Arc (158.75mm,96.901mm) on Top Overlay And Pad LED12-K(158.75mm,95.631mm) on Multi-Layer [Top Overlay] to [Top Solder] clearance [0.16mm]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=F:\aloshka\F1 files\2022\2021 modified designs\LVS_Board1\LVS_Borad1\LVS1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=6214.423mil|Location2.X=6225.673mil|Location1.Y=3761.459mil|Location2.Y=3772.709mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=F:\aloshka\F1 files\2022\2021 modified designs\LVS_Board1\LVS_Borad1\LVS1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=6214.423mil|Location2.X=6225.673mil|Location1.Y=3761.459mil|Location2.Y=3772.709mil|Absolute=True">Silk To Solder Mask Clearance Constraint: (0.204mm &lt; 0.254mm) Between Arc (158.75mm,96.901mm) on Top Overlay And Pad LED12-K(158.75mm,95.631mm) on Multi-Layer [Top Overlay] to [Top Solder] clearance [0.204mm]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=F:\aloshka\F1 files\2022\2021 modified designs\LVS_Board1\LVS_Borad1\LVS1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=6293.913mil|Location2.X=6305.163mil|Location1.Y=5032.624mil|Location2.Y=5043.874mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=F:\aloshka\F1 files\2022\2021 modified designs\LVS_Board1\LVS_Borad1\LVS1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=6293.913mil|Location2.X=6305.163mil|Location1.Y=5032.624mil|Location2.Y=5043.874mil|Absolute=True">Silk To Solder Mask Clearance Constraint: (0.182mm &lt; 0.254mm) Between Arc (159.258mm,126.746mm) on Top Overlay And Pad LED13-A(159.258mm,128.016mm) on Multi-Layer [Top Overlay] to [Top Solder] clearance [0.182mm]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=F:\aloshka\F1 files\2022\2021 modified designs\LVS_Board1\LVS_Borad1\LVS1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=6234.423mil|Location2.X=6245.673mil|Location1.Y=5032.29mil|Location2.Y=5043.54mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=F:\aloshka\F1 files\2022\2021 modified designs\LVS_Board1\LVS_Borad1\LVS1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=6234.423mil|Location2.X=6245.673mil|Location1.Y=5032.29mil|Location2.Y=5043.54mil|Absolute=True">Silk To Solder Mask Clearance Constraint: (0.204mm &lt; 0.254mm) Between Arc (159.258mm,126.746mm) on Top Overlay And Pad LED13-A(159.258mm,128.016mm) on Multi-Layer [Top Overlay] to [Top Solder] clearance [0.204mm]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=F:\aloshka\F1 files\2022\2021 modified designs\LVS_Board1\LVS_Borad1\LVS1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=6293.497mil|Location2.X=6304.747mil|Location1.Y=4935.65mil|Location2.Y=4946.9mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=F:\aloshka\F1 files\2022\2021 modified designs\LVS_Board1\LVS_Borad1\LVS1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=6293.497mil|Location2.X=6304.747mil|Location1.Y=4935.65mil|Location2.Y=4946.9mil|Absolute=True">Silk To Solder Mask Clearance Constraint: (0.16mm &lt; 0.254mm) Between Arc (159.258mm,126.746mm) on Top Overlay And Pad LED13-K(159.258mm,125.476mm) on Multi-Layer [Top Overlay] to [Top Solder] clearance [0.16mm]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=F:\aloshka\F1 files\2022\2021 modified designs\LVS_Board1\LVS_Borad1\LVS1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=6234.423mil|Location2.X=6245.673mil|Location1.Y=4936.459mil|Location2.Y=4947.709mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=F:\aloshka\F1 files\2022\2021 modified designs\LVS_Board1\LVS_Borad1\LVS1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=6234.423mil|Location2.X=6245.673mil|Location1.Y=4936.459mil|Location2.Y=4947.709mil|Absolute=True">Silk To Solder Mask Clearance Constraint: (0.204mm &lt; 0.254mm) Between Arc (159.258mm,126.746mm) on Top Overlay And Pad LED13-K(159.258mm,125.476mm) on Multi-Layer [Top Overlay] to [Top Solder] clearance [0.204mm]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=F:\aloshka\F1 files\2022\2021 modified designs\LVS_Board1\LVS_Borad1\LVS1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=6508.913mil|Location2.X=6520.163mil|Location1.Y=2062.624mil|Location2.Y=2073.874mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=F:\aloshka\F1 files\2022\2021 modified designs\LVS_Board1\LVS_Borad1\LVS1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=6508.913mil|Location2.X=6520.163mil|Location1.Y=2062.624mil|Location2.Y=2073.874mil|Absolute=True">Silk To Solder Mask Clearance Constraint: (0.182mm &lt; 0.254mm) Between Arc (164.719mm,51.308mm) on Top Overlay And Pad LED14-A(164.719mm,52.578mm) on Multi-Layer [Top Overlay] to [Top Solder] clearance [0.182mm]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=F:\aloshka\F1 files\2022\2021 modified designs\LVS_Board1\LVS_Borad1\LVS1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=6449.423mil|Location2.X=6460.673mil|Location1.Y=2062.29mil|Location2.Y=2073.54mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=F:\aloshka\F1 files\2022\2021 modified designs\LVS_Board1\LVS_Borad1\LVS1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=6449.423mil|Location2.X=6460.673mil|Location1.Y=2062.29mil|Location2.Y=2073.54mil|Absolute=True">Silk To Solder Mask Clearance Constraint: (0.204mm &lt; 0.254mm) Between Arc (164.719mm,51.308mm) on Top Overlay And Pad LED14-A(164.719mm,52.578mm) on Multi-Layer [Top Overlay] to [Top Solder] clearance [0.204mm]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=F:\aloshka\F1 files\2022\2021 modified designs\LVS_Board1\LVS_Borad1\LVS1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=6508.497mil|Location2.X=6519.747mil|Location1.Y=1965.649mil|Location2.Y=1976.899mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=F:\aloshka\F1 files\2022\2021 modified designs\LVS_Board1\LVS_Borad1\LVS1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=6508.497mil|Location2.X=6519.747mil|Location1.Y=1965.649mil|Location2.Y=1976.899mil|Absolute=True">Silk To Solder Mask Clearance Constraint: (0.16mm &lt; 0.254mm) Between Arc (164.719mm,51.308mm) on Top Overlay And Pad LED14-K(164.719mm,50.038mm) on Multi-Layer [Top Overlay] to [Top Solder] clearance [0.16mm]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=F:\aloshka\F1 files\2022\2021 modified designs\LVS_Board1\LVS_Borad1\LVS1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=6449.423mil|Location2.X=6460.673mil|Location1.Y=1966.459mil|Location2.Y=1977.709mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=F:\aloshka\F1 files\2022\2021 modified designs\LVS_Board1\LVS_Borad1\LVS1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=6449.423mil|Location2.X=6460.673mil|Location1.Y=1966.459mil|Location2.Y=1977.709mil|Absolute=True">Silk To Solder Mask Clearance Constraint: (0.204mm &lt; 0.254mm) Between Arc (164.719mm,51.308mm) on Top Overlay And Pad LED14-K(164.719mm,50.038mm) on Multi-Layer [Top Overlay] to [Top Solder] clearance [0.204mm]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=F:\aloshka\F1 files\2022\2021 modified designs\LVS_Board1\LVS_Borad1\LVS1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1689.836mil|Location2.X=1701.086mil|Location1.Y=6616.126mil|Location2.Y=6627.376mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=F:\aloshka\F1 files\2022\2021 modified designs\LVS_Board1\LVS_Borad1\LVS1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1689.836mil|Location2.X=1701.086mil|Location1.Y=6616.126mil|Location2.Y=6627.376mil|Absolute=True">Silk To Solder Mask Clearance Constraint: (0.182mm &lt; 0.254mm) Between Arc (43.815mm,169.418mm) on Top Overlay And Pad LED5-A(43.815mm,168.148mm) on Multi-Layer [Top Overlay] to [Top Solder] clearance [0.182mm]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=F:\aloshka\F1 files\2022\2021 modified designs\LVS_Board1\LVS_Borad1\LVS1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1749.326mil|Location2.X=1760.576mil|Location1.Y=6616.459mil|Location2.Y=6627.709mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=F:\aloshka\F1 files\2022\2021 modified designs\LVS_Board1\LVS_Borad1\LVS1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1749.326mil|Location2.X=1760.576mil|Location1.Y=6616.459mil|Location2.Y=6627.709mil|Absolute=True">Silk To Solder Mask Clearance Constraint: (0.204mm &lt; 0.254mm) Between Arc (43.815mm,169.418mm) on Top Overlay And Pad LED5-A(43.815mm,168.148mm) on Multi-Layer [Top Overlay] to [Top Solder] clearance [0.204mm]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=F:\aloshka\F1 files\2022\2021 modified designs\LVS_Board1\LVS_Borad1\LVS1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1690.253mil|Location2.X=1701.503mil|Location1.Y=6713.1mil|Location2.Y=6724.35mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=F:\aloshka\F1 files\2022\2021 modified designs\LVS_Board1\LVS_Borad1\LVS1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1690.253mil|Location2.X=1701.503mil|Location1.Y=6713.1mil|Location2.Y=6724.35mil|Absolute=True">Silk To Solder Mask Clearance Constraint: (0.16mm &lt; 0.254mm) Between Arc (43.815mm,169.418mm) on Top Overlay And Pad LED5-K(43.815mm,170.688mm) on Multi-Layer [Top Overlay] to [Top Solder] clearance [0.16mm]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=F:\aloshka\F1 files\2022\2021 modified designs\LVS_Board1\LVS_Borad1\LVS1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1749.326mil|Location2.X=1760.576mil|Location1.Y=6712.29mil|Location2.Y=6723.54mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=F:\aloshka\F1 files\2022\2021 modified designs\LVS_Board1\LVS_Borad1\LVS1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1749.326mil|Location2.X=1760.576mil|Location1.Y=6712.29mil|Location2.Y=6723.54mil|Absolute=True">Silk To Solder Mask Clearance Constraint: (0.204mm &lt; 0.254mm) Between Arc (43.815mm,169.418mm) on Top Overlay And Pad LED5-K(43.815mm,170.688mm) on Multi-Layer [Top Overlay] to [Top Solder] clearance [0.204mm]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=F:\aloshka\F1 files\2022\2021 modified designs\LVS_Board1\LVS_Borad1\LVS1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2028.914mil|Location2.X=2040.164mil|Location1.Y=1982.624mil|Location2.Y=1993.874mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=F:\aloshka\F1 files\2022\2021 modified designs\LVS_Board1\LVS_Borad1\LVS1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2028.914mil|Location2.X=2040.164mil|Location1.Y=1982.624mil|Location2.Y=1993.874mil|Absolute=True">Silk To Solder Mask Clearance Constraint: (0.182mm &lt; 0.254mm) Between Arc (50.927mm,49.276mm) on Top Overlay And Pad LED9-A(50.927mm,50.546mm) on Multi-Layer [Top Overlay] to [Top Solder] clearance [0.182mm]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=F:\aloshka\F1 files\2022\2021 modified designs\LVS_Board1\LVS_Borad1\LVS1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1969.424mil|Location2.X=1980.674mil|Location1.Y=1982.29mil|Location2.Y=1993.54mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=F:\aloshka\F1 files\2022\2021 modified designs\LVS_Board1\LVS_Borad1\LVS1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1969.424mil|Location2.X=1980.674mil|Location1.Y=1982.29mil|Location2.Y=1993.54mil|Absolute=True">Silk To Solder Mask Clearance Constraint: (0.204mm &lt; 0.254mm) Between Arc (50.927mm,49.276mm) on Top Overlay And Pad LED9-A(50.927mm,50.546mm) on Multi-Layer [Top Overlay] to [Top Solder] clearance [0.204mm]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=F:\aloshka\F1 files\2022\2021 modified designs\LVS_Board1\LVS_Borad1\LVS1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2028.497mil|Location2.X=2039.747mil|Location1.Y=1885.649mil|Location2.Y=1896.899mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=F:\aloshka\F1 files\2022\2021 modified designs\LVS_Board1\LVS_Borad1\LVS1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2028.497mil|Location2.X=2039.747mil|Location1.Y=1885.649mil|Location2.Y=1896.899mil|Absolute=True">Silk To Solder Mask Clearance Constraint: (0.16mm &lt; 0.254mm) Between Arc (50.927mm,49.276mm) on Top Overlay And Pad LED9-K(50.927mm,48.006mm) on Multi-Layer [Top Overlay] to [Top Solder] clearance [0.16mm]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=F:\aloshka\F1 files\2022\2021 modified designs\LVS_Board1\LVS_Borad1\LVS1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1969.424mil|Location2.X=1980.674mil|Location1.Y=1886.459mil|Location2.Y=1897.709mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=F:\aloshka\F1 files\2022\2021 modified designs\LVS_Board1\LVS_Borad1\LVS1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1969.424mil|Location2.X=1980.674mil|Location1.Y=1886.459mil|Location2.Y=1897.709mil|Absolute=True">Silk To Solder Mask Clearance Constraint: (0.204mm &lt; 0.254mm) Between Arc (50.927mm,49.276mm) on Top Overlay And Pad LED9-K(50.927mm,48.006mm) on Multi-Layer [Top Overlay] to [Top Solder] clearance [0.204mm]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=F:\aloshka\F1 files\2022\2021 modified designs\LVS_Board1\LVS_Borad1\LVS1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2922.624mil|Location2.X=2933.874mil|Location1.Y=1199.836mil|Location2.Y=1211.086mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=F:\aloshka\F1 files\2022\2021 modified designs\LVS_Board1\LVS_Borad1\LVS1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2922.624mil|Location2.X=2933.874mil|Location1.Y=1199.836mil|Location2.Y=1211.086mil|Absolute=True">Silk To Solder Mask Clearance Constraint: (0.182mm &lt; 0.254mm) Between Arc (73.152mm,31.369mm) on Top Overlay And Pad LED15-A(74.422mm,31.369mm) on Multi-Layer [Top Overlay] to [Top Solder] clearance [0.182mm]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=F:\aloshka\F1 files\2022\2021 modified designs\LVS_Board1\LVS_Borad1\LVS1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2922.29mil|Location2.X=2933.54mil|Location1.Y=1259.326mil|Location2.Y=1270.576mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=F:\aloshka\F1 files\2022\2021 modified designs\LVS_Board1\LVS_Borad1\LVS1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2922.29mil|Location2.X=2933.54mil|Location1.Y=1259.326mil|Location2.Y=1270.576mil|Absolute=True">Silk To Solder Mask Clearance Constraint: (0.204mm &lt; 0.254mm) Between Arc (73.152mm,31.369mm) on Top Overlay And Pad LED15-A(74.422mm,31.369mm) on Multi-Layer [Top Overlay] to [Top Solder] clearance [0.204mm]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=F:\aloshka\F1 files\2022\2021 modified designs\LVS_Board1\LVS_Borad1\LVS1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2825.649mil|Location2.X=2836.899mil|Location1.Y=1200.253mil|Location2.Y=1211.503mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=F:\aloshka\F1 files\2022\2021 modified designs\LVS_Board1\LVS_Borad1\LVS1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2825.649mil|Location2.X=2836.899mil|Location1.Y=1200.253mil|Location2.Y=1211.503mil|Absolute=True">Silk To Solder Mask Clearance Constraint: (0.16mm &lt; 0.254mm) Between Arc (73.152mm,31.369mm) on Top Overlay And Pad LED15-K(71.882mm,31.369mm) on Multi-Layer [Top Overlay] to [Top Solder] clearance [0.16mm]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=F:\aloshka\F1 files\2022\2021 modified designs\LVS_Board1\LVS_Borad1\LVS1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2826.459mil|Location2.X=2837.709mil|Location1.Y=1259.326mil|Location2.Y=1270.576mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=F:\aloshka\F1 files\2022\2021 modified designs\LVS_Board1\LVS_Borad1\LVS1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2826.459mil|Location2.X=2837.709mil|Location1.Y=1259.326mil|Location2.Y=1270.576mil|Absolute=True">Silk To Solder Mask Clearance Constraint: (0.204mm &lt; 0.254mm) Between Arc (73.152mm,31.369mm) on Top Overlay And Pad LED15-K(71.882mm,31.369mm) on Multi-Layer [Top Overlay] to [Top Solder] clearance [0.204mm]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=F:\aloshka\F1 files\2022\2021 modified designs\LVS_Board1\LVS_Borad1\LVS1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2952.624mil|Location2.X=2963.874mil|Location1.Y=744.836mil|Location2.Y=756.086mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=F:\aloshka\F1 files\2022\2021 modified designs\LVS_Board1\LVS_Borad1\LVS1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2952.624mil|Location2.X=2963.874mil|Location1.Y=744.836mil|Location2.Y=756.086mil|Absolute=True">Silk To Solder Mask Clearance Constraint: (0.182mm &lt; 0.254mm) Between Arc (73.914mm,19.812mm) on Top Overlay And Pad LED16-A(75.184mm,19.812mm) on Multi-Layer [Top Overlay] to [Top Solder] clearance [0.182mm]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=F:\aloshka\F1 files\2022\2021 modified designs\LVS_Board1\LVS_Borad1\LVS1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2952.29mil|Location2.X=2963.54mil|Location1.Y=804.326mil|Location2.Y=815.576mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=F:\aloshka\F1 files\2022\2021 modified designs\LVS_Board1\LVS_Borad1\LVS1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2952.29mil|Location2.X=2963.54mil|Location1.Y=804.326mil|Location2.Y=815.576mil|Absolute=True">Silk To Solder Mask Clearance Constraint: (0.204mm &lt; 0.254mm) Between Arc (73.914mm,19.812mm) on Top Overlay And Pad LED16-A(75.184mm,19.812mm) on Multi-Layer [Top Overlay] to [Top Solder] clearance [0.204mm]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=F:\aloshka\F1 files\2022\2021 modified designs\LVS_Board1\LVS_Borad1\LVS1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2855.649mil|Location2.X=2866.899mil|Location1.Y=745.253mil|Location2.Y=756.503mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=F:\aloshka\F1 files\2022\2021 modified designs\LVS_Board1\LVS_Borad1\LVS1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2855.649mil|Location2.X=2866.899mil|Location1.Y=745.253mil|Location2.Y=756.503mil|Absolute=True">Silk To Solder Mask Clearance Constraint: (0.16mm &lt; 0.254mm) Between Arc (73.914mm,19.812mm) on Top Overlay And Pad LED16-K(72.644mm,19.812mm) on Multi-Layer [Top Overlay] to [Top Solder] clearance [0.16mm]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=F:\aloshka\F1 files\2022\2021 modified designs\LVS_Board1\LVS_Borad1\LVS1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2856.459mil|Location2.X=2867.709mil|Location1.Y=804.326mil|Location2.Y=815.576mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=F:\aloshka\F1 files\2022\2021 modified designs\LVS_Board1\LVS_Borad1\LVS1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2856.459mil|Location2.X=2867.709mil|Location1.Y=804.326mil|Location2.Y=815.576mil|Absolute=True">Silk To Solder Mask Clearance Constraint: (0.204mm &lt; 0.254mm) Between Arc (73.914mm,19.812mm) on Top Overlay And Pad LED16-K(72.644mm,19.812mm) on Multi-Layer [Top Overlay] to [Top Solder] clearance [0.204mm]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=F:\aloshka\F1 files\2022\2021 modified designs\LVS_Board1\LVS_Borad1\LVS1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2919.836mil|Location2.X=2931.086mil|Location1.Y=6551.126mil|Location2.Y=6562.376mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=F:\aloshka\F1 files\2022\2021 modified designs\LVS_Board1\LVS_Borad1\LVS1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2919.836mil|Location2.X=2931.086mil|Location1.Y=6551.126mil|Location2.Y=6562.376mil|Absolute=True">Silk To Solder Mask Clearance Constraint: (0.182mm &lt; 0.254mm) Between Arc (75.057mm,167.767mm) on Top Overlay And Pad LED4-A(75.057mm,166.497mm) on Multi-Layer [Top Overlay] to [Top Solder] clearance [0.182mm]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=F:\aloshka\F1 files\2022\2021 modified designs\LVS_Board1\LVS_Borad1\LVS1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2979.326mil|Location2.X=2990.576mil|Location1.Y=6551.459mil|Location2.Y=6562.709mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=F:\aloshka\F1 files\2022\2021 modified designs\LVS_Board1\LVS_Borad1\LVS1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2979.326mil|Location2.X=2990.576mil|Location1.Y=6551.459mil|Location2.Y=6562.709mil|Absolute=True">Silk To Solder Mask Clearance Constraint: (0.204mm &lt; 0.254mm) Between Arc (75.057mm,167.767mm) on Top Overlay And Pad LED4-A(75.057mm,166.497mm) on Multi-Layer [Top Overlay] to [Top Solder] clearance [0.204mm]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=F:\aloshka\F1 files\2022\2021 modified designs\LVS_Board1\LVS_Borad1\LVS1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2920.253mil|Location2.X=2931.503mil|Location1.Y=6648.1mil|Location2.Y=6659.35mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=F:\aloshka\F1 files\2022\2021 modified designs\LVS_Board1\LVS_Borad1\LVS1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2920.253mil|Location2.X=2931.503mil|Location1.Y=6648.1mil|Location2.Y=6659.35mil|Absolute=True">Silk To Solder Mask Clearance Constraint: (0.16mm &lt; 0.254mm) Between Arc (75.057mm,167.767mm) on Top Overlay And Pad LED4-K(75.057mm,169.037mm) on Multi-Layer [Top Overlay] to [Top Solder] clearance [0.16mm]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=F:\aloshka\F1 files\2022\2021 modified designs\LVS_Board1\LVS_Borad1\LVS1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2979.326mil|Location2.X=2990.576mil|Location1.Y=6647.29mil|Location2.Y=6658.54mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=F:\aloshka\F1 files\2022\2021 modified designs\LVS_Board1\LVS_Borad1\LVS1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2979.326mil|Location2.X=2990.576mil|Location1.Y=6647.29mil|Location2.Y=6658.54mil|Absolute=True">Silk To Solder Mask Clearance Constraint: (0.204mm &lt; 0.254mm) Between Arc (75.057mm,167.767mm) on Top Overlay And Pad LED4-K(75.057mm,169.037mm) on Multi-Layer [Top Overlay] to [Top Solder] clearance [0.204mm]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=F:\aloshka\F1 files\2022\2021 modified designs\LVS_Board1\LVS_Borad1\LVS1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3764.836mil|Location2.X=3776.086mil|Location1.Y=6281.126mil|Location2.Y=6292.376mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=F:\aloshka\F1 files\2022\2021 modified designs\LVS_Board1\LVS_Borad1\LVS1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3764.836mil|Location2.X=3776.086mil|Location1.Y=6281.126mil|Location2.Y=6292.376mil|Absolute=True">Silk To Solder Mask Clearance Constraint: (0.182mm &lt; 0.254mm) Between Arc (96.52mm,160.909mm) on Top Overlay And Pad LED1-A(96.52mm,159.639mm) on Multi-Layer [Top Overlay] to [Top Solder] clearance [0.182mm]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=F:\aloshka\F1 files\2022\2021 modified designs\LVS_Board1\LVS_Borad1\LVS1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3824.326mil|Location2.X=3835.576mil|Location1.Y=6281.459mil|Location2.Y=6292.709mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=F:\aloshka\F1 files\2022\2021 modified designs\LVS_Board1\LVS_Borad1\LVS1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3824.326mil|Location2.X=3835.576mil|Location1.Y=6281.459mil|Location2.Y=6292.709mil|Absolute=True">Silk To Solder Mask Clearance Constraint: (0.204mm &lt; 0.254mm) Between Arc (96.52mm,160.909mm) on Top Overlay And Pad LED1-A(96.52mm,159.639mm) on Multi-Layer [Top Overlay] to [Top Solder] clearance [0.204mm]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=F:\aloshka\F1 files\2022\2021 modified designs\LVS_Board1\LVS_Borad1\LVS1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3765.253mil|Location2.X=3776.503mil|Location1.Y=6378.1mil|Location2.Y=6389.35mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=F:\aloshka\F1 files\2022\2021 modified designs\LVS_Board1\LVS_Borad1\LVS1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3765.253mil|Location2.X=3776.503mil|Location1.Y=6378.1mil|Location2.Y=6389.35mil|Absolute=True">Silk To Solder Mask Clearance Constraint: (0.16mm &lt; 0.254mm) Between Arc (96.52mm,160.909mm) on Top Overlay And Pad LED1-K(96.52mm,162.179mm) on Multi-Layer [Top Overlay] to [Top Solder] clearance [0.16mm]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=F:\aloshka\F1 files\2022\2021 modified designs\LVS_Board1\LVS_Borad1\LVS1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3824.326mil|Location2.X=3835.576mil|Location1.Y=6377.29mil|Location2.Y=6388.54mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=F:\aloshka\F1 files\2022\2021 modified designs\LVS_Board1\LVS_Borad1\LVS1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3824.326mil|Location2.X=3835.576mil|Location1.Y=6377.29mil|Location2.Y=6388.54mil|Absolute=True">Silk To Solder Mask Clearance Constraint: (0.204mm &lt; 0.254mm) Between Arc (96.52mm,160.909mm) on Top Overlay And Pad LED1-K(96.52mm,162.179mm) on Multi-Layer [Top Overlay] to [Top Solder] clearance [0.204mm]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=F:\aloshka\F1 files\2022\2021 modified designs\LVS_Board1\LVS_Borad1\LVS1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1646.167mil|Location2.X=1653.833mil|Location1.Y=1321.029mil|Location2.Y=1328.695mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=F:\aloshka\F1 files\2022\2021 modified designs\LVS_Board1\LVS_Borad1\LVS1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1646.167mil|Location2.X=1653.833mil|Location1.Y=1321.029mil|Location2.Y=1328.695mil|Absolute=True">Silk To Solder Mask Clearance Constraint: (Collision &lt; 0.254mm) Between Pad INPUTS_1-1(41.021mm,34.29mm) on Multi-Layer And Track (41.91mm,15.24mm)(41.91mm,35.56mm) on Top Overlay [Top Overlay] to [Top Solder] clearance [0mm]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=F:\aloshka\F1 files\2022\2021 modified designs\LVS_Board1\LVS_Borad1\LVS1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1876.167mil|Location2.X=1883.833mil|Location1.Y=722.58mil|Location2.Y=730.247mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=F:\aloshka\F1 files\2022\2021 modified designs\LVS_Board1\LVS_Borad1\LVS1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1876.167mil|Location2.X=1883.833mil|Location1.Y=722.58mil|Location2.Y=730.247mil|Absolute=True">Silk To Solder Mask Clearance Constraint: (Collision &lt; 0.254mm) Between Pad INPUTS_1-10(48.641mm,19.05mm) on Multi-Layer And Track (47.752mm,15.24mm)(47.752mm,35.56mm) on Top Overlay [Top Overlay] to [Top Solder] clearance [0mm]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=F:\aloshka\F1 files\2022\2021 modified designs\LVS_Board1\LVS_Borad1\LVS1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1876.167mil|Location2.X=1883.833mil|Location1.Y=822.58mil|Location2.Y=830.247mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=F:\aloshka\F1 files\2022\2021 modified designs\LVS_Board1\LVS_Borad1\LVS1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1876.167mil|Location2.X=1883.833mil|Location1.Y=822.58mil|Location2.Y=830.247mil|Absolute=True">Silk To Solder Mask Clearance Constraint: (Collision &lt; 0.254mm) Between Pad INPUTS_1-11(48.641mm,21.59mm) on Multi-Layer And Track (47.752mm,15.24mm)(47.752mm,35.56mm) on Top Overlay [Top Overlay] to [Top Solder] clearance [0mm]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=F:\aloshka\F1 files\2022\2021 modified designs\LVS_Board1\LVS_Borad1\LVS1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1876.167mil|Location2.X=1883.833mil|Location1.Y=922.58mil|Location2.Y=930.247mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=F:\aloshka\F1 files\2022\2021 modified designs\LVS_Board1\LVS_Borad1\LVS1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1876.167mil|Location2.X=1883.833mil|Location1.Y=922.58mil|Location2.Y=930.247mil|Absolute=True">Silk To Solder Mask Clearance Constraint: (Collision &lt; 0.254mm) Between Pad INPUTS_1-12(48.641mm,24.13mm) on Multi-Layer And Track (47.752mm,15.24mm)(47.752mm,35.56mm) on Top Overlay [Top Overlay] to [Top Solder] clearance [0mm]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=F:\aloshka\F1 files\2022\2021 modified designs\LVS_Board1\LVS_Borad1\LVS1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1876.167mil|Location2.X=1883.833mil|Location1.Y=1022.58mil|Location2.Y=1030.247mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=F:\aloshka\F1 files\2022\2021 modified designs\LVS_Board1\LVS_Borad1\LVS1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1876.167mil|Location2.X=1883.833mil|Location1.Y=1022.58mil|Location2.Y=1030.247mil|Absolute=True">Silk To Solder Mask Clearance Constraint: (Collision &lt; 0.254mm) Between Pad INPUTS_1-13(48.641mm,26.67mm) on Multi-Layer And Track (47.752mm,15.24mm)(47.752mm,35.56mm) on Top Overlay [Top Overlay] to [Top Solder] clearance [0mm]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=F:\aloshka\F1 files\2022\2021 modified designs\LVS_Board1\LVS_Borad1\LVS1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1876.167mil|Location2.X=1883.833mil|Location1.Y=1122.58mil|Location2.Y=1130.247mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=F:\aloshka\F1 files\2022\2021 modified designs\LVS_Board1\LVS_Borad1\LVS1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1876.167mil|Location2.X=1883.833mil|Location1.Y=1122.58mil|Location2.Y=1130.247mil|Absolute=True">Silk To Solder Mask Clearance Constraint: (Collision &lt; 0.254mm) Between Pad INPUTS_1-14(48.641mm,29.21mm) on Multi-Layer And Track (47.752mm,15.24mm)(47.752mm,35.56mm) on Top Overlay [Top Overlay] to [Top Solder] clearance [0mm]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=F:\aloshka\F1 files\2022\2021 modified designs\LVS_Board1\LVS_Borad1\LVS1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1876.167mil|Location2.X=1883.833mil|Location1.Y=1222.58mil|Location2.Y=1230.247mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=F:\aloshka\F1 files\2022\2021 modified designs\LVS_Board1\LVS_Borad1\LVS1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1876.167mil|Location2.X=1883.833mil|Location1.Y=1222.58mil|Location2.Y=1230.247mil|Absolute=True">Silk To Solder Mask Clearance Constraint: (Collision &lt; 0.254mm) Between Pad INPUTS_1-15(48.641mm,31.75mm) on Multi-Layer And Track (47.752mm,15.24mm)(47.752mm,35.56mm) on Top Overlay [Top Overlay] to [Top Solder] clearance [0mm]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=F:\aloshka\F1 files\2022\2021 modified designs\LVS_Board1\LVS_Borad1\LVS1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1876.167mil|Location2.X=1883.833mil|Location1.Y=1322.58mil|Location2.Y=1330.247mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=F:\aloshka\F1 files\2022\2021 modified designs\LVS_Board1\LVS_Borad1\LVS1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1876.167mil|Location2.X=1883.833mil|Location1.Y=1322.58mil|Location2.Y=1330.247mil|Absolute=True">Silk To Solder Mask Clearance Constraint: (Collision &lt; 0.254mm) Between Pad INPUTS_1-16(48.641mm,34.29mm) on Multi-Layer And Track (47.752mm,15.24mm)(47.752mm,35.56mm) on Top Overlay [Top Overlay] to [Top Solder] clearance [0mm]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=F:\aloshka\F1 files\2022\2021 modified designs\LVS_Board1\LVS_Borad1\LVS1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1646.167mil|Location2.X=1653.833mil|Location1.Y=1221.029mil|Location2.Y=1228.695mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=F:\aloshka\F1 files\2022\2021 modified designs\LVS_Board1\LVS_Borad1\LVS1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1646.167mil|Location2.X=1653.833mil|Location1.Y=1221.029mil|Location2.Y=1228.695mil|Absolute=True">Silk To Solder Mask Clearance Constraint: (Collision &lt; 0.254mm) Between Pad INPUTS_1-2(41.021mm,31.75mm) on Multi-Layer And Track (41.91mm,15.24mm)(41.91mm,35.56mm) on Top Overlay [Top Overlay] to [Top Solder] clearance [0mm]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=F:\aloshka\F1 files\2022\2021 modified designs\LVS_Board1\LVS_Borad1\LVS1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1646.167mil|Location2.X=1653.833mil|Location1.Y=1121.029mil|Location2.Y=1128.695mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=F:\aloshka\F1 files\2022\2021 modified designs\LVS_Board1\LVS_Borad1\LVS1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1646.167mil|Location2.X=1653.833mil|Location1.Y=1121.029mil|Location2.Y=1128.695mil|Absolute=True">Silk To Solder Mask Clearance Constraint: (Collision &lt; 0.254mm) Between Pad INPUTS_1-3(41.021mm,29.21mm) on Multi-Layer And Track (41.91mm,15.24mm)(41.91mm,35.56mm) on Top Overlay [Top Overlay] to [Top Solder] clearance [0mm]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=F:\aloshka\F1 files\2022\2021 modified designs\LVS_Board1\LVS_Borad1\LVS1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1646.167mil|Location2.X=1653.833mil|Location1.Y=1021.029mil|Location2.Y=1028.695mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=F:\aloshka\F1 files\2022\2021 modified designs\LVS_Board1\LVS_Borad1\LVS1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1646.167mil|Location2.X=1653.833mil|Location1.Y=1021.029mil|Location2.Y=1028.695mil|Absolute=True">Silk To Solder Mask Clearance Constraint: (Collision &lt; 0.254mm) Between Pad INPUTS_1-4(41.021mm,26.67mm) on Multi-Layer And Track (41.91mm,15.24mm)(41.91mm,35.56mm) on Top Overlay [Top Overlay] to [Top Solder] clearance [0mm]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=F:\aloshka\F1 files\2022\2021 modified designs\LVS_Board1\LVS_Borad1\LVS1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1646.167mil|Location2.X=1653.833mil|Location1.Y=921.029mil|Location2.Y=928.695mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=F:\aloshka\F1 files\2022\2021 modified designs\LVS_Board1\LVS_Borad1\LVS1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1646.167mil|Location2.X=1653.833mil|Location1.Y=921.029mil|Location2.Y=928.695mil|Absolute=True">Silk To Solder Mask Clearance Constraint: (Collision &lt; 0.254mm) Between Pad INPUTS_1-5(41.021mm,24.13mm) on Multi-Layer And Track (41.91mm,15.24mm)(41.91mm,35.56mm) on Top Overlay [Top Overlay] to [Top Solder] clearance [0mm]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=F:\aloshka\F1 files\2022\2021 modified designs\LVS_Board1\LVS_Borad1\LVS1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1646.167mil|Location2.X=1653.833mil|Location1.Y=821.029mil|Location2.Y=828.695mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=F:\aloshka\F1 files\2022\2021 modified designs\LVS_Board1\LVS_Borad1\LVS1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1646.167mil|Location2.X=1653.833mil|Location1.Y=821.029mil|Location2.Y=828.695mil|Absolute=True">Silk To Solder Mask Clearance Constraint: (Collision &lt; 0.254mm) Between Pad INPUTS_1-6(41.021mm,21.59mm) on Multi-Layer And Track (41.91mm,15.24mm)(41.91mm,35.56mm) on Top Overlay [Top Overlay] to [Top Solder] clearance [0mm]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=F:\aloshka\F1 files\2022\2021 modified designs\LVS_Board1\LVS_Borad1\LVS1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1646.167mil|Location2.X=1653.833mil|Location1.Y=721.029mil|Location2.Y=728.695mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=F:\aloshka\F1 files\2022\2021 modified designs\LVS_Board1\LVS_Borad1\LVS1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1646.167mil|Location2.X=1653.833mil|Location1.Y=721.029mil|Location2.Y=728.695mil|Absolute=True">Silk To Solder Mask Clearance Constraint: (Collision &lt; 0.254mm) Between Pad INPUTS_1-7(41.021mm,19.05mm) on Multi-Layer And Track (41.91mm,15.24mm)(41.91mm,35.56mm) on Top Overlay [Top Overlay] to [Top Solder] clearance [0mm]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=F:\aloshka\F1 files\2022\2021 modified designs\LVS_Board1\LVS_Borad1\LVS1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1646.167mil|Location2.X=1653.833mil|Location1.Y=621.029mil|Location2.Y=628.695mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=F:\aloshka\F1 files\2022\2021 modified designs\LVS_Board1\LVS_Borad1\LVS1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1646.167mil|Location2.X=1653.833mil|Location1.Y=621.029mil|Location2.Y=628.695mil|Absolute=True">Silk To Solder Mask Clearance Constraint: (Collision &lt; 0.254mm) Between Pad INPUTS_1-8(41.021mm,16.51mm) on Multi-Layer And Track (41.91mm,15.24mm)(41.91mm,35.56mm) on Top Overlay [Top Overlay] to [Top Solder] clearance [0mm]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=F:\aloshka\F1 files\2022\2021 modified designs\LVS_Board1\LVS_Borad1\LVS1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1876.167mil|Location2.X=1883.833mil|Location1.Y=622.58mil|Location2.Y=630.247mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=F:\aloshka\F1 files\2022\2021 modified designs\LVS_Board1\LVS_Borad1\LVS1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1876.167mil|Location2.X=1883.833mil|Location1.Y=622.58mil|Location2.Y=630.247mil|Absolute=True">Silk To Solder Mask Clearance Constraint: (Collision &lt; 0.254mm) Between Pad INPUTS_1-9(48.641mm,16.51mm) on Multi-Layer And Track (47.752mm,15.24mm)(47.752mm,35.56mm) on Top Overlay [Top Overlay] to [Top Solder] clearance [0mm]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=F:\aloshka\F1 files\2022\2021 modified designs\LVS_Board1\LVS_Borad1\LVS1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=6016.167mil|Location2.X=6023.833mil|Location1.Y=2861.029mil|Location2.Y=2868.695mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=F:\aloshka\F1 files\2022\2021 modified designs\LVS_Board1\LVS_Borad1\LVS1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=6016.167mil|Location2.X=6023.833mil|Location1.Y=2861.029mil|Location2.Y=2868.695mil|Absolute=True">Silk To Solder Mask Clearance Constraint: (Collision &lt; 0.254mm) Between Pad OUTPUTS1-1(152.019mm,73.406mm) on Multi-Layer And Track (152.908mm,54.356mm)(152.908mm,74.676mm) on Top Overlay [Top Overlay] to [Top Solder] clearance [0mm]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=F:\aloshka\F1 files\2022\2021 modified designs\LVS_Board1\LVS_Borad1\LVS1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=6246.167mil|Location2.X=6253.833mil|Location1.Y=2262.58mil|Location2.Y=2270.247mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=F:\aloshka\F1 files\2022\2021 modified designs\LVS_Board1\LVS_Borad1\LVS1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=6246.167mil|Location2.X=6253.833mil|Location1.Y=2262.58mil|Location2.Y=2270.247mil|Absolute=True">Silk To Solder Mask Clearance Constraint: (Collision &lt; 0.254mm) Between Pad OUTPUTS1-10(159.639mm,58.166mm) on Multi-Layer And Track (158.75mm,54.356mm)(158.75mm,74.676mm) on Top Overlay [Top Overlay] to [Top Solder] clearance [0mm]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=F:\aloshka\F1 files\2022\2021 modified designs\LVS_Board1\LVS_Borad1\LVS1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=6246.167mil|Location2.X=6253.833mil|Location1.Y=2362.58mil|Location2.Y=2370.247mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=F:\aloshka\F1 files\2022\2021 modified designs\LVS_Board1\LVS_Borad1\LVS1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=6246.167mil|Location2.X=6253.833mil|Location1.Y=2362.58mil|Location2.Y=2370.247mil|Absolute=True">Silk To Solder Mask Clearance Constraint: (Collision &lt; 0.254mm) Between Pad OUTPUTS1-11(159.639mm,60.706mm) on Multi-Layer And Track (158.75mm,54.356mm)(158.75mm,74.676mm) on Top Overlay [Top Overlay] to [Top Solder] clearance [0mm]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=F:\aloshka\F1 files\2022\2021 modified designs\LVS_Board1\LVS_Borad1\LVS1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=6246.167mil|Location2.X=6253.833mil|Location1.Y=2462.58mil|Location2.Y=2470.247mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=F:\aloshka\F1 files\2022\2021 modified designs\LVS_Board1\LVS_Borad1\LVS1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=6246.167mil|Location2.X=6253.833mil|Location1.Y=2462.58mil|Location2.Y=2470.247mil|Absolute=True">Silk To Solder Mask Clearance Constraint: (Collision &lt; 0.254mm) Between Pad OUTPUTS1-12(159.639mm,63.246mm) on Multi-Layer And Track (158.75mm,54.356mm)(158.75mm,74.676mm) on Top Overlay [Top Overlay] to [Top Solder] clearance [0mm]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=F:\aloshka\F1 files\2022\2021 modified designs\LVS_Board1\LVS_Borad1\LVS1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=6246.167mil|Location2.X=6253.833mil|Location1.Y=2562.58mil|Location2.Y=2570.247mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=F:\aloshka\F1 files\2022\2021 modified designs\LVS_Board1\LVS_Borad1\LVS1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=6246.167mil|Location2.X=6253.833mil|Location1.Y=2562.58mil|Location2.Y=2570.247mil|Absolute=True">Silk To Solder Mask Clearance Constraint: (Collision &lt; 0.254mm) Between Pad OUTPUTS1-13(159.639mm,65.786mm) on Multi-Layer And Track (158.75mm,54.356mm)(158.75mm,74.676mm) on Top Overlay [Top Overlay] to [Top Solder] clearance [0mm]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=F:\aloshka\F1 files\2022\2021 modified designs\LVS_Board1\LVS_Borad1\LVS1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=6246.167mil|Location2.X=6253.833mil|Location1.Y=2662.58mil|Location2.Y=2670.247mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=F:\aloshka\F1 files\2022\2021 modified designs\LVS_Board1\LVS_Borad1\LVS1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=6246.167mil|Location2.X=6253.833mil|Location1.Y=2662.58mil|Location2.Y=2670.247mil|Absolute=True">Silk To Solder Mask Clearance Constraint: (Collision &lt; 0.254mm) Between Pad OUTPUTS1-14(159.639mm,68.326mm) on Multi-Layer And Track (158.75mm,54.356mm)(158.75mm,74.676mm) on Top Overlay [Top Overlay] to [Top Solder] clearance [0mm]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=F:\aloshka\F1 files\2022\2021 modified designs\LVS_Board1\LVS_Borad1\LVS1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=6246.167mil|Location2.X=6253.833mil|Location1.Y=2762.58mil|Location2.Y=2770.247mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=F:\aloshka\F1 files\2022\2021 modified designs\LVS_Board1\LVS_Borad1\LVS1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=6246.167mil|Location2.X=6253.833mil|Location1.Y=2762.58mil|Location2.Y=2770.247mil|Absolute=True">Silk To Solder Mask Clearance Constraint: (Collision &lt; 0.254mm) Between Pad OUTPUTS1-15(159.639mm,70.866mm) on Multi-Layer And Track (158.75mm,54.356mm)(158.75mm,74.676mm) on Top Overlay [Top Overlay] to [Top Solder] clearance [0mm]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=F:\aloshka\F1 files\2022\2021 modified designs\LVS_Board1\LVS_Borad1\LVS1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=6246.167mil|Location2.X=6253.833mil|Location1.Y=2862.58mil|Location2.Y=2870.247mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=F:\aloshka\F1 files\2022\2021 modified designs\LVS_Board1\LVS_Borad1\LVS1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=6246.167mil|Location2.X=6253.833mil|Location1.Y=2862.58mil|Location2.Y=2870.247mil|Absolute=True">Silk To Solder Mask Clearance Constraint: (Collision &lt; 0.254mm) Between Pad OUTPUTS1-16(159.639mm,73.406mm) on Multi-Layer And Track (158.75mm,54.356mm)(158.75mm,74.676mm) on Top Overlay [Top Overlay] to [Top Solder] clearance [0mm]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=F:\aloshka\F1 files\2022\2021 modified designs\LVS_Board1\LVS_Borad1\LVS1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=6016.167mil|Location2.X=6023.833mil|Location1.Y=2761.029mil|Location2.Y=2768.695mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=F:\aloshka\F1 files\2022\2021 modified designs\LVS_Board1\LVS_Borad1\LVS1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=6016.167mil|Location2.X=6023.833mil|Location1.Y=2761.029mil|Location2.Y=2768.695mil|Absolute=True">Silk To Solder Mask Clearance Constraint: (Collision &lt; 0.254mm) Between Pad OUTPUTS1-2(152.019mm,70.866mm) on Multi-Layer And Track (152.908mm,54.356mm)(152.908mm,74.676mm) on Top Overlay [Top Overlay] to [Top Solder] clearance [0mm]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=F:\aloshka\F1 files\2022\2021 modified designs\LVS_Board1\LVS_Borad1\LVS1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=6016.167mil|Location2.X=6023.833mil|Location1.Y=2661.029mil|Location2.Y=2668.695mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=F:\aloshka\F1 files\2022\2021 modified designs\LVS_Board1\LVS_Borad1\LVS1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=6016.167mil|Location2.X=6023.833mil|Location1.Y=2661.029mil|Location2.Y=2668.695mil|Absolute=True">Silk To Solder Mask Clearance Constraint: (Collision &lt; 0.254mm) Between Pad OUTPUTS1-3(152.019mm,68.326mm) on Multi-Layer And Track (152.908mm,54.356mm)(152.908mm,74.676mm) on Top Overlay [Top Overlay] to [Top Solder] clearance [0mm]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=F:\aloshka\F1 files\2022\2021 modified designs\LVS_Board1\LVS_Borad1\LVS1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=6016.167mil|Location2.X=6023.833mil|Location1.Y=2561.029mil|Location2.Y=2568.695mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=F:\aloshka\F1 files\2022\2021 modified designs\LVS_Board1\LVS_Borad1\LVS1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=6016.167mil|Location2.X=6023.833mil|Location1.Y=2561.029mil|Location2.Y=2568.695mil|Absolute=True">Silk To Solder Mask Clearance Constraint: (Collision &lt; 0.254mm) Between Pad OUTPUTS1-4(152.019mm,65.786mm) on Multi-Layer And Track (152.908mm,54.356mm)(152.908mm,74.676mm) on Top Overlay [Top Overlay] to [Top Solder] clearance [0mm]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=F:\aloshka\F1 files\2022\2021 modified designs\LVS_Board1\LVS_Borad1\LVS1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=6016.167mil|Location2.X=6023.833mil|Location1.Y=2461.029mil|Location2.Y=2468.695mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=F:\aloshka\F1 files\2022\2021 modified designs\LVS_Board1\LVS_Borad1\LVS1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=6016.167mil|Location2.X=6023.833mil|Location1.Y=2461.029mil|Location2.Y=2468.695mil|Absolute=True">Silk To Solder Mask Clearance Constraint: (Collision &lt; 0.254mm) Between Pad OUTPUTS1-5(152.019mm,63.246mm) on Multi-Layer And Track (152.908mm,54.356mm)(152.908mm,74.676mm) on Top Overlay [Top Overlay] to [Top Solder] clearance [0mm]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=F:\aloshka\F1 files\2022\2021 modified designs\LVS_Board1\LVS_Borad1\LVS1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=6016.167mil|Location2.X=6023.833mil|Location1.Y=2361.029mil|Location2.Y=2368.695mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=F:\aloshka\F1 files\2022\2021 modified designs\LVS_Board1\LVS_Borad1\LVS1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=6016.167mil|Location2.X=6023.833mil|Location1.Y=2361.029mil|Location2.Y=2368.695mil|Absolute=True">Silk To Solder Mask Clearance Constraint: (Collision &lt; 0.254mm) Between Pad OUTPUTS1-6(152.019mm,60.706mm) on Multi-Layer And Track (152.908mm,54.356mm)(152.908mm,74.676mm) on Top Overlay [Top Overlay] to [Top Solder] clearance [0mm]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=F:\aloshka\F1 files\2022\2021 modified designs\LVS_Board1\LVS_Borad1\LVS1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=6016.167mil|Location2.X=6023.833mil|Location1.Y=2261.029mil|Location2.Y=2268.695mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=F:\aloshka\F1 files\2022\2021 modified designs\LVS_Board1\LVS_Borad1\LVS1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=6016.167mil|Location2.X=6023.833mil|Location1.Y=2261.029mil|Location2.Y=2268.695mil|Absolute=True">Silk To Solder Mask Clearance Constraint: (Collision &lt; 0.254mm) Between Pad OUTPUTS1-7(152.019mm,58.166mm) on Multi-Layer And Track (152.908mm,54.356mm)(152.908mm,74.676mm) on Top Overlay [Top Overlay] to [Top Solder] clearance [0mm]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=F:\aloshka\F1 files\2022\2021 modified designs\LVS_Board1\LVS_Borad1\LVS1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=6016.167mil|Location2.X=6023.833mil|Location1.Y=2161.029mil|Location2.Y=2168.695mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=F:\aloshka\F1 files\2022\2021 modified designs\LVS_Board1\LVS_Borad1\LVS1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=6016.167mil|Location2.X=6023.833mil|Location1.Y=2161.029mil|Location2.Y=2168.695mil|Absolute=True">Silk To Solder Mask Clearance Constraint: (Collision &lt; 0.254mm) Between Pad OUTPUTS1-8(152.019mm,55.626mm) on Multi-Layer And Track (152.908mm,54.356mm)(152.908mm,74.676mm) on Top Overlay [Top Overlay] to [Top Solder] clearance [0mm]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=F:\aloshka\F1 files\2022\2021 modified designs\LVS_Board1\LVS_Borad1\LVS1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=6246.167mil|Location2.X=6253.833mil|Location1.Y=2162.58mil|Location2.Y=2170.247mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=F:\aloshka\F1 files\2022\2021 modified designs\LVS_Board1\LVS_Borad1\LVS1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=6246.167mil|Location2.X=6253.833mil|Location1.Y=2162.58mil|Location2.Y=2170.247mil|Absolute=True">Silk To Solder Mask Clearance Constraint: (Collision &lt; 0.254mm) Between Pad OUTPUTS1-9(159.639mm,55.626mm) on Multi-Layer And Track (158.75mm,54.356mm)(158.75mm,74.676mm) on Top Overlay [Top Overlay] to [Top Solder] clearance [0mm]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=F:\aloshka\F1 files\2022\2021 modified designs\LVS_Board1\LVS_Borad1\LVS1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=6254.375mil|Location2.X=6265.625mil|Location1.Y=3542.558mil|Location2.Y=3553.808mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=F:\aloshka\F1 files\2022\2021 modified designs\LVS_Board1\LVS_Borad1\LVS1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=6254.375mil|Location2.X=6265.625mil|Location1.Y=3542.558mil|Location2.Y=3553.808mil|Absolute=True">Silk To Solder Mask Clearance Constraint: (0.216mm &lt; 0.254mm) Between Pad R12-1(159.004mm,90.932mm) on Multi-Layer And Track (159.004mm,88.9mm)(159.004mm,89.916mm) on Top Overlay [Top Overlay] to [Top Solder] clearance [0.216mm]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=F:\aloshka\F1 files\2022\2021 modified designs\LVS_Board1\LVS_Borad1\LVS1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=6254.375mil|Location2.X=6265.625mil|Location1.Y=3206.192mil|Location2.Y=3217.442mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=F:\aloshka\F1 files\2022\2021 modified designs\LVS_Board1\LVS_Borad1\LVS1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=6254.375mil|Location2.X=6265.625mil|Location1.Y=3206.192mil|Location2.Y=3217.442mil|Absolute=True">Silk To Solder Mask Clearance Constraint: (0.216mm &lt; 0.254mm) Between Pad R12-2(159.004mm,80.772mm) on Multi-Layer And Track (159.004mm,81.788mm)(159.004mm,82.804mm) on Top Overlay [Top Overlay] to [Top Solder] clearance [0.216mm]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=F:\aloshka\F1 files\2022\2021 modified designs\LVS_Board1\LVS_Borad1\LVS1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=6259.375mil|Location2.X=6270.625mil|Location1.Y=4657.558mil|Location2.Y=4668.808mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=F:\aloshka\F1 files\2022\2021 modified designs\LVS_Board1\LVS_Borad1\LVS1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=6259.375mil|Location2.X=6270.625mil|Location1.Y=4657.558mil|Location2.Y=4668.808mil|Absolute=True">Silk To Solder Mask Clearance Constraint: (0.216mm &lt; 0.254mm) Between Pad R13-1(159.131mm,119.253mm) on Multi-Layer And Track (159.131mm,117.221mm)(159.131mm,118.237mm) on Top Overlay [Top Overlay] to [Top Solder] clearance [0.216mm]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=F:\aloshka\F1 files\2022\2021 modified designs\LVS_Board1\LVS_Borad1\LVS1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=6259.375mil|Location2.X=6270.625mil|Location1.Y=4321.192mil|Location2.Y=4332.442mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=F:\aloshka\F1 files\2022\2021 modified designs\LVS_Board1\LVS_Borad1\LVS1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=6259.375mil|Location2.X=6270.625mil|Location1.Y=4321.192mil|Location2.Y=4332.442mil|Absolute=True">Silk To Solder Mask Clearance Constraint: (0.216mm &lt; 0.254mm) Between Pad R13-2(159.131mm,109.093mm) on Multi-Layer And Track (159.131mm,110.109mm)(159.131mm,111.125mm) on Top Overlay [Top Overlay] to [Top Solder] clearance [0.216mm]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=F:\aloshka\F1 files\2022\2021 modified designs\LVS_Board1\LVS_Borad1\LVS1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=6499.375mil|Location2.X=6510.625mil|Location1.Y=1682.558mil|Location2.Y=1693.808mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=F:\aloshka\F1 files\2022\2021 modified designs\LVS_Board1\LVS_Borad1\LVS1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=6499.375mil|Location2.X=6510.625mil|Location1.Y=1682.558mil|Location2.Y=1693.808mil|Absolute=True">Silk To Solder Mask Clearance Constraint: (0.216mm &lt; 0.254mm) Between Pad R14-1(165.227mm,43.688mm) on Multi-Layer And Track (165.227mm,41.656mm)(165.227mm,42.672mm) on Top Overlay [Top Overlay] to [Top Solder] clearance [0.216mm]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=F:\aloshka\F1 files\2022\2021 modified designs\LVS_Board1\LVS_Borad1\LVS1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=6499.375mil|Location2.X=6510.625mil|Location1.Y=1346.192mil|Location2.Y=1357.442mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=F:\aloshka\F1 files\2022\2021 modified designs\LVS_Board1\LVS_Borad1\LVS1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=6499.375mil|Location2.X=6510.625mil|Location1.Y=1346.192mil|Location2.Y=1357.442mil|Absolute=True">Silk To Solder Mask Clearance Constraint: (0.216mm &lt; 0.254mm) Between Pad R14-2(165.227mm,33.528mm) on Multi-Layer And Track (165.227mm,34.544mm)(165.227mm,35.56mm) on Top Overlay [Top Overlay] to [Top Solder] clearance [0.216mm]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=F:\aloshka\F1 files\2022\2021 modified designs\LVS_Board1\LVS_Borad1\LVS1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2652.558mil|Location2.X=2663.808mil|Location1.Y=1219.375mil|Location2.Y=1230.625mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=F:\aloshka\F1 files\2022\2021 modified designs\LVS_Board1\LVS_Borad1\LVS1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2652.558mil|Location2.X=2663.808mil|Location1.Y=1219.375mil|Location2.Y=1230.625mil|Absolute=True">Silk To Solder Mask Clearance Constraint: (0.216mm &lt; 0.254mm) Between Pad R15-1(68.326mm,31.115mm) on Multi-Layer And Track (66.294mm,31.115mm)(67.31mm,31.115mm) on Top Overlay [Top Overlay] to [Top Solder] clearance [0.216mm]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=F:\aloshka\F1 files\2022\2021 modified designs\LVS_Board1\LVS_Borad1\LVS1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2316.192mil|Location2.X=2327.442mil|Location1.Y=1219.375mil|Location2.Y=1230.625mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=F:\aloshka\F1 files\2022\2021 modified designs\LVS_Board1\LVS_Borad1\LVS1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2316.192mil|Location2.X=2327.442mil|Location1.Y=1219.375mil|Location2.Y=1230.625mil|Absolute=True">Silk To Solder Mask Clearance Constraint: (0.216mm &lt; 0.254mm) Between Pad R15-2(58.166mm,31.115mm) on Multi-Layer And Track (59.182mm,31.115mm)(60.198mm,31.115mm) on Top Overlay [Top Overlay] to [Top Solder] clearance [0.216mm]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=F:\aloshka\F1 files\2022\2021 modified designs\LVS_Board1\LVS_Borad1\LVS1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1197.144mil|Location2.X=1204.811mil|Location1.Y=1173.147mil|Location2.Y=1180.814mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=F:\aloshka\F1 files\2022\2021 modified designs\LVS_Board1\LVS_Borad1\LVS1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1197.144mil|Location2.X=1204.811mil|Location1.Y=1173.147mil|Location2.Y=1180.814mil|Absolute=True">Silk To Solder Mask Clearance Constraint: (Collision &lt; 0.254mm) Between Pad R16-1(30.099mm,30.607mm) on Multi-Layer And Text "R20" (28.727mm,28.372mm) on Top Overlay [Top Overlay] to [Top Solder] clearance [0mm]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=F:\aloshka\F1 files\2022\2021 modified designs\LVS_Board1\LVS_Borad1\LVS1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1179.375mil|Location2.X=1190.625mil|Location1.Y=1231.192mil|Location2.Y=1242.442mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=F:\aloshka\F1 files\2022\2021 modified designs\LVS_Board1\LVS_Borad1\LVS1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1179.375mil|Location2.X=1190.625mil|Location1.Y=1231.192mil|Location2.Y=1242.442mil|Absolute=True">Silk To Solder Mask Clearance Constraint: (0.216mm &lt; 0.254mm) Between Pad R16-1(30.099mm,30.607mm) on Multi-Layer And Track (30.099mm,31.623mm)(30.099mm,32.639mm) on Top Overlay [Top Overlay] to [Top Solder] clearance [0.216mm]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=F:\aloshka\F1 files\2022\2021 modified designs\LVS_Board1\LVS_Borad1\LVS1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1179.375mil|Location2.X=1190.625mil|Location1.Y=1567.558mil|Location2.Y=1578.808mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=F:\aloshka\F1 files\2022\2021 modified designs\LVS_Board1\LVS_Borad1\LVS1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1179.375mil|Location2.X=1190.625mil|Location1.Y=1567.558mil|Location2.Y=1578.808mil|Absolute=True">Silk To Solder Mask Clearance Constraint: (0.216mm &lt; 0.254mm) Between Pad R16-2(30.099mm,40.767mm) on Multi-Layer And Track (30.099mm,38.735mm)(30.099mm,39.751mm) on Top Overlay [Top Overlay] to [Top Solder] clearance [0.216mm]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=F:\aloshka\F1 files\2022\2021 modified designs\LVS_Board1\LVS_Borad1\LVS1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2321.192mil|Location2.X=2332.442mil|Location1.Y=1019.375mil|Location2.Y=1030.625mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=F:\aloshka\F1 files\2022\2021 modified designs\LVS_Board1\LVS_Borad1\LVS1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2321.192mil|Location2.X=2332.442mil|Location1.Y=1019.375mil|Location2.Y=1030.625mil|Absolute=True">Silk To Solder Mask Clearance Constraint: (0.216mm &lt; 0.254mm) Between Pad R17-1(58.293mm,26.035mm) on Multi-Layer And Track (59.309mm,26.035mm)(60.325mm,26.035mm) on Top Overlay [Top Overlay] to [Top Solder] clearance [0.216mm]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=F:\aloshka\F1 files\2022\2021 modified designs\LVS_Board1\LVS_Borad1\LVS1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2657.558mil|Location2.X=2668.808mil|Location1.Y=1019.375mil|Location2.Y=1030.625mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=F:\aloshka\F1 files\2022\2021 modified designs\LVS_Board1\LVS_Borad1\LVS1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2657.558mil|Location2.X=2668.808mil|Location1.Y=1019.375mil|Location2.Y=1030.625mil|Absolute=True">Silk To Solder Mask Clearance Constraint: (0.216mm &lt; 0.254mm) Between Pad R17-2(68.453mm,26.035mm) on Multi-Layer And Track (66.421mm,26.035mm)(67.437mm,26.035mm) on Top Overlay [Top Overlay] to [Top Solder] clearance [0.216mm]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=F:\aloshka\F1 files\2022\2021 modified designs\LVS_Board1\LVS_Borad1\LVS1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=4017.558mil|Location2.X=4028.808mil|Location1.Y=1074.375mil|Location2.Y=1085.625mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=F:\aloshka\F1 files\2022\2021 modified designs\LVS_Board1\LVS_Borad1\LVS1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=4017.558mil|Location2.X=4028.808mil|Location1.Y=1074.375mil|Location2.Y=1085.625mil|Absolute=True">Silk To Solder Mask Clearance Constraint: (0.216mm &lt; 0.254mm) Between Pad R18-1(102.997mm,27.432mm) on Multi-Layer And Track (100.965mm,27.432mm)(101.981mm,27.432mm) on Top Overlay [Top Overlay] to [Top Solder] clearance [0.216mm]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=F:\aloshka\F1 files\2022\2021 modified designs\LVS_Board1\LVS_Borad1\LVS1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3681.192mil|Location2.X=3692.442mil|Location1.Y=1074.375mil|Location2.Y=1085.625mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=F:\aloshka\F1 files\2022\2021 modified designs\LVS_Board1\LVS_Borad1\LVS1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3681.192mil|Location2.X=3692.442mil|Location1.Y=1074.375mil|Location2.Y=1085.625mil|Absolute=True">Silk To Solder Mask Clearance Constraint: (0.216mm &lt; 0.254mm) Between Pad R18-2(92.837mm,27.432mm) on Multi-Layer And Track (93.853mm,27.432mm)(94.869mm,27.432mm) on Top Overlay [Top Overlay] to [Top Solder] clearance [0.216mm]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=F:\aloshka\F1 files\2022\2021 modified designs\LVS_Board1\LVS_Borad1\LVS1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2667.558mil|Location2.X=2678.808mil|Location1.Y=764.375mil|Location2.Y=775.625mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=F:\aloshka\F1 files\2022\2021 modified designs\LVS_Board1\LVS_Borad1\LVS1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2667.558mil|Location2.X=2678.808mil|Location1.Y=764.375mil|Location2.Y=775.625mil|Absolute=True">Silk To Solder Mask Clearance Constraint: (0.216mm &lt; 0.254mm) Between Pad R19-1(68.707mm,19.558mm) on Multi-Layer And Track (66.675mm,19.558mm)(67.691mm,19.558mm) on Top Overlay [Top Overlay] to [Top Solder] clearance [0.216mm]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=F:\aloshka\F1 files\2022\2021 modified designs\LVS_Board1\LVS_Borad1\LVS1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2331.192mil|Location2.X=2342.442mil|Location1.Y=764.375mil|Location2.Y=775.625mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=F:\aloshka\F1 files\2022\2021 modified designs\LVS_Board1\LVS_Borad1\LVS1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2331.192mil|Location2.X=2342.442mil|Location1.Y=764.375mil|Location2.Y=775.625mil|Absolute=True">Silk To Solder Mask Clearance Constraint: (0.216mm &lt; 0.254mm) Between Pad R19-2(58.547mm,19.558mm) on Multi-Layer And Track (59.563mm,19.558mm)(60.579mm,19.558mm) on Top Overlay [Top Overlay] to [Top Solder] clearance [0.216mm]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=F:\aloshka\F1 files\2022\2021 modified designs\LVS_Board1\LVS_Borad1\LVS1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1159.375mil|Location2.X=1170.625mil|Location1.Y=681.192mil|Location2.Y=692.442mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=F:\aloshka\F1 files\2022\2021 modified designs\LVS_Board1\LVS_Borad1\LVS1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1159.375mil|Location2.X=1170.625mil|Location1.Y=681.192mil|Location2.Y=692.442mil|Absolute=True">Silk To Solder Mask Clearance Constraint: (0.216mm &lt; 0.254mm) Between Pad R20-1(29.591mm,16.637mm) on Multi-Layer And Track (29.591mm,17.653mm)(29.591mm,18.669mm) on Top Overlay [Top Overlay] to [Top Solder] clearance [0.216mm]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=F:\aloshka\F1 files\2022\2021 modified designs\LVS_Board1\LVS_Borad1\LVS1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1159.375mil|Location2.X=1170.625mil|Location1.Y=1017.558mil|Location2.Y=1028.808mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=F:\aloshka\F1 files\2022\2021 modified designs\LVS_Board1\LVS_Borad1\LVS1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1159.375mil|Location2.X=1170.625mil|Location1.Y=1017.558mil|Location2.Y=1028.808mil|Absolute=True">Silk To Solder Mask Clearance Constraint: (0.216mm &lt; 0.254mm) Between Pad R20-2(29.591mm,26.797mm) on Multi-Layer And Track (29.591mm,24.765mm)(29.591mm,25.781mm) on Top Overlay [Top Overlay] to [Top Solder] clearance [0.216mm]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=F:\aloshka\F1 files\2022\2021 modified designs\LVS_Board1\LVS_Borad1\LVS1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2346.192mil|Location2.X=2357.442mil|Location1.Y=504.375mil|Location2.Y=515.625mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=F:\aloshka\F1 files\2022\2021 modified designs\LVS_Board1\LVS_Borad1\LVS1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2346.192mil|Location2.X=2357.442mil|Location1.Y=504.375mil|Location2.Y=515.625mil|Absolute=True">Silk To Solder Mask Clearance Constraint: (0.216mm &lt; 0.254mm) Between Pad R21-1(58.928mm,12.954mm) on Multi-Layer And Track (59.944mm,12.954mm)(60.96mm,12.954mm) on Top Overlay [Top Overlay] to [Top Solder] clearance [0.216mm]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=F:\aloshka\F1 files\2022\2021 modified designs\LVS_Board1\LVS_Borad1\LVS1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2682.558mil|Location2.X=2693.808mil|Location1.Y=504.375mil|Location2.Y=515.625mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=F:\aloshka\F1 files\2022\2021 modified designs\LVS_Board1\LVS_Borad1\LVS1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2682.558mil|Location2.X=2693.808mil|Location1.Y=504.375mil|Location2.Y=515.625mil|Absolute=True">Silk To Solder Mask Clearance Constraint: (0.216mm &lt; 0.254mm) Between Pad R21-2(69.088mm,12.954mm) on Multi-Layer And Track (67.056mm,12.954mm)(68.072mm,12.954mm) on Top Overlay [Top Overlay] to [Top Solder] clearance [0.216mm]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=F:\aloshka\F1 files\2022\2021 modified designs\LVS_Board1\LVS_Borad1\LVS1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=4022.558mil|Location2.X=4033.808mil|Location1.Y=669.375mil|Location2.Y=680.625mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=F:\aloshka\F1 files\2022\2021 modified designs\LVS_Board1\LVS_Borad1\LVS1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=4022.558mil|Location2.X=4033.808mil|Location1.Y=669.375mil|Location2.Y=680.625mil|Absolute=True">Silk To Solder Mask Clearance Constraint: (0.216mm &lt; 0.254mm) Between Pad R22-1(103.124mm,17.145mm) on Multi-Layer And Track (101.092mm,17.145mm)(102.108mm,17.145mm) on Top Overlay [Top Overlay] to [Top Solder] clearance [0.216mm]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=F:\aloshka\F1 files\2022\2021 modified designs\LVS_Board1\LVS_Borad1\LVS1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3686.192mil|Location2.X=3697.442mil|Location1.Y=669.375mil|Location2.Y=680.625mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=F:\aloshka\F1 files\2022\2021 modified designs\LVS_Board1\LVS_Borad1\LVS1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3686.192mil|Location2.X=3697.442mil|Location1.Y=669.375mil|Location2.Y=680.625mil|Absolute=True">Silk To Solder Mask Clearance Constraint: (0.216mm &lt; 0.254mm) Between Pad R22-2(92.964mm,17.145mm) on Multi-Layer And Track (93.98mm,17.145mm)(94.996mm,17.145mm) on Top Overlay [Top Overlay] to [Top Solder] clearance [0.216mm]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=F:\aloshka\F1 files\2022\2021 modified designs\LVS_Board1\LVS_Borad1\LVS1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=6727.558mil|Location2.X=6738.808mil|Location1.Y=579.375mil|Location2.Y=590.625mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=F:\aloshka\F1 files\2022\2021 modified designs\LVS_Board1\LVS_Borad1\LVS1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=6727.558mil|Location2.X=6738.808mil|Location1.Y=579.375mil|Location2.Y=590.625mil|Absolute=True">Silk To Solder Mask Clearance Constraint: (0.216mm &lt; 0.254mm) Between Pad R23-1(171.831mm,14.859mm) on Multi-Layer And Track (169.799mm,14.859mm)(170.815mm,14.859mm) on Top Overlay [Top Overlay] to [Top Solder] clearance [0.216mm]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=F:\aloshka\F1 files\2022\2021 modified designs\LVS_Board1\LVS_Borad1\LVS1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=6391.192mil|Location2.X=6402.442mil|Location1.Y=579.375mil|Location2.Y=590.625mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=F:\aloshka\F1 files\2022\2021 modified designs\LVS_Board1\LVS_Borad1\LVS1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=6391.192mil|Location2.X=6402.442mil|Location1.Y=579.375mil|Location2.Y=590.625mil|Absolute=True">Silk To Solder Mask Clearance Constraint: (0.216mm &lt; 0.254mm) Between Pad R23-2(161.671mm,14.859mm) on Multi-Layer And Track (162.687mm,14.859mm)(163.703mm,14.859mm) on Top Overlay [Top Overlay] to [Top Solder] clearance [0.216mm]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=F:\aloshka\F1 files\2022\2021 modified designs\LVS_Board1\LVS_Borad1\LVS1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=6707.558mil|Location2.X=6718.808mil|Location1.Y=249.375mil|Location2.Y=260.625mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=F:\aloshka\F1 files\2022\2021 modified designs\LVS_Board1\LVS_Borad1\LVS1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=6707.558mil|Location2.X=6718.808mil|Location1.Y=249.375mil|Location2.Y=260.625mil|Absolute=True">Silk To Solder Mask Clearance Constraint: (0.216mm &lt; 0.254mm) Between Pad R24-1(171.323mm,6.477mm) on Multi-Layer And Track (169.291mm,6.477mm)(170.307mm,6.477mm) on Top Overlay [Top Overlay] to [Top Solder] clearance [0.216mm]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=F:\aloshka\F1 files\2022\2021 modified designs\LVS_Board1\LVS_Borad1\LVS1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=6371.192mil|Location2.X=6382.442mil|Location1.Y=249.375mil|Location2.Y=260.625mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=F:\aloshka\F1 files\2022\2021 modified designs\LVS_Board1\LVS_Borad1\LVS1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=6371.192mil|Location2.X=6382.442mil|Location1.Y=249.375mil|Location2.Y=260.625mil|Absolute=True">Silk To Solder Mask Clearance Constraint: (0.216mm &lt; 0.254mm) Between Pad R24-2(161.163mm,6.477mm) on Multi-Layer And Track (162.179mm,6.477mm)(163.195mm,6.477mm) on Top Overlay [Top Overlay] to [Top Solder] clearance [0.216mm]</acronym></a><br></td>
+</tr>
+</table></a><hr color="#EEEEEE"><a href="#top" style="font-size: 0.9em">Back to top</a><br><br><a name="IDOEAHHJCIRFSDNDJO3D0P5QT3YLROYSHFG4JY22DWQRNAEHE3MXOK"><table>
+<tr>
+<th style="text-align : left" colspan="1" class="rule">Silk to Silk (Clearance=0.254mm) (All),(All)</th>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=F:\aloshka\F1 files\2022\2021 modified designs\LVS_Board1\LVS_Borad1\LVS1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3107.375mil|Location2.X=3118.625mil|Location1.Y=6983.875mil|Location2.Y=6995.125mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=F:\aloshka\F1 files\2022\2021 modified designs\LVS_Board1\LVS_Borad1\LVS1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3107.375mil|Location2.X=3118.625mil|Location1.Y=6983.875mil|Location2.Y=6995.125mil|Absolute=True">Silk To Silk Clearance Constraint: (0.229mm &lt; 0.254mm) Between Text "D2" (79.07mm,177.775mm) on Top Overlay And Track (73.66mm,177.292mm)(157.607mm,177.292mm) on Top Overlay Silk Text to Silk Clearance [0.229mm]</acronym></a><br></td>
+</tr>
+</table></a><hr color="#EEEEEE"><a href="#top" style="font-size: 0.9em">Back to top</a><br><br></body>
+</html>

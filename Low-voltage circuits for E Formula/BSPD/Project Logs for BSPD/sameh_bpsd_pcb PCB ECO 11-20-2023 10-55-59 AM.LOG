@@ -1,0 +1,74 @@
+Add Component: Footprint Not Found MY_E2.5-5mm
+Add Component: Footprint Not Found MY_TRIM3296W
+Add Component: Footprint Not Found 691214110003
+Add Component: Footprint Not Found My_DO41
+Add Component: Footprint Not Found MY_LED5MM
+Added Component: Designator=D3(DIODE-0.7)
+Add component (AddParameter): Name = "LatestRevisionDate"; Value = "17-Jul-2002"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LatestRevisionNote"; Value = "Re-released for DXP Platform."; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PackageDescription"; Value = "Diode, Thru-Hole; 2 Leads; 0.7 in Pin Spacing"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PackageReference"; Value = "DIODE-0.7"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Published"; Value = "8-Jun-2000"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Publisher"; Value = "Altium Limited"; VariantName = "[No Variations]"
+Add Component: Footprint Not Found My_DO41
+Add Component: Footprint Not Found 691111710002
+Add Component: Footprint Not Found 691214110003
+Add Component: Footprint Not Found MY_TRIM3296W
+Add Component: Footprint Not Found 691214110003
+Added Component: Designator=Q1(TO-226-AA)
+Add component (AddParameter): Name = "Code_JEDEC"; Value = "TO-226-AA"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LatestRevisionDate"; Value = "17-Jul-2002"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LatestRevisionNote"; Value = "Re-released for DXP Platform."; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PackageDescription"; Value = "TO, Flat Index; 3 In-Line, Axial Leads; Body Dia. 4.8mm; Leads 0.55 x 0.51 mm (max)"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PackageReference"; Value = "TO-226-AA"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Published"; Value = "8-Jun-2000"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Publisher"; Value = "Altium Limited"; VariantName = "[No Variations]"
+Add Component: Footprint Not Found MY_(0.25w)_0207_10
+Add Component: Footprint Not Found MY_(0.25w)_0207_10
+Add Component: Footprint Not Found MY_(0.25w)_0207_10
+Add Component: Footprint Not Found My_rel
+Added Component: Designator=U1(DIP794W45P254L959H508Q8)
+Add component (AddParameter): Name = "Availability"; Value = "In Stock"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/LM358APE4/Texas+Instruments/view-part/?ref=eda"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "Texas Instruments"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "LM358APE4"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "PDIP-8 Texas"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Price"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Purchase-URL"; Value = "https://pricing.snapeda.com/search/part/LM358APE4/?ref=eda"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/LM358APE4/Texas+Instruments/view-part/?ref=snap"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Add Component: Footprint Not Found DIP794W45P254L1969H508Q14
+Add Component: Footprint Not Found MY_TO220V_heatsink
+Added Pin To Net: NetName=+5 Pin=U1-8
+Added Net: Name=+5
+Added Net: Name=+12
+Added Pin To Net: NetName=CURRENT SENSOR SIGNAL Pin=U1-3
+Added Net: Name=CURRENT SENSOR SIGNAL
+Added Pin To Net: NetName=GND Pin=Q1-3
+Added Pin To Net: NetName=GND Pin=U1-4
+Added Net: Name=GND
+Added Net: Name=NC
+Added Pin To Net: NetName=NetC1_+ Pin=D3-2
+Added Net: Name=NetC1_+
+Added Pin To Net: NetName=NetCURRENT POT_3 Pin=U1-2
+Added Net: Name=NetCURRENT POT_3
+Added Pin To Net: NetName=NetD1_A Pin=Q1-1
+Added Net: Name=NetD1_A
+Added Net: Name=NetD2_K
+Added Pin To Net: NetName=NetD3_1 Pin=D3-1
+Added Net: Name=NetD3_1
+Added Net: Name=NetD4_A
+Added Pin To Net: NetName=NetP POT_3 Pin=U1-6
+Added Net: Name=NetP POT_3
+Added Pin To Net: NetName=NetQ1_2 Pin=Q1-2
+Added Net: Name=NetQ1_2
+Added Net: Name=NetR1_1
+Added Pin To Net: NetName=NetU1_1 Pin=U1-1
+Added Net: Name=NetU1_1
+Added Pin To Net: NetName=NetU1_7 Pin=U1-7
+Added Net: Name=NetU1_7
+Added Net: Name=NO
+Added Pin To Net: NetName=P SENSOR SIGNAL Pin=U1-5
+Added Net: Name=P SENSOR SIGNAL
+Added Class: Name=BSPD_task
+Added Room: Name=BSPD_task

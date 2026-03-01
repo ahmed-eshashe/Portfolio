@@ -1,0 +1,12 @@
+Removed Member From Class: ClassName=BSPD_task Member=R?
+Change Component Footprint: Designator=R1 Old Footprint=MY_(1w)_0613_15 New Footprint=MY_(0.25w)_0207_10
+Add Component: Footprint Not Found MY_E2.5-5mm
+Added Component: Designator=R2(MY_(0.25w)_0207_10)
+Add component (AddParameter): Name = "ASiD Part Number"; Value = "Res-AS"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "220"; VariantName = "[No Variations]"
+Add Pin To Net: Unknown Pin: Pin C1-+
+Add Pin To Net: Unknown Pin: Pin C1--
+Added Pin To Net: NetName=NetD1_K Pin=R2-1
+Added Pin To Net: NetName=NetD2_K Pin=R2-2
+Add Class Member: Failed to add class member : Component C1 1u
+Added Member To Class: ClassName=BSPD_task Member=Component R2 220

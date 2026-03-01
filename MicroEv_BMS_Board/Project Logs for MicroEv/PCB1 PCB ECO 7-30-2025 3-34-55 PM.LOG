@@ -1,0 +1,5 @@
+Added Pin To Net: NetName=GND_mcu Pin=J18-14
+Added Pin To Net: NetName=GND_mcu Pin=J19-07
+Added Pin To Net: NetName=GND_mcu Pin=U1-J2-14
+Added Pin To Net: NetName=GND_mcu Pin=U1-J3-7
+Added Room: Name=Sheet1

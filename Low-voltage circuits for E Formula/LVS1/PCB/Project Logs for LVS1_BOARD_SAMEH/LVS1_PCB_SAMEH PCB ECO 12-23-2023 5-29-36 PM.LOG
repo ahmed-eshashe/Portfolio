@@ -1,0 +1,205 @@
+Removed Pin From Net: NetName=+3.3V Pin=C2.2mF-+
+Remove Pin from Net: Failed to remove Pin
+Remove Pin from Net: Failed to remove Pin
+Removed Pin From Net: NetName=GND Pin=C2.2mF--
+Remove Pin from Net: Failed to remove Pin
+Remove Pin from Net: Failed to remove Pin
+Change Component Designator: OldDesignator=P? NewDesignator=P1
+Change Component Designator: OldDesignator=R_1K NewDesignator=R1
+Change Component Designator: OldDesignator=R_1K NewDesignator=R2
+Change Component Designator: OldDesignator=R_1K NewDesignator=R3
+Change Component Designator: OldDesignator=R_1K NewDesignator=R4
+Change Component Designator: OldDesignator=R_1K NewDesignator=R5
+Change Component Designator: OldDesignator=R_1K NewDesignator=R6
+Change Component Designator: OldDesignator=R_1K NewDesignator=R7
+Change Component Designator: OldDesignator=R_1K NewDesignator=R8
+Change Component Designator: OldDesignator=R_1K NewDesignator=R9
+Change Component Designator: OldDesignator=R_1K NewDesignator=R10
+Change Component Designator: OldDesignator=R_1K NewDesignator=R11
+Change Component Designator: OldDesignator=R_1K NewDesignator=R12
+Change Component Designator: OldDesignator=R_1K NewDesignator=R13
+Change Component Designator: OldDesignator=R_1K NewDesignator=R14
+Change Component Designator: OldDesignator=R_1K NewDesignator=R15
+Change Component Designator: OldDesignator=R_1K NewDesignator=R16
+Change Component Designator: OldDesignator=R_1K NewDesignator=R17
+Change Component Designator: OldDesignator=R_1K NewDesignator=R18
+Change Component Designator: OldDesignator=R_1K NewDesignator=R19
+Change Component Designator: OldDesignator=R_1K NewDesignator=R20
+Change Component Designator: OldDesignator=R_1K NewDesignator=R21
+Change Component Designator: OldDesignator=R_1K NewDesignator=R22
+Change Component Designator: OldDesignator=R_1K NewDesignator=R23
+Change Component Designator: OldDesignator=R_1K NewDesignator=R24
+Change Component Designator: OldDesignator=R_5K NewDesignator=R28
+Change Component Designator: OldDesignator=R_120 NewDesignator=R27
+Change Component Designator: OldDesignator=U6 NewDesignator=U1
+Added Component: Designator=+3.3(PHOENIX_1935161)
+Add component (AddParameter): Name = "Availability"; Value = "In Stock"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/1935161/Phoenix+Contact/view-part/?ref=eda"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "Phoenix Contact"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "1935161"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Price"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Purchase-URL"; Value = "https://pricing.snapeda.com/search/part/1935161/?ref=eda"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/1935161/Phoenix+Contact/view-part/?ref=snap"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=+5(PHOENIX_1935161)
+Add component (AddParameter): Name = "Availability"; Value = "In Stock"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/1935161/Phoenix+Contact/view-part/?ref=eda"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "Phoenix Contact"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "1935161"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Price"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Purchase-URL"; Value = "https://pricing.snapeda.com/search/part/1935161/?ref=eda"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/1935161/Phoenix+Contact/view-part/?ref=snap"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=+12(PHOENIX_1935161)
+Add component (AddParameter): Name = "Availability"; Value = "In Stock"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/1935161/Phoenix+Contact/view-part/?ref=eda"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "Phoenix Contact"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "1935161"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Price"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Purchase-URL"; Value = "https://pricing.snapeda.com/search/part/1935161/?ref=eda"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/1935161/Phoenix+Contact/view-part/?ref=snap"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=BreakSignals(PHOENIX_1935161)
+Add component (AddParameter): Name = "Availability"; Value = "In Stock"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/1935161/Phoenix+Contact/view-part/?ref=eda"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "Phoenix Contact"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "1935161"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Price"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Purchase-URL"; Value = "https://pricing.snapeda.com/search/part/1935161/?ref=eda"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/1935161/Phoenix+Contact/view-part/?ref=snap"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=C4(MY_E2.5-6mm)
+Add component (AddParameter): Name = "ASiD Part Number"; Value = "C-AS"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "2200u"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Volte"; Value = "25v"; VariantName = "[No Variations]"
+Added Component: Designator=C5(MY_E2.5-6mm)
+Add component (AddParameter): Name = "ASiD Part Number"; Value = "C-AS"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "2200u"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Volte"; Value = "25v"; VariantName = "[No Variations]"
+Added Component: Designator=C6(MY_E2.5-6mm)
+Add component (AddParameter): Name = "ASiD Part Number"; Value = "C-AS"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "2200u"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Volte"; Value = "25v"; VariantName = "[No Variations]"
+Added Component: Designator=CAN(PHOENIX_1935161)
+Add component (AddParameter): Name = "Availability"; Value = "In Stock"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/1935161/Phoenix+Contact/view-part/?ref=eda"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "Phoenix Contact"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "1935161"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Price"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Purchase-URL"; Value = "https://pricing.snapeda.com/search/part/1935161/?ref=eda"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/1935161/Phoenix+Contact/view-part/?ref=snap"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=ResetPins(PHOENIX_1935161)
+Add component (AddParameter): Name = "Availability"; Value = "In Stock"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/1935161/Phoenix+Contact/view-part/?ref=eda"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "Phoenix Contact"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "1935161"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Price"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Purchase-URL"; Value = "https://pricing.snapeda.com/search/part/1935161/?ref=eda"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/1935161/Phoenix+Contact/view-part/?ref=snap"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=SDB1(PHOENIX_1935161)
+Add component (AddParameter): Name = "Availability"; Value = "In Stock"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/1935161/Phoenix+Contact/view-part/?ref=eda"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "Phoenix Contact"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "1935161"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Price"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Purchase-URL"; Value = "https://pricing.snapeda.com/search/part/1935161/?ref=eda"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/1935161/Phoenix+Contact/view-part/?ref=snap"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=UART2(PHOENIX_1935161)
+Add component (AddParameter): Name = "Availability"; Value = "In Stock"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/1935161/Phoenix+Contact/view-part/?ref=eda"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "Phoenix Contact"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "1935161"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Price"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Purchase-URL"; Value = "https://pricing.snapeda.com/search/part/1935161/?ref=eda"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/1935161/Phoenix+Contact/view-part/?ref=snap"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=UART3(PHOENIX_1935161)
+Add component (AddParameter): Name = "Availability"; Value = "In Stock"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/1935161/Phoenix+Contact/view-part/?ref=eda"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "Phoenix Contact"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "1935161"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Price"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Purchase-URL"; Value = "https://pricing.snapeda.com/search/part/1935161/?ref=eda"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/1935161/Phoenix+Contact/view-part/?ref=snap"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Pin To Net: NetName=GND Pin=+3.3-1
+Added Pin To Net: NetName=+3.3V Pin=+3.3-2
+Added Pin To Net: NetName=GND Pin=+5-1
+Added Pin To Net: NetName=+5 Pin=+5-2
+Added Pin To Net: NetName=GND Pin=+12-1
+Added Pin To Net: NetName=+12 Pin=+12-2
+Added Pin To Net: NetName=BREAK_ANGLE_SENS Pin=BreakSignals-1
+Added Pin To Net: NetName=NetBreakSignals_2 Pin=BreakSignals-2
+Added Pin To Net: NetName=+3.3V Pin=C4-+
+Added Pin To Net: NetName=GND Pin=C4--
+Added Pin To Net: NetName=+5 Pin=C5-+
+Added Pin To Net: NetName=GND Pin=C5--
+Added Pin To Net: NetName=+12 Pin=C6-+
+Added Pin To Net: NetName=GND Pin=C6--
+Added Pin To Net: NetName=CAN_L Pin=CAN-1
+Added Pin To Net: NetName=CAN_H Pin=CAN-2
+Added Pin To Net: NetName=+12 Pin=ResetPins-1
+Added Pin To Net: NetName=NetD7_C Pin=ResetPins-2
+Added Pin To Net: NetName=NetEVMS_RELAY1_COM Pin=SDB1-1
+Added Pin To Net: NetName=AIR-_VCC Pin=SDB1-2
+Added Pin To Net: NetName=TX2 Pin=UART2-1
+Added Pin To Net: NetName=RX2 Pin=UART2-2
+Added Pin To Net: NetName=TX3 Pin=UART3-1
+Added Pin To Net: NetName=RX3 Pin=UART3-2
+Added Member To Class: ClassName=LVS1_SCH_SAMEH Member=Component +3.3 1935161
+Added Member To Class: ClassName=LVS1_SCH_SAMEH Member=Component +5 1935161
+Added Member To Class: ClassName=LVS1_SCH_SAMEH Member=Component +12 1935161
+Added Member To Class: ClassName=LVS1_SCH_SAMEH Member=Component BreakSignals 1935161
+Added Member To Class: ClassName=LVS1_SCH_SAMEH Member=Component C3
+Added Member To Class: ClassName=LVS1_SCH_SAMEH Member=Component C4 2200u
+Added Member To Class: ClassName=LVS1_SCH_SAMEH Member=Component C4
+Added Member To Class: ClassName=LVS1_SCH_SAMEH Member=Component C5 2200u
+Added Member To Class: ClassName=LVS1_SCH_SAMEH Member=Component C6 2200u
+Added Member To Class: ClassName=LVS1_SCH_SAMEH Member=Component CAN 1935161
+Added Member To Class: ClassName=LVS1_SCH_SAMEH Member=Component J1 1935174
+Added Member To Class: ClassName=LVS1_SCH_SAMEH Member=Component P1 Header 7
+Added Member To Class: ClassName=LVS1_SCH_SAMEH Member=Component R1 MFR-25FBF52-1K
+Added Member To Class: ClassName=LVS1_SCH_SAMEH Member=Component R2 MFR-25FBF52-1K
+Added Member To Class: ClassName=LVS1_SCH_SAMEH Member=Component R3 MFR-25FBF52-1K
+Added Member To Class: ClassName=LVS1_SCH_SAMEH Member=Component R4 MFR-25FBF52-1K
+Added Member To Class: ClassName=LVS1_SCH_SAMEH Member=Component R5 MFR-25FBF52-1K
+Added Member To Class: ClassName=LVS1_SCH_SAMEH Member=Component R6 MFR-25FBF52-1K
+Added Member To Class: ClassName=LVS1_SCH_SAMEH Member=Component R7 MFR-25FBF52-1K
+Added Member To Class: ClassName=LVS1_SCH_SAMEH Member=Component R8 MFR-25FBF52-1K
+Added Member To Class: ClassName=LVS1_SCH_SAMEH Member=Component R9 MFR-25FBF52-1K
+Added Member To Class: ClassName=LVS1_SCH_SAMEH Member=Component R10 MFR-25FBF52-1K
+Added Member To Class: ClassName=LVS1_SCH_SAMEH Member=Component R11 MFR-25FBF52-1K
+Added Member To Class: ClassName=LVS1_SCH_SAMEH Member=Component R12 Res2_2
+Added Member To Class: ClassName=LVS1_SCH_SAMEH Member=Component R13 Res2_2
+Added Member To Class: ClassName=LVS1_SCH_SAMEH Member=Component R14 Res2_2
+Added Member To Class: ClassName=LVS1_SCH_SAMEH Member=Component R15 Res2_2
+Added Member To Class: ClassName=LVS1_SCH_SAMEH Member=Component R16 Res2_2
+Added Member To Class: ClassName=LVS1_SCH_SAMEH Member=Component R17 Res2_2
+Added Member To Class: ClassName=LVS1_SCH_SAMEH Member=Component R18 Res2_2
+Added Member To Class: ClassName=LVS1_SCH_SAMEH Member=Component R19 Res2_2
+Added Member To Class: ClassName=LVS1_SCH_SAMEH Member=Component R20 Res2_2
+Added Member To Class: ClassName=LVS1_SCH_SAMEH Member=Component R21 Res2_2
+Added Member To Class: ClassName=LVS1_SCH_SAMEH Member=Component R22 Res2_2
+Added Member To Class: ClassName=LVS1_SCH_SAMEH Member=Component R23 Res2_2
+Added Member To Class: ClassName=LVS1_SCH_SAMEH Member=Component R24 Res2_2
+Added Member To Class: ClassName=LVS1_SCH_SAMEH Member=Component R27 R120
+Added Member To Class: ClassName=LVS1_SCH_SAMEH Member=Component R28 5K
+Added Member To Class: ClassName=LVS1_SCH_SAMEH Member=Component ResetPins 1935161
+Added Member To Class: ClassName=LVS1_SCH_SAMEH Member=Component SDB1 1935161
+Added Member To Class: ClassName=LVS1_SCH_SAMEH Member=Component  MCP2551-E/P
+Added Member To Class: ClassName=LVS1_SCH_SAMEH Member=Component U1 PC817X3NSZ9F
+Added Member To Class: ClassName=LVS1_SCH_SAMEH Member=Component U5 PC817X3NSZ9F
+Added Member To Class: ClassName=LVS1_SCH_SAMEH Member=Component UART2 1935161
+Added Member To Class: ClassName=LVS1_SCH_SAMEH Member=Component UART3 1935161

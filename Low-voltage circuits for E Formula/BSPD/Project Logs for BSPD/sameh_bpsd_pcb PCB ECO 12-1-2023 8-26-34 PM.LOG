@@ -1,0 +1,22 @@
+Removed Pin From Net: NetName=NetC1_+ Pin=R 220-2
+Removed Pin From Net: NetName=NetC1_+ Pin=Zener 4.3v >-2
+Change Component Designator: OldDesignator=NPN NewDesignator=Q1
+Change Component Designator: OldDesignator=Zener 4.3v > NewDesignator=Zener 4.3v
+Added Component: Designator=C2(MY_E2.5-7mm)
+Add component (AddParameter): Name = "ASiD Part Number"; Value = "C-AS"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "1u"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Volte"; Value = "25v"; VariantName = "[No Variations]"
+Added Component: Designator=C3(My_cap100n)
+Add component (AddParameter): Name = "ASiD Part Number"; Value = "C-AS"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "100nF"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Volte"; Value = "50v"; VariantName = "[No Variations]"
+Added Pin To Net: NetName=+12 Pin=C2-+
+Added Pin To Net: NetName=GND Pin=C2--
+Added Pin To Net: NetName=GND Pin=C3-1
+Added Pin To Net: NetName=+5 Pin=C3-2
+Added Pin To Net: NetName=NetR 220_2 Pin=R 220-2
+Added Pin To Net: NetName=NetR 220_2 Pin=Zener 4.3v-2
+Added Net: Name=NetR 220_2
+Added Member To Class: ClassName=BSPD_task Member=Component C2 1u
+Added Member To Class: ClassName=BSPD_task Member=Component C3 100nF
+Added Room: Name=BSPD_task

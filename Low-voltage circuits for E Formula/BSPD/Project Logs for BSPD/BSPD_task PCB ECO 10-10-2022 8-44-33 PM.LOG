@@ -1,0 +1,8 @@
+Change Component Designator: OldDesignator=CURRENT                    SENSOR NewDesignator=CURRENT SENSOR
+Added Component: Designator=Q1(MY_TO92)
+Add component (AddParameter): Name = "ASiD Part Number"; Value = "BC337-AS"; VariantName = "[No Variations]"
+Added Pin To Net: NetName=GND Pin=Q1-1
+Added Pin To Net: NetName=NetQ1_2 Pin=Q1-2
+Added Pin To Net: NetName=NetD1_A Pin=Q1-3
+Added Member To Class: ClassName=BSPD_task Member=Component Q1 BC547BP
+Added Room: Name=BSPD_task

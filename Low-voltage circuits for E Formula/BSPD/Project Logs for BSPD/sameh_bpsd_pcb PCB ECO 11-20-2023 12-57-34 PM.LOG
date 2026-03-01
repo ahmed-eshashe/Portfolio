@@ -1,0 +1,32 @@
+Add Component: Footprint Not Found MY_E2.5-5mm
+Added Component: Designator=K?(RELAY_SRD-05VDC-SL-C)
+Add component (AddParameter): Name = "Availability"; Value = "Not in stock"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/SRD-05VDC-SL-C/Songle+Relay/view-part/?ref=eda"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "Songle Relay"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "SRD-05VDC-SL-C"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "NON STANDARD-5 Songle Relay"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Price"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/SRD-05VDC-SL-C/Songle+Relay/view-part/?ref=snap"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Add Component: Footprint Not Found MY_(0.25w)_0207_10
+Add Component: Footprint Not Found MY_(0.25w)_0207_10
+Add Component: Footprint Not Found MY_(0.25w)_0207_10
+Add Pin To Net: Unknown Pin: Pin C1-+
+Add Pin To Net: Unknown Pin: Pin C1--
+Added Pin To Net: NetName=+5 Pin=K?-A1
+Added Pin To Net: NetName=NetD1_K Pin=K?-A2
+Added Pin To Net: NetName=+12 Pin=K?-COM
+Added Pin To Net: NetName=NC Pin=K?-NC
+Add Pin To Net: Unknown Pin: Pin R1-1
+Add Pin To Net: Unknown Pin: Pin R1-2
+Add Pin To Net: Unknown Pin: Pin R2-1
+Add Pin To Net: Unknown Pin: Pin R2-2
+Add Pin To Net: Unknown Pin: Pin R3-1
+Add Pin To Net: Unknown Pin: Pin R3-2
+Add Class Member: Failed to add class member : Component C1 1u
+Added Member To Class: ClassName=BSPD_task Member=Component J? 691214110003
+Added Member To Class: ClassName=BSPD_task Member=Component J? PRESSURE SENSOR
+Added Member To Class: ClassName=BSPD_task Member=Component K? SRD-05VDC-SL-C
+Add Class Member: Failed to add class member : Component R1 10K
+Add Class Member: Failed to add class member : Component R2 220
+Add Class Member: Failed to add class member : Component R3 220

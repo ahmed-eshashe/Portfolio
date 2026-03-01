@@ -1,0 +1,11 @@
+Change Component Footprint: Designator=D1 Old Footprint=DIOAD2984W132L952D508 New Footprint=DIOAD2955W130L835D530
+Change Component Comment : Designator=D1 Old Comment=1N5822 New Comment=SR360-HF
+Change component parameters: Designator = "D1" ("D1"); Footprint = "DIOAD2984W132L952D508"; UniqueID = "\TZDRPHUD" ("\TZDRPHUD")
+Change component parameters (AddParameter): Name = "Arrow Part Number"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Arrow Price/Stock"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Datasheet Link"; Value = "https://componentsearchengine.com//SR360-HF.pdf"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer_Name"; Value = "Comchip Technology"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer_Part_Number"; Value = "SR360-HF"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Mouser Part Number"; Value = "750-SR360-HF"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Mouser Price/Stock"; Value = "https://www.mouser.co.uk/ProductDetail/Comchip-Technology/SR360-HF?qs=0OihrS3zgNVw9ASkIsNUWA%3D%3D"; VariantName = "[No Variations]"
+Added Room: Name=Sheet1

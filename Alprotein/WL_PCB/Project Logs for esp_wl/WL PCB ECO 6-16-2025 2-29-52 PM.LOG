@@ -1,0 +1,55 @@
+Change Component Description : Designator=C1 Old Description=SR 100nF Ceramic Multilayer Cap,100V dc,+125C,X7R Dielectric,+/-10%,Through Hole New Description=SR 100nF Ceramic Multilayer Cap,100V dc,+125C,X7R Dielectric,+/-10%,Through Hole | AVX SR201C104KARTR
+Added Component: Designator=J?(SAMTEC_ESW-119-12-L-S)
+Add component (AddParameter): Name = "Availability"; Value = "Unavailable"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "ESW-119-12-L-S"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Price"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=J?(SAMTEC_ESW-119-12-L-S)
+Add component (AddParameter): Name = "Availability"; Value = "Unavailable"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "ESW-119-12-L-S"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Price"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Pin To Net: NetName=+3.3V Pin=J?-01
+Added Pin To Net: NetName=NetJ?_01 Pin=J?-01
+Added Pin To Net: NetName=NetJ?_02 Pin=J?-02
+Added Pin To Net: NetName=light_scl Pin=J?-03
+Added Pin To Net: NetName=NetJ?_03 Pin=J?-03
+Added Pin To Net: NetName=NetJ?_04 Pin=J?-04
+Added Pin To Net: NetName=NetJ?_05 Pin=J?-05
+Added Pin To Net: NetName=light_sda Pin=J?-06
+Added Pin To Net: NetName=NetJ?_06 Pin=J?-06
+Added Pin To Net: NetName=NetJ?_07 Pin=J?-07
+Added Pin To Net: NetName=NetJ?_08 Pin=J?-08
+Added Pin To Net: NetName=NetJ?_09 Pin=J?-09
+Added Pin To Net: NetName=temperature Pin=J?-09
+Added Pin To Net: NetName=NetJ?_10 Pin=J?-10
+Added Pin To Net: NetName=water_level Pin=J?-10
+Added Pin To Net: NetName=NetJ?_11 Pin=J?-11
+Added Pin To Net: NetName=NetJ?_12 Pin=J?-12
+Added Pin To Net: NetName=NetJ?_13 Pin=J?-13
+Added Pin To Net: NetName=NetJ?_14 Pin=J?-14
+Added Pin To Net: NetName=NetJ?_15 Pin=J?-15
+Added Pin To Net: NetName=NetJ?_16 Pin=J?-16
+Added Pin To Net: NetName=NetJ?_17 Pin=J?-17
+Added Pin To Net: NetName=NetJ?_18 Pin=J?-18
+Added Pin To Net: NetName=+5V protected Pin=J?-19
+Added Pin To Net: NetName=NetJ?_19 Pin=J?-19
+Add Net: Net with name "NetJ?_02" already exists
+Add Net: Net with name "NetJ?_04" already exists
+Add Net: Net with name "NetJ?_05" already exists
+Add Net: Net with name "NetJ?_07" already exists
+Add Net: Net with name "NetJ?_08" already exists
+Add Net: Net with name "NetJ?_11" already exists
+Add Net: Net with name "NetJ?_12" already exists
+Add Net: Net with name "NetJ?_13" already exists
+Add Net: Net with name "NetJ?_14" already exists
+Add Net: Net with name "NetJ?_15" already exists
+Add Net: Net with name "NetJ?_16" already exists
+Add Net: Net with name "NetJ?_17" already exists
+Add Net: Net with name "NetJ?_18" already exists
+Added Member To Class: ClassName=WL Member=Component J? ESW-119-12-L-S
+Added Member To Class: ClassName=WL Member=Component J? ESW-119-12-L-S

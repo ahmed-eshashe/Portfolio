@@ -1,0 +1,12 @@
+Change Component Designator: OldDesignator=IC? NewDesignator=IC1
+Added Component: Designator=IC?(TO170P470X1028X2142-5P)
+Add component (AddParameter): Name = "Arrow Part Number"; Value = "LM2576HVT-5.0/LF03"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Arrow Price/Stock"; Value = "https://www.arrow.com/en/products/lm2576hvt-5.0lf03/texas-instruments?region=nac"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Datasheet Link"; Value = "http://www.ti.com/lit/gpn/LM2576HV"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Height"; Value = "4.7mm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer_Name"; Value = "Texas Instruments"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer_Part_Number"; Value = "LM2576HVT-5.0/LF03"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Mouser Part Number"; Value = "926-LM2576HVT50LF03"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Mouser Price/Stock"; Value = "https://www.mouser.co.uk/ProductDetail/Texas-Instruments/LM2576HVT-5.0-LF03?qs=X1J7HmVL2ZHjV6fiiPNQKg%3D%3D"; VariantName = "[No Variations]"
+Added Member To Class: ClassName=Sheet1 Member=Component IC? LM2576HVT-5.0_LF03
+Added Room: Name=Sheet1

@@ -1,0 +1,33 @@
+Removed Pin From Net: NetName=Net _2 Pin=R1-1
+Removed Pin From Net: NetName=NetR1_2 Pin=R1-2
+Add Component: Footprint Not Found MY_E2.5-5mm
+Added Component: Designator=R1(MY_(1w)_0613_15)
+Add component (AddParameter): Name = "ASiD Part Number"; Value = "Res-AS"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "10K"; VariantName = "[No Variations]"
+Add Component: Footprint Not Found MY_(0.25w)_0207_10
+Added Component: Designator=R3(MY_(0.25w)_0207_10)
+Add component (AddParameter): Name = "ASiD Part Number"; Value = "Res-AS"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "220"; VariantName = "[No Variations]"
+Added Component: Designator=R?(MY_(1w)_0613_15)
+Add component (AddParameter): Name = "ASiD Part Number"; Value = "Res-AS"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "1K"; VariantName = "[No Variations]"
+Added Component: Designator=R?(MY_(1w)_0613_15)
+Add component (AddParameter): Name = "ASiD Part Number"; Value = "Res-AS"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "1K"; VariantName = "[No Variations]"
+Added Component: Designator=R?(MY_(1w)_0613_15)
+Add component (AddParameter): Name = "ASiD Part Number"; Value = "Res-AS"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "1K"; VariantName = "[No Variations]"
+Add Pin To Net: Unknown Pin: Pin C1-+
+Add Pin To Net: Unknown Pin: Pin C1--
+Added Pin To Net: NetName=Net _2 Pin=R1-1
+Added Pin To Net: NetName=NetR1_2 Pin=R1-2
+Add Pin To Net: Unknown Pin: Pin R2-1
+Add Pin To Net: Unknown Pin: Pin R2-2
+Added Pin To Net: NetName=NetQ1_2 Pin=R3-1
+Added Pin To Net: NetName=Net _1 Pin=R3-2
+Add Class Member: Failed to add class member : Component C1 1u
+Add Class Member: Failed to add class member : Component R2 220
+Added Member To Class: ClassName=BSPD_task Member=Component R3 220
+Added Member To Class: ClassName=BSPD_task Member=Component R? 1K
+Added Member To Class: ClassName=BSPD_task Member=Component R? 1K
+Added Member To Class: ClassName=BSPD_task Member=Component R? 1K

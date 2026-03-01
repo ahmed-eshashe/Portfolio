@@ -1,0 +1,27 @@
+Move Component(s) Origin to Grid
+Filename     : D:\Formula Tasks\BSPD\BSPD_task.PcbDoc
+Date         : 10/10/2022
+Time         : 8:18:52 PM
+Time Elapsed : 00:00:00
+
+
+    Small Component U3-7805 (4540mil,3645mil) on Top Layer - Component pads are OFF grid. No action taken.
+    DIP Component U2-SN74HC08N (4750mil,2935mil) on Top Layer - Component pads are OFF grid. No action taken.
+    DIP Component U1-LM358APE4 (3235mil,2980mil) on Top Layer - Component pads are OFF grid. No action taken.
+    Component RL1-TEXTELL-KBE-12V (3840mil,3135mil) on Top Layer - Component pads are OFF grid. No action taken.
+    Small Component R3-220 (5460mil,3010mil) on Top Layer - Component pads are OFF grid. No action taken.
+    Small Component R2-220 (5080mil,2610mil) on Top Layer - Component pads are OFF grid. No action taken.
+    Small Component R1-10K (5460mil,3145mil) on Top Layer - Component pads are OFF grid. No action taken.
+    Small Component Q1-BC547BP (5459.98mil,2800mil) on Top Layer - Component pads are OFF grid. No action taken.
+    Small Component P SENSOR-TBLOCK-I3 (2645mil,3810mil) on Top Layer - Component pads are OFF grid. No action taken.
+    Small Component P POT-100K (2680mil,3390mil) on Top Layer - Component pads are OFF grid. No action taken.
+    Small Component J2-BSPD SDC RELAY (3882.205mil,3790.315mil) on Top Layer - Component pads are OFF grid. No action taken.
+    Small Component J1-POWER 12V (5730mil,3790mil) on Top Layer - Component pads are OFF grid. No action taken.
+    Small Component D4-1N4007 (5170mil,3794mil) on Top Layer - Component pads are OFF grid. No action taken.
+    Small Component D3-1N4731A (5405mil,3400mil) on Top Layer - Component pads are OFF grid. No action taken.
+    Small Component D2-LED (4545mil,3330mil) on Top Layer - Component pads are OFF grid. No action taken.
+    Small Component D1-1N4007 (4485mil,2605mil) on Top Layer - Component pads are OFF grid. No action taken.
+    Small Component CURRENT                    SENSOR-TBLOCK-I3 (3230mil,3810mil) on Top Layer - Component pads are OFF grid. No action taken.
+    Small Component CURRENT POT-100K (3170mil,3385mil) on Top Layer - Component pads are OFF grid. No action taken.
+    Small Component C1-1u (4875mil,3390mil) on Top Layer - Component pads are OFF grid. No action taken.
+count : 19

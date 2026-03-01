@@ -1,0 +1,25 @@
+Removed Pin From Net: NetName=GND_mcu Pin=G13-2
+Removed Pin From Net: NetName=GND_mcu Pin=G23-2
+Removed Pin From Net: NetName=GND_mcu Pin=J5-01
+Removed Pin From Net: NetName=GND_mcu Pin=U1-J3-1
+Removed Member From Class: ClassName=Sheet1 Member=G12
+Removed Member From Class: ClassName=Sheet1 Member=G13
+Removed Member From Class: ClassName=Sheet1 Member=G23
+Added Pin To Net: NetName=GND_mcu Pin=batt_reg_in-2
+Added Pin To Net: NetName=GND_mcu Pin=batt_reg_out-2
+Added Pin To Net: NetName=GND_mcu Pin=C1-2
+Added Pin To Net: NetName=GND_mcu Pin=C2-2
+Added Pin To Net: NetName=GND_mcu Pin=current_signal-2
+Added Pin To Net: NetName=GND_mcu Pin=D1-2
+Added Pin To Net: NetName=GND_mcu Pin=IC1-3
+Added Pin To Net: NetName=GND_mcu Pin=IC1-5
+Added Pin To Net: NetName=GND_mcu Pin=IC2-4
+Added Pin To Net: NetName=GND_mcu Pin=Input_batt-2
+Added Pin To Net: NetName=GND_mcu Pin=R1-1
+Added Pin To Net: NetName=GND_mcu Pin=R5-2
+Added Pin To Net: NetName=GND_mcu Pin=voltage_signal-2
+Change Net Name : Old Net Name=GND_mcu New Net Name=GND
+Added Pin To Net: NetName=GND_mcu Pin=J5-01
+Added Pin To Net: NetName=GND_mcu Pin=U1-J3-1
+Added Net: Name=GND_mcu
+Added Rule: Name=Schematic Supply Nets_10

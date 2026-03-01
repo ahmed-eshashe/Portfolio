@@ -1,0 +1,104 @@
+Change Component Designator: OldDesignator=4.7K NewDesignator=R?
+Change Component Designator: OldDesignator=Input Power (5v) NewDesignator=J?
+Change Component Designator: OldDesignator=Input Power NewDesignator=J4
+Added Component: Designator=C?(ECE-A1HKA100I)
+Add component (AddParameter): Name = "ID"; Value = "25ZLH470MEFC10X12.5"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Link"; Value = "https://www.digikey.com/en/products/detail/rubycon/25ZLH470MEFC10X12-5/3563614"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "10uF, 50V"; VariantName = "[No Variations]"
+Added Component: Designator=J?(SAMTEC_ESW-119-12-L-S)
+Add component (AddParameter): Name = "Availability"; Value = "Unavailable"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "ESW-119-12-L-S"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Price"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=J?(SAMTEC_ESW-119-12-L-S)
+Add component (AddParameter): Name = "Availability"; Value = "Unavailable"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "ESW-119-12-L-S"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Price"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Pin To Net: NetName=+5 Pin=C?-1
+Added Pin To Net: NetName=GND Pin=C?-2
+Added Pin To Net: NetName=+3.3V Pin=J?-01
+Added Pin To Net: NetName=light_scl Pin=J?-03
+Added Pin To Net: NetName=light_sda Pin=J?-06
+Added Pin To Net: NetName=temperature Pin=J?-09
+Added Pin To Net: NetName=water_level Pin=J?-10
+Added Pin To Net: NetName=+5 Pin=J?-19
+Added Pin To Net: NetName=NetJ?_01 Pin=J?-01
+Added Pin To Net: NetName=NetJ?_01 Pin=U?-J3-1
+Added Net: Name=NetJ?_01
+Added Pin To Net: NetName=NetJ?_02 Pin=J?-02
+Added Pin To Net: NetName=NetJ?_02 Pin=U?-J3-2
+Added Net: Name=NetJ?_02
+Add Net: Net with name "NetJ?_02" already exists
+Added Pin To Net: NetName=NetJ?_03 Pin=J?-03
+Added Pin To Net: NetName=NetJ?_03 Pin=U?-J2-3
+Added Net: Name=NetJ?_03
+Added Pin To Net: NetName=NetJ?_04 Pin=J?-04
+Added Pin To Net: NetName=NetJ?_04 Pin=U?-J2-4
+Added Net: Name=NetJ?_04
+Add Net: Net with name "NetJ?_04" already exists
+Added Pin To Net: NetName=NetJ?_05 Pin=J?-05
+Added Pin To Net: NetName=NetJ?_05 Pin=U?-J3-5
+Added Net: Name=NetJ?_05
+Add Net: Net with name "NetJ?_05" already exists
+Added Pin To Net: NetName=NetJ?_06 Pin=J?-06
+Added Pin To Net: NetName=NetJ?_06 Pin=U?-J2-6
+Added Net: Name=NetJ?_06
+Added Pin To Net: NetName=NetJ?_07 Pin=J?-07
+Added Pin To Net: NetName=NetJ?_07 Pin=U?-J3-7
+Added Net: Name=NetJ?_07
+Add Net: Net with name "NetJ?_07" already exists
+Added Pin To Net: NetName=NetJ?_08 Pin=J?-08
+Added Pin To Net: NetName=NetJ?_08 Pin=U?-J2-8
+Added Net: Name=NetJ?_08
+Add Net: Net with name "NetJ?_08" already exists
+Added Pin To Net: NetName=NetJ?_09 Pin=J?-09
+Added Pin To Net: NetName=NetJ?_09 Pin=U?-J3-9
+Added Net: Name=NetJ?_09
+Added Pin To Net: NetName=NetJ?_10 Pin=J?-10
+Added Pin To Net: NetName=NetJ?_10 Pin=U?-J3-10
+Added Net: Name=NetJ?_10
+Added Pin To Net: NetName=NetJ?_11 Pin=J?-11
+Added Pin To Net: NetName=NetJ?_11 Pin=U?-J3-11
+Added Net: Name=NetJ?_11
+Add Net: Net with name "NetJ?_11" already exists
+Added Pin To Net: NetName=NetJ?_12 Pin=J?-12
+Added Pin To Net: NetName=NetJ?_12 Pin=U?-J3-12
+Added Net: Name=NetJ?_12
+Add Net: Net with name "NetJ?_12" already exists
+Added Pin To Net: NetName=NetJ?_13 Pin=J?-13
+Added Pin To Net: NetName=NetJ?_13 Pin=U?-J3-13
+Added Net: Name=NetJ?_13
+Add Net: Net with name "NetJ?_13" already exists
+Added Pin To Net: NetName=NetJ?_14 Pin=J?-14
+Added Pin To Net: NetName=NetJ?_14 Pin=U?-J3-14
+Added Net: Name=NetJ?_14
+Add Net: Net with name "NetJ?_14" already exists
+Added Pin To Net: NetName=NetJ?_15 Pin=J?-15
+Added Pin To Net: NetName=NetJ?_15 Pin=U?-J2-15
+Added Net: Name=NetJ?_15
+Add Net: Net with name "NetJ?_15" already exists
+Added Pin To Net: NetName=NetJ?_16 Pin=J?-16
+Added Pin To Net: NetName=NetJ?_16 Pin=U?-J3-16
+Added Net: Name=NetJ?_16
+Add Net: Net with name "NetJ?_16" already exists
+Added Pin To Net: NetName=NetJ?_17 Pin=J?-17
+Added Pin To Net: NetName=NetJ?_17 Pin=U?-J2-17
+Added Net: Name=NetJ?_17
+Add Net: Net with name "NetJ?_17" already exists
+Added Pin To Net: NetName=NetJ?_18 Pin=J?-18
+Added Pin To Net: NetName=NetJ?_18 Pin=U?-J2-18
+Added Net: Name=NetJ?_18
+Add Net: Net with name "NetJ?_18" already exists
+Added Pin To Net: NetName=NetJ?_19 Pin=J?-19
+Added Pin To Net: NetName=NetJ?_19 Pin=U?-J3-19
+Added Net: Name=NetJ?_19
+Added Member To Class: ClassName=Sheet1 Member=Component C? 10uF
+Added Member To Class: ClassName=Sheet1 Member=Component J4 Input Power
+Added Member To Class: ClassName=Sheet1 Member=Component J? ESW-119-12-L-S
+Added Member To Class: ClassName=Sheet1 Member=Component J? ESW-119-12-L-S
+Added Room: Name=Sheet1

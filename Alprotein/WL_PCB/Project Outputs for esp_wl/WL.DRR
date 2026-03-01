@@ -1,0 +1,26 @@
+----------------------------------------------------------------------------------------------------------------------------------
+NCDrill File Report For: WL.PcbDoc   7/15/2025  11:49:16 AM
+----------------------------------------------------------------------------------------------------------------------------------
+
+Layer Pair : Top Layer to Bottom Layer
+ASCII RoundHoles File : WL.TXT
+ASCII RectHoles File : WL-RectHoles.TXT
+
+Tool       Hole Size               Hole Tolerance               Hole Type       Hole Count   Plated         Tool Travel
+----------------------------------------------------------------------------------------------------------------------------------
+T1      0.7mm (28mil)                                             Round             2         PTH        2.00mm (0.08inch)
+T2      0.71mm (28mil)                                            Round             2         PTH        2.54mm (0.10inch)
+T3      0.75mm (30mil)                                            Round             2         PTH        2.00mm (0.08inch)
+T4      0.76mm (30mil)                                            Rectangle         3         PTH        29.45mm (1.16inch)
+T5      0.8mm (31mil)                                             Round             2         PTH        11.00mm (0.43inch)
+T6      0.85mm (33mil)                                            Round             2         PTH        3.50mm (0.14inch)
+T7      1.04mm (41mil)                                            Round             76        PTH        342.14mm (13.47inch)
+T8      1.118mm (44mil)                                           Round             2         PTH        10.16mm (0.40inch)
+T9      1.3mm (51mil)                                             Round             4         PTH        208.74mm (8.22inch)
+T10     1.4mm (55mil)                                             Round             3         PTH        10.00mm (0.39inch)
+T11     1.5mm (59mil)                                             Round             4         PTH        15.00mm (0.59inch)
+T12     2.4mm (94mil)                                             Round             4         PTH        225.74mm (8.89inch)
+----------------------------------------------------------------------------------------------------------------------------------
+Totals                                                                              106
+
+Total Processing Time (hh:mm:ss) : 00:00:00

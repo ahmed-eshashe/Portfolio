@@ -1,0 +1,21 @@
+Change Component Designator: OldDesignator=J8 NewDesignator=Humidity
+Change Component Designator: OldDesignator=J9 NewDesignator=UART0
+Change Component Designator: OldDesignator=J10 NewDesignator=I2C
+Change Component Designator: OldDesignator=J11 NewDesignator=Temperature
+Change Component Designator: OldDesignator=J12 NewDesignator=UART1
+Change Component Designator: OldDesignator=J13 NewDesignator=SPI
+Change Component Designator: OldDesignator=J14 NewDesignator=UART2
+Change Component Designator: OldDesignator=J15 NewDesignator=+5V
+Change Component Designator: OldDesignator=J16 NewDesignator=+3.3V
+Change Component Designator: OldDesignator=J17 NewDesignator=GND
+Change Net Name : Old Net Name=NetJ8_1 New Net Name=NetHumidity_1
+Change Net Name : Old Net Name=NetJ9_2 New Net Name=NetJ19_05
+Change Net Name : Old Net Name=NetJ9_3 New Net Name=NetJ19_04
+Change Net Name : Old Net Name=NetJ10_2 New Net Name=NetI2C_2
+Change Net Name : Old Net Name=NetJ10_3 New Net Name=NetI2C_3
+Change Net Name : Old Net Name=NetJ12_2 New Net Name=NetJ18_16
+Change Net Name : Old Net Name=NetJ12_3 New Net Name=NetJ18_17
+Change Net Name : Old Net Name=NetJ13_4 New Net Name=NetJ19_10
+Change Net Name : Old Net Name=NetJ14_2 New Net Name=NetJ19_12
+Change Net Name : Old Net Name=NetJ14_3 New Net Name=NetJ19_11
+Added Room: Name=Sheet1

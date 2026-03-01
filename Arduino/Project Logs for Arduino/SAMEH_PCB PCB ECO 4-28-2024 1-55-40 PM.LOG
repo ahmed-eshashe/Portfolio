@@ -1,0 +1,34 @@
+Change Component Description : Designator=X2 Old Description=Conn Data USB TypeB Socket 4Cnts RightAngle ThruHole Black New Description=Conn Data USB TypeB Socket 4Cnts RightAngle ThruHole Black | Amphenol FCI (Amphenol CS) 61729-1011BLF
+Added Component: Designator=IOL(PIN-HD_1X8)
+Add component (AddParameter): Name = "ID"; Value = "PIN-HD_1X8"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "Header, 8-Pin, Female"; VariantName = "[No Variations]"
+Added Component: Designator=POWER(PIN-HD_1X8)
+Add component (AddParameter): Name = "ID"; Value = "PIN-HD_1X8"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "Header, 8-Pin, Female"; VariantName = "[No Variations]"
+Added Pin To Net: NetName=IO_8 Pin=IOH-1
+Added Pin To Net: NetName=IO_9 Pin=IOH-2
+Added Pin To Net: NetName=SS Pin=IOH-3
+Added Pin To Net: NetName=IO_0 Pin=IOL-1
+Added Pin To Net: NetName=IO_1 Pin=IOL-2
+Added Pin To Net: NetName=IO_2 Pin=IOL-3
+Added Pin To Net: NetName=IO_3 Pin=IOL-4
+Added Pin To Net: NetName=IO_4 Pin=IOL-5
+Added Pin To Net: NetName=IO_5 Pin=IOL-6
+Added Pin To Net: NetName=IO_6 Pin=IOL-7
+Added Pin To Net: NetName=IO_7 Pin=IOL-8
+Added Pin To Net: NetName=8 Pin=POWER-2
+Added Pin To Net: NetName=+3V3 Pin=POWER-4
+Added Pin To Net: NetName=8 Pin=POWER-5
+Added Pin To Net: NetName=4 Pin=POWER-6
+Added Pin To Net: NetName=4 Pin=POWER-7
+Added Pin To Net: NetName=Vin Pin=POWER-8
+Add Net: Net with name "Reset_2" already exists
+Add Net: Net with name "Reset" already exists
+Added Member To Class: ClassName=U_connectors Member=Component IOL female header
+Added Member To Class: ClassName=U_connectors Member=Component POWER female header
+Added Room: Name=U_ATMEGA16U2-MUR
+Added Room: Name=U_ATMEGA328P-PU
+Added Room: Name=U_connectors
+Added Room: Name=U_LEDs
+Added Room: Name=U_Power
+Added Room: Name=U_Resistor Arrays

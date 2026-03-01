@@ -1,0 +1,20 @@
+Added Pin To Net: NetName=NetJ12_2 Pin=U1-J2-16
+Added Pin To Net: NetName=NetJ12_3 Pin=U1-J2-17
+Added Pin To Net: NetName=NetJ10_2 Pin=U1-J3-3
+Added Pin To Net: NetName=NetJ10_3 Pin=U1-J3-6
+Added Pin To Net: NetName=NetJ13_4 Pin=U1-J3-10
+Added Pin To Net: NetName=NetU1_J3-2 Pin=U1-J3-2
+Added Net: Name=NetU1_J3-2
+Added Pin To Net: NetName=NetU1_J3-8 Pin=U1-J3-8
+Added Net: Name=NetU1_J3-8
+Added Pin To Net: NetName=NetU1_J3-9 Pin=U1-J3-9
+Added Net: Name=NetU1_J3-9
+Added Member To Class: ClassName=Sheet1 Member=Component J2 282836-3
+Added Member To Class: ClassName=Sheet1 Member=Component J4 1935161
+Added Member To Class: ClassName=Sheet1 Member=Component J5 Voltage Signal
+Added Member To Class: ClassName=Sheet1 Member=Component J6 796683-4
+Added Member To Class: ClassName=Sheet1 Member=Component J7 5V Regulated
+Added Member To Class: ClassName=Sheet1 Member=Component J8 Humidity Sensor
+Added Member To Class: ClassName=Sheet1 Member=Component J9 UART0
+Added Member To Class: ClassName=Sheet1 Member=Component J10 I2C
+Added Room: Name=Sheet1

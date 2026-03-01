@@ -1,0 +1,13 @@
+Output: NC Drill Files
+Type  : NC Drill
+From  : Project [LVS1_BOARD_SAMEH.PrjPcb]
+   Generated File[LVS1_PCB_SAMEH.TXT]
+   Generated File[LVS1_PCB_SAMEH.DRL]
+   Generated File[LVS1_PCB_SAMEH.LDP]
+   Generated File[LVS1_PCB_SAMEH.DRR]
+
+
+Files Generated   : 4
+Documents Printed : 0
+
+Finished Output Generation At 5:11:12 PM On 12/23/2023

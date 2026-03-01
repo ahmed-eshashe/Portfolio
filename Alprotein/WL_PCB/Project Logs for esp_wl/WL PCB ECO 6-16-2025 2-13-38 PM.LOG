@@ -1,0 +1,27 @@
+Change Component Designator: OldDesignator=C? NewDesignator=C1
+Change Component Designator: OldDesignator=C? NewDesignator=C2
+Change Component Designator: OldDesignator=C? NewDesignator=C3
+Change Component Designator: OldDesignator=D? NewDesignator=D1
+Change Component Designator: OldDesignator=J? NewDesignator=J1
+Change Component Designator: OldDesignator=R? NewDesignator=R1
+Change Component Designator: OldDesignator=U? NewDesignator=U1
+Add Net: Net with name "NetJ?_02" already exists
+Add Net: Net with name "NetJ?_04" already exists
+Add Net: Net with name "NetJ?_05" already exists
+Add Net: Net with name "NetJ?_07" already exists
+Add Net: Net with name "NetJ?_08" already exists
+Add Net: Net with name "NetJ?_11" already exists
+Add Net: Net with name "NetJ?_12" already exists
+Add Net: Net with name "NetJ?_13" already exists
+Add Net: Net with name "NetJ?_14" already exists
+Add Net: Net with name "NetJ?_15" already exists
+Add Net: Net with name "NetJ?_16" already exists
+Add Net: Net with name "NetJ?_17" already exists
+Add Net: Net with name "NetJ?_18" already exists
+Change Class Name : Old Net Name=Sheet1 New Net Name=WL
+Added Member To Class: ClassName=WL Member=Component C1 SR201C104KARTR
+Added Member To Class: ClassName=WL Member=Component C2 4.7uF
+Added Member To Class: ClassName=WL Member=Component J? ESW-119-12-L-S
+Added Member To Class: ClassName=WL Member=Component J? ESW-119-12-L-S
+Change Room Name: Old Name=Sheet1 New Name=WL
+Change Room Scope: Old Scope=InComponentClass('Sheet1') New Scope=InComponentClass('WL')

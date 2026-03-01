@@ -1,0 +1,6 @@
+Change Component Designator: OldDesignator=GND1 NewDesignator=SPI
+Change Net Name : Old Net Name=NetGND1_1 New Net Name=NetJ19_10
+Change Net Name : Old Net Name=NetGND1_2 New Net Name=NetJ19_02
+Change Net Name : Old Net Name=NetGND1_3 New Net Name=NetJ19_08
+Change Net Name : Old Net Name=NetGND1_4 New Net Name=NetJ19_09
+Added Room: Name=Sheet1

@@ -1,0 +1,3 @@
+Added Pin To Net: NetName=WATER_RX_PIN Pin=Water_Level-3
+Added Pin To Net: NetName=WATER_TX_PIN Pin=Water_Level-4
+Added Room: Name=SP_schematic

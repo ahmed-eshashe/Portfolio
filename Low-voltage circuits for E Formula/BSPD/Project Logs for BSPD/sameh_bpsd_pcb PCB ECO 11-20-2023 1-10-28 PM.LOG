@@ -1,0 +1,20 @@
+Add Component: Footprint Not Found MY_E2.5-5mm
+Add Component: Footprint Not Found MY_(0.25w)_0207_10
+Add Component: Footprint Not Found MY_(0.25w)_0207_10
+Add Component: Footprint Not Found MY_(0.25w)_0207_10
+Added Component: Designator=R?(MY_(3w)_0817_22)
+Add component (AddParameter): Name = "ASiD Part Number"; Value = "Res-AS"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "1K"; VariantName = "[No Variations]"
+Add Pin To Net: Unknown Pin: Pin C1-+
+Add Pin To Net: Unknown Pin: Pin C1--
+Add Pin To Net: Unknown Pin: Pin R1-1
+Add Pin To Net: Unknown Pin: Pin R1-2
+Add Pin To Net: Unknown Pin: Pin R2-1
+Add Pin To Net: Unknown Pin: Pin R2-2
+Add Pin To Net: Unknown Pin: Pin R3-1
+Add Pin To Net: Unknown Pin: Pin R3-2
+Add Class Member: Failed to add class member : Component C1 1u
+Add Class Member: Failed to add class member : Component R1 10K
+Add Class Member: Failed to add class member : Component R2 220
+Add Class Member: Failed to add class member : Component R3 220
+Added Member To Class: ClassName=BSPD_task Member=Component R? 1K

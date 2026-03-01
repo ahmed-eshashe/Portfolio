@@ -1,0 +1,157 @@
+Removed Pin From Net: NetName=V_mcu_3.3V Pin=+3.3V-1
+Removed Pin From Net: NetName=V_mcu_3.3V Pin=+3.3V-2
+Removed Pin From Net: NetName=V_mcu_3.3V Pin=+3.3V-3
+Removed Pin From Net: NetName=V_mcu_3.3V Pin=+3.3V-4
+Removed Pin From Net: NetName=V_mcu_3.3V Pin=+3.3V-5
+Removed Pin From Net: NetName=V_mcu_3.3V Pin=+3.3V-6
+Removed Pin From Net: NetName=V_mcu_5V Pin=+5V-1
+Removed Pin From Net: NetName=V_mcu_5V Pin=+5V-2
+Removed Pin From Net: NetName=V_mcu_5V Pin=+5V-3
+Removed Pin From Net: NetName=V_mcu_5V Pin=+5V-4
+Removed Pin From Net: NetName=V_mcu_5V Pin=+5V-5
+Removed Pin From Net: NetName=V_mcu_5V Pin=+5V-6
+Removed Pin From Net: NetName=GND_mcu Pin=GND-1
+Removed Pin From Net: NetName=GND_mcu Pin=GND-2
+Removed Pin From Net: NetName=GND_mcu Pin=GND-3
+Removed Pin From Net: NetName=GND_mcu Pin=GND-4
+Removed Pin From Net: NetName=GND_mcu Pin=GND-5
+Removed Pin From Net: NetName=GND_mcu Pin=GND-6
+Removed Pin From Net: NetName=V_mcu_3.3V Pin=J18-01
+Removed Pin From Net: NetName=GND_mcu Pin=J18-14
+Removed Pin From Net: NetName=GND_mcu Pin=J19-01
+Removed Pin From Net: NetName=NetI2C_0_2 Pin=J19-03
+Removed Pin From Net: NetName=NetI2C_0_3 Pin=J19-06
+Removed Pin From Net: NetName=GND_mcu Pin=J19-07
+Removed Pin From Net: NetName=NetHumidity_1 Pin=J19-13
+Removed Member From Class: ClassName=Sheet1 Member=J18
+Removed Member From Class: ClassName=Sheet1 Member=J19
+Change Component Comment : Designator=J6 Old Comment=796683-4 New Comment=?
+Change Comment: Unknown Component : +3.3V
+Change Comment: Unknown Component : +5V
+Change Comment: Unknown Component : GND
+Change component parameters: Component "+3.3V" not found
+Change component parameters: Component "+5V" not found
+Change component parameters: Component "GND" not found
+Add Pin To Net: Unknown Pin: Pin +3.3V-01
+Add Pin To Net: Unknown Pin: Pin +3.3V-02
+Add Pin To Net: Unknown Pin: Pin +3.3V-03
+Add Pin To Net: Unknown Pin: Pin +3.3V-04
+Add Pin To Net: Unknown Pin: Pin +3.3V-05
+Add Pin To Net: Unknown Pin: Pin +3.3V-06
+Add Pin To Net: Unknown Pin: Pin +3.3V-07
+Add Pin To Net: Unknown Pin: Pin +3.3V-08
+Add Pin To Net: Unknown Pin: Pin +3.3V-09
+Add Pin To Net: Unknown Pin: Pin +3.3V-10
+Add Pin To Net: Unknown Pin: Pin +3.3V-11
+Add Pin To Net: Unknown Pin: Pin +3.3V-12
+Add Pin To Net: Unknown Pin: Pin +3.3V-13
+Add Pin To Net: Unknown Pin: Pin +3.3V-14
+Add Pin To Net: Unknown Pin: Pin +3.3V-15
+Add Pin To Net: Unknown Pin: Pin +3.3V-16
+Add Pin To Net: Unknown Pin: Pin +3.3V-17
+Add Pin To Net: Unknown Pin: Pin +3.3V-18
+Add Pin To Net: Unknown Pin: Pin +3.3V-19
+Add Pin To Net: Unknown Pin: Pin +5V-01
+Add Pin To Net: Unknown Pin: Pin +5V-02
+Add Pin To Net: Unknown Pin: Pin +5V-03
+Add Pin To Net: Unknown Pin: Pin +5V-04
+Add Pin To Net: Unknown Pin: Pin +5V-05
+Add Pin To Net: Unknown Pin: Pin +5V-06
+Add Pin To Net: Unknown Pin: Pin +5V-07
+Add Pin To Net: Unknown Pin: Pin +5V-08
+Add Pin To Net: Unknown Pin: Pin +5V-09
+Add Pin To Net: Unknown Pin: Pin +5V-10
+Add Pin To Net: Unknown Pin: Pin +5V-11
+Add Pin To Net: Unknown Pin: Pin +5V-12
+Add Pin To Net: Unknown Pin: Pin +5V-13
+Add Pin To Net: Unknown Pin: Pin +5V-14
+Add Pin To Net: Unknown Pin: Pin +5V-15
+Add Pin To Net: Unknown Pin: Pin +5V-16
+Add Pin To Net: Unknown Pin: Pin +5V-17
+Add Pin To Net: Unknown Pin: Pin +5V-18
+Add Pin To Net: Unknown Pin: Pin +5V-19
+Add Pin To Net: Unknown Pin: Pin GND-01
+Add Pin To Net: Unknown Pin: Pin GND-02
+Add Pin To Net: Unknown Pin: Pin GND-03
+Add Pin To Net: Unknown Pin: Pin GND-04
+Add Pin To Net: Unknown Pin: Pin GND-05
+Add Pin To Net: Unknown Pin: Pin GND-06
+Add Pin To Net: Unknown Pin: Pin GND-07
+Add Pin To Net: Unknown Pin: Pin GND-08
+Add Pin To Net: Unknown Pin: Pin GND-09
+Add Pin To Net: Unknown Pin: Pin GND-10
+Add Pin To Net: Unknown Pin: Pin GND-11
+Add Pin To Net: Unknown Pin: Pin GND-12
+Add Pin To Net: Unknown Pin: Pin GND-13
+Add Pin To Net: Unknown Pin: Pin GND-14
+Add Pin To Net: Unknown Pin: Pin GND-15
+Add Pin To Net: Unknown Pin: Pin GND-16
+Add Pin To Net: Unknown Pin: Pin GND-17
+Add Pin To Net: Unknown Pin: Pin GND-18
+Add Pin To Net: Unknown Pin: Pin GND-19
+Add Pin To Net: Unknown Pin: Pin J?-01
+Add Pin To Net: Unknown Pin: Pin J?-01
+Add Pin To Net: Unknown Pin: Pin J?-01
+Add Pin To Net: Unknown Pin: Pin J?-01
+Add Pin To Net: Unknown Pin: Pin J?-03
+Add Pin To Net: Unknown Pin: Pin J?-06
+Add Pin To Net: Unknown Pin: Pin J?-07
+Add Pin To Net: Unknown Pin: Pin J?-13
+Add Pin To Net: Unknown Pin: Pin J?-14
+Added Pin To Net: NetName=NetJ?_02 Pin=SPI-2
+Added Pin To Net: NetName=NetJ?_02 Pin=U1-J3-2
+Added Net: Name=NetJ?_02
+Add Net: Net with name "NetJ?_02" already exists
+Added Pin To Net: NetName=NetJ?_03 Pin=U1-J2-3
+Added Net: Name=NetJ?_03
+Added Pin To Net: NetName=NetJ?_04 Pin=U1-J2-4
+Added Net: Name=NetJ?_04
+Add Net: Net with name "NetJ?_04" already exists
+Added Pin To Net: NetName=NetJ?_05 Pin=U1-J3-5
+Added Pin To Net: NetName=NetJ?_05 Pin=UART0-2
+Added Net: Name=NetJ?_05
+Add Net: Net with name "NetJ?_05" already exists
+Added Pin To Net: NetName=NetJ?_06 Pin=Q4-1
+Added Pin To Net: NetName=NetJ?_06 Pin=U1-J2-6
+Added Net: Name=NetJ?_06
+Added Pin To Net: NetName=NetJ?_08 Pin=U1-J2-8
+Added Net: Name=NetJ?_08
+Add Net: Net with name "NetJ?_08" already exists
+Added Pin To Net: NetName=NetJ?_09 Pin=SPI-4
+Added Pin To Net: NetName=NetJ?_09 Pin=U1-J3-9
+Added Net: Name=NetJ?_09
+Add Net: Net with name "NetJ?_09" already exists
+Added Pin To Net: NetName=NetJ?_10 Pin=U1-J2-10
+Added Net: Name=NetJ?_10
+Add Net: Net with name "NetJ?_10" already exists
+Added Pin To Net: NetName=NetJ?_11 Pin=U1-J3-11
+Added Pin To Net: NetName=NetJ?_11 Pin=UART2-3
+Added Net: Name=NetJ?_11
+Add Net: Net with name "NetJ?_11" already exists
+Added Pin To Net: NetName=NetJ?_12 Pin=U1-J3-12
+Added Pin To Net: NetName=NetJ?_12 Pin=UART2-2
+Added Net: Name=NetJ?_12
+Add Net: Net with name "NetJ?_12" already exists
+Added Pin To Net: NetName=NetJ?_13 Pin=U1-J2-13
+Added Net: Name=NetJ?_13
+Added Pin To Net: NetName=NetJ?_14 Pin=U1-J3-14
+Added Net: Name=NetJ?_14
+Added Pin To Net: NetName=NetJ?_15 Pin=U1-J3-15
+Added Net: Name=NetJ?_15
+Add Net: Net with name "NetJ?_15" already exists
+Added Pin To Net: NetName=NetJ?_16 Pin=U1-J3-16
+Added Net: Name=NetJ?_16
+Add Net: Net with name "NetJ?_16" already exists
+Added Pin To Net: NetName=NetJ?_17 Pin=U1-J3-17
+Added Net: Name=NetJ?_17
+Add Net: Net with name "NetJ?_17" already exists
+Added Pin To Net: NetName=NetJ?_18 Pin=U1-J3-18
+Added Net: Name=NetJ?_18
+Add Net: Net with name "NetJ?_18" already exists
+Added Pin To Net: NetName=NetJ?_19 Pin=U1-J3-19
+Added Net: Name=NetJ?_19
+Add Class Member: Failed to add class member : Component J? TSW-119-26-S-S
+Add Class Member: Failed to add class member : Component J? TSW-119-26-S-S
+Add Class Member: Failed to add class member : Component J? TSW-119-26-S-S
+Add Class Member: Failed to add class member : Component J? TSW-119-26-S-S
+Added Room: Name=Sheet1

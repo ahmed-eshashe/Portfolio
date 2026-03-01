@@ -1,0 +1,12 @@
+Output: NC Drill Files
+Type  : NC Drill
+From  : PCB Document [LVS1.PcbDoc]
+   Generated File[LVS1.TXT]
+   Generated File[LVS1.LDP]
+   Generated File[LVS1.DRR]
+
+
+Files Generated   : 3
+Documents Printed : 0
+
+Finished Output Generation At 20:43:40 On 26/06/2022

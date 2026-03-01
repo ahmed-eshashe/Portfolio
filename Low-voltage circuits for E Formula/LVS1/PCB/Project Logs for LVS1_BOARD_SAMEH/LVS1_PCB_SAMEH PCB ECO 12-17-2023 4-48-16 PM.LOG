@@ -1,0 +1,75 @@
+Removed Pin From Net: NetName=+3.3V Pin=C2.2mF-+
+Remove Pin from Net: Failed to remove Pin
+Remove Pin from Net: Failed to remove Pin
+Removed Pin From Net: NetName=GND Pin=C2.2mF--
+Remove Pin from Net: Failed to remove Pin
+Remove Pin from Net: Failed to remove Pin
+Removed Pin From Net: NetName=GND Pin=J?-1
+Removed Pin From Net: NetName=IMD_LED Pin=J?-2
+Removed Pin From Net: NetName=AMS_LED Pin=J?-3
+Removed Pin From Net: NetName=12V FROM BSPD Pin=P?-1
+Removed Pin From Net: NetName=IMD_SIGNAL Pin=P?-2
+Removed Pin From Net: NetName=MAIN_EVMS_RELAY_IN Pin=P?-3
+Removed Pin From Net: NetName=AMS_SIGNAL Pin=P?-4
+Removed Pin From Net: NetName=AIR(+)_RELAY_IN Pin=P?-5
+Removed Pin From Net: NetName=PRE_CHARGE_RELAY_IN Pin=P?-6
+Removed Pin From Net: NetName=GND Pin=P?-7
+Removed Pin From Net: NetName=+12 Pin=U?-1
+Removed Pin From Net: NetName=NetR21_2 Pin=U?-2
+Removed Pin From Net: NetName=IMD_FB Pin=U?-3
+Removed Pin From Net: NetName=+3.3V Pin=U?-4
+Added Component: Designator=C1(MY_E2.5-6mm)
+Add component (AddParameter): Name = "ASiD Part Number"; Value = "C-AS"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "2200u"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Volte"; Value = "25v"; VariantName = "[No Variations]"
+Added Component: Designator=C2(MY_E2.5-6mm)
+Add component (AddParameter): Name = "ASiD Part Number"; Value = "C-AS"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "2200u"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Volte"; Value = "25v"; VariantName = "[No Variations]"
+Added Component: Designator=C5(MY_E2.5-6mm)
+Add component (AddParameter): Name = "ASiD Part Number"; Value = "C-AS"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "2200u"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Volte"; Value = "25v"; VariantName = "[No Variations]"
+Added Component: Designator=J1(PHOENIX_1935174)
+Add component (AddParameter): Name = "Availability"; Value = "Unavailable"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "{'manufacturer': u'Phoenix Contact'}"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "1935174"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Price"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=P1(My_1X07)
+Add component (AddParameter): Name = "ASiD Part Number"; Value = "Header 7-AS"; VariantName = "[No Variations]"
+Added Component: Designator=U1(DIL04)
+Add component (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/PC817X3NSZ9F/Sharp+Microelectronics/view-part/?ref=eda"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "Sharp Microelectronics"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "PC817X3NSZ9F"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "DIP-4 Sharp Microelectronics"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/PC817X3NSZ9F/Sharp+Microelectronics/view-part/?ref=snap"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Pin To Net: NetName=+12 Pin=C1-+
+Added Pin To Net: NetName=GND Pin=C1--
+Added Pin To Net: NetName=+3.3V Pin=C2-+
+Added Pin To Net: NetName=GND Pin=C2--
+Added Pin To Net: NetName=+5 Pin=C5-+
+Added Pin To Net: NetName=GND Pin=C5--
+Added Pin To Net: NetName=GND Pin=J1-1
+Added Pin To Net: NetName=IMD_LED Pin=J1-2
+Added Pin To Net: NetName=AMS_LED Pin=J1-3
+Added Pin To Net: NetName=12V FROM BSPD Pin=P1-1
+Added Pin To Net: NetName=IMD_SIGNAL Pin=P1-2
+Added Pin To Net: NetName=MAIN_EVMS_RELAY_IN Pin=P1-3
+Added Pin To Net: NetName=AMS_SIGNAL Pin=P1-4
+Added Pin To Net: NetName=AIR(+)_RELAY_IN Pin=P1-5
+Added Pin To Net: NetName=PRE_CHARGE_RELAY_IN Pin=P1-6
+Added Pin To Net: NetName=GND Pin=P1-7
+Added Pin To Net: NetName=+12 Pin=U1-1
+Added Pin To Net: NetName=NetR21_2 Pin=U1-2
+Added Pin To Net: NetName=IMD_FB Pin=U1-3
+Added Pin To Net: NetName=+3.3V Pin=U1-4
+Added Member To Class: ClassName=LVS1_SCH_SAMEH Member=Component C1 2200u
+Added Member To Class: ClassName=LVS1_SCH_SAMEH Member=Component C2 2200u
+Added Member To Class: ClassName=LVS1_SCH_SAMEH Member=Component C5 2200u
+Added Member To Class: ClassName=LVS1_SCH_SAMEH Member=Component J1 1935174
+Added Member To Class: ClassName=LVS1_SCH_SAMEH Member=Component P1 Header 7
+Added Member To Class: ClassName=LVS1_SCH_SAMEH Member=Component U1 PC817X3NSZ9F
+Added Room: Name=LVS1_SCH_SAMEH

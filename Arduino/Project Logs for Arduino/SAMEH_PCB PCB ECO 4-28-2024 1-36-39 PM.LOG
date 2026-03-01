@@ -1,0 +1,24 @@
+Add Pin To Net: Unknown Pin: Pin IOL-1
+Add Pin To Net: Unknown Pin: Pin IOL-2
+Add Pin To Net: Unknown Pin: Pin IOL-3
+Add Pin To Net: Unknown Pin: Pin IOL-4
+Add Pin To Net: Unknown Pin: Pin IOL-5
+Add Pin To Net: Unknown Pin: Pin IOL-6
+Add Pin To Net: Unknown Pin: Pin IOL-7
+Add Pin To Net: Unknown Pin: Pin IOL-8
+Add Pin To Net: Unknown Pin: Pin Power-2
+Add Pin To Net: Unknown Pin: Pin Power-4
+Add Pin To Net: Unknown Pin: Pin Power-5
+Add Pin To Net: Unknown Pin: Pin Power-6
+Add Pin To Net: Unknown Pin: Pin Power-7
+Add Pin To Net: Unknown Pin: Pin Power-8
+Add Net: Net with name "Reset_2" already exists
+Add Net: Net with name "Reset" already exists
+Add Class Member: Failed to add class member : Component IOL
+Add Class Member: Failed to add class member : Component Power P1
+Added Room: Name=U_ATMEGA16U2-MUR
+Added Room: Name=U_ATMEGA328P-PU
+Added Room: Name=U_connectors
+Added Room: Name=U_LEDs
+Added Room: Name=U_Power
+Added Room: Name=U_Resistor Arrays

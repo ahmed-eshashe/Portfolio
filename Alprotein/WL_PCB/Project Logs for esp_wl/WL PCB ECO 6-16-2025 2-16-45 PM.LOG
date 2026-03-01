@@ -1,0 +1,65 @@
+Removed Pin From Net: NetName=+3.3V Pin=J?-01
+Removed Pin From Net: NetName=NetJ?_01 Pin=J?-01
+Removed Pin From Net: NetName=light_scl Pin=J?-03
+Removed Pin From Net: NetName=NetJ?_03 Pin=J?-03
+Removed Pin From Net: NetName=NetJ?_04 Pin=J?-04
+Removed Pin From Net: NetName=light_sda Pin=J?-06
+Removed Pin From Net: NetName=NetJ?_06 Pin=J?-06
+Removed Pin From Net: NetName=NetJ?_08 Pin=J?-08
+Removed Pin From Net: NetName=NetJ?_09 Pin=J?-09
+Removed Pin From Net: NetName=temperature Pin=J?-09
+Removed Pin From Net: NetName=NetJ?_10 Pin=J?-10
+Removed Pin From Net: NetName=water_level Pin=J?-10
+Removed Pin From Net: NetName=NetJ?_15 Pin=J?-15
+Removed Pin From Net: NetName=NetJ?_17 Pin=J?-17
+Removed Pin From Net: NetName=NetJ?_18 Pin=J?-18
+Removed Pin From Net: NetName=+5V protected Pin=J?-19
+Removed Pin From Net: NetName=NetJ?_19 Pin=J?-19
+Removed Pin From Net: NetName=NetJ?_02 Pin=U1-J3-2
+Removed Pin From Net: NetName=NetJ?_05 Pin=U1-J3-5
+Removed Pin From Net: NetName=NetJ?_07 Pin=U1-J3-7
+Removed Pin From Net: NetName=NetJ?_11 Pin=U1-J3-11
+Removed Pin From Net: NetName=NetJ?_12 Pin=U1-J3-12
+Removed Pin From Net: NetName=NetJ?_13 Pin=U1-J3-13
+Removed Pin From Net: NetName=NetJ?_14 Pin=U1-J3-14
+Removed Pin From Net: NetName=NetJ?_16 Pin=U1-J3-16
+Add Pin To Net: Unknown Pin: Pin J?-01
+Add Pin To Net: Unknown Pin: Pin J?-01
+Add Pin To Net: Unknown Pin: Pin J?-03
+Add Pin To Net: Unknown Pin: Pin J?-03
+Add Pin To Net: Unknown Pin: Pin J?-04
+Add Pin To Net: Unknown Pin: Pin J?-06
+Add Pin To Net: Unknown Pin: Pin J?-06
+Add Pin To Net: Unknown Pin: Pin J?-08
+Add Pin To Net: Unknown Pin: Pin J?-09
+Add Pin To Net: Unknown Pin: Pin J?-09
+Add Pin To Net: Unknown Pin: Pin J?-10
+Add Pin To Net: Unknown Pin: Pin J?-10
+Add Pin To Net: Unknown Pin: Pin J?-15
+Add Pin To Net: Unknown Pin: Pin J?-17
+Add Pin To Net: Unknown Pin: Pin J?-18
+Add Pin To Net: Unknown Pin: Pin J?-19
+Add Pin To Net: Unknown Pin: Pin J?-19
+Added Pin To Net: NetName=NetJ?_02 Pin=U1-J2-2
+Added Pin To Net: NetName=NetJ?_05 Pin=U1-J2-5
+Added Pin To Net: NetName=NetJ?_07 Pin=U1-J2-7
+Added Pin To Net: NetName=NetJ?_11 Pin=U1-J2-11
+Added Pin To Net: NetName=NetJ?_12 Pin=U1-J2-12
+Added Pin To Net: NetName=NetJ?_13 Pin=U1-J2-13
+Added Pin To Net: NetName=NetJ?_14 Pin=U1-J2-14
+Added Pin To Net: NetName=NetJ?_16 Pin=U1-J2-16
+Add Net: Net with name "NetJ?_02" already exists
+Add Net: Net with name "NetJ?_04" already exists
+Add Net: Net with name "NetJ?_05" already exists
+Add Net: Net with name "NetJ?_07" already exists
+Add Net: Net with name "NetJ?_08" already exists
+Add Net: Net with name "NetJ?_11" already exists
+Add Net: Net with name "NetJ?_12" already exists
+Add Net: Net with name "NetJ?_13" already exists
+Add Net: Net with name "NetJ?_14" already exists
+Add Net: Net with name "NetJ?_15" already exists
+Add Net: Net with name "NetJ?_16" already exists
+Add Net: Net with name "NetJ?_17" already exists
+Add Net: Net with name "NetJ?_18" already exists
+Add Class Member: Failed to add class member : Component J? ESW-119-12-L-S
+Add Class Member: Failed to add class member : Component J? ESW-119-12-L-S

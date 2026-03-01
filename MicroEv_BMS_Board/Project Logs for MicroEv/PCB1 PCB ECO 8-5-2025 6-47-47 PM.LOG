@@ -1,0 +1,7 @@
+Removed Pin From Net: NetName=V_bat_sens Pin=1-2
+Removed Member From Class: ClassName=Sheet1 Member=1
+Added Pin To Net: NetName=V_bat_sens Pin=R?-2
+Added Pin To Net: NetName=NetInput_batt_3 Pin=Input_batt-3
+Added Pin To Net: NetName=NetInput_batt_3 Pin=R3-2
+Added Pin To Net: NetName=NetInput_batt_3 Pin=R?-1
+Added Net: Name=NetInput_batt_3

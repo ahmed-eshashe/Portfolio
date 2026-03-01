@@ -1,0 +1,81 @@
+Removed Pin From Net: NetName=NetQ1_1 Pin=Q1-3
+Removed Pin From Net: NetName=NetQ1_1 Pin=Q?-3
+Change Component Comment : Designator=J? Old Comment=1935161 New Comment=5V Regulated
+Change Component Designator: OldDesignator=C? NewDesignator=C1
+Change Component Designator: OldDesignator=C? NewDesignator=C2
+Change Component Designator: OldDesignator=D? NewDesignator=D1
+Change Component Designator: OldDesignator=IC? NewDesignator=IC1
+Change Component Designator: OldDesignator=IC? NewDesignator=IC2
+Change Component Designator: OldDesignator=J? NewDesignator=J1
+Change Component Designator: OldDesignator=J? NewDesignator=J2
+Change Component Designator: OldDesignator=J? NewDesignator=J4
+Change Component Designator: OldDesignator=J? NewDesignator=J5
+Change Component Designator: OldDesignator=L? NewDesignator=L1
+Change Component Designator: OldDesignator=Q? NewDesignator=Q2
+Change Component Designator: OldDesignator=Q? NewDesignator=Q3
+Change Component Designator: OldDesignator=Q? NewDesignator=Q4
+Change Component Designator: OldDesignator=R? NewDesignator=R1
+Change Component Designator: OldDesignator=R? NewDesignator=R2
+Change Component Designator: OldDesignator=R? NewDesignator=R3
+Change Component Designator: OldDesignator=R? NewDesignator=R4
+Change Component Designator: OldDesignator=R? NewDesignator=R5
+Change Component Designator: OldDesignator=U? NewDesignator=U1
+Change Component Designator: OldDesignator=VR? NewDesignator=VR1
+Added Component: Designator=J3(1935161)
+Add component (AddParameter): Name = "DigiKey Link"; Value = "https://www.digikey.com/en/products/detail/phoenix-contact/1935161/568614?s=N4IgTCBcDaIIwE4DMBWOA2OACEBdAvkA"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "2 Screw Terminals"; VariantName = "[No Variations]"
+Added Component: Designator=J6(2828363)
+Add component (AddParameter): Name = "Arrow Part Number"; Value = "282836-3"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Arrow Price/Stock"; Value = "https://www.arrow.com/en/products/282836-3/te-connectivity?utm_currency=USD&region=europe"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Datasheet Link"; Value = "https://www.te.com/commerce/DocumentDelivery/DDEController?Action=srchrtrv&DocNm=1-1773458-1_EURO_STYLE_QRG&DocType=Data%20Sheet&DocLang=English&PartCntxt=282836-3&DocFormat=pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Height"; Value = "10mm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer_Name"; Value = "TE Connectivity"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer_Part_Number"; Value = "282836-3"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Mouser Part Number"; Value = "571-2828363"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Mouser Price/Stock"; Value = "https://www.mouser.co.uk/ProductDetail/TE-Connectivity/282836-3?qs=A%252Bip%252BNCYi6PbXzB92YbbqQ%3D%3D"; VariantName = "[No Variations]"
+Added Component: Designator=J7(2828363)
+Add component (AddParameter): Name = "Arrow Part Number"; Value = "282836-3"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Arrow Price/Stock"; Value = "https://www.arrow.com/en/products/282836-3/te-connectivity?utm_currency=USD&region=europe"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Datasheet Link"; Value = "https://www.te.com/commerce/DocumentDelivery/DDEController?Action=srchrtrv&DocNm=1-1773458-1_EURO_STYLE_QRG&DocType=Data%20Sheet&DocLang=English&PartCntxt=282836-3&DocFormat=pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Height"; Value = "10mm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer_Name"; Value = "TE Connectivity"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer_Part_Number"; Value = "282836-3"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Mouser Part Number"; Value = "571-2828363"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Mouser Price/Stock"; Value = "https://www.mouser.co.uk/ProductDetail/TE-Connectivity/282836-3?qs=A%252Bip%252BNCYi6PbXzB92YbbqQ%3D%3D"; VariantName = "[No Variations]"
+Added Pin To Net: NetName=GND_mcu Pin=J6-2
+Added Pin To Net: NetName=V_mcu Pin=J6-3
+Change Net Name : Old Net Name=NetD?_1 New Net Name=NetD1_1
+Change Net Name : Old Net Name=NetIC?_1 New Net Name=NetIC2_1
+Change Net Name : Old Net Name=NetIC?_2 New Net Name=NetIC2_2
+Change Net Name : Old Net Name=NetIC?_3 New Net Name=NetIC2_3
+Change Net Name : Old Net Name=NetIC?_5 New Net Name=NetIC2_5
+Change Net Name : Old Net Name=NetIC?_6 New Net Name=NetIC2_6
+Change Net Name : Old Net Name=NetIC?_8 New Net Name=NetIC2_8
+Change Net Name : Old Net Name=NetJ?_3 New Net Name=NetJ4_3
+Change Net Name : Old Net Name=NetJ?_4 New Net Name=NetJ4_4
+Change Net Name : Old Net Name=NetQ?_1 New Net Name=NetQ3_1
+Change Net Name : Old Net Name=NetQ?_2 New Net Name=NetQ2_2
+Added Pin To Net: NetName=NetJ6_1 Pin=J6-1
+Added Pin To Net: NetName=NetJ6_1 Pin=U1-J3-13
+Added Net: Name=NetJ6_1
+Added Pin To Net: NetName=NetQ1_3 Pin=Q1-3
+Added Pin To Net: NetName=NetQ1_3 Pin=Q2-3
+Added Net: Name=NetQ1_3
+Added Pin To Net: NetName=NetQ4_1 Pin=Q4-1
+Added Pin To Net: NetName=NetQ4_1 Pin=U1-J2-6
+Added Net: Name=NetQ4_1
+Added Member To Class: ClassName=Sheet1 Member=Component C1 ECA-1JM102
+Added Member To Class: ClassName=Sheet1 Member=Component IC2 LM1458N
+Added Member To Class: ClassName=Sheet1 Member=Component J2 1935161
+Added Member To Class: ClassName=Sheet1 Member=Component J3 1935161
+Added Member To Class: ClassName=Sheet1 Member=Component J4 796683-4
+Added Member To Class: ClassName=Sheet1 Member=Component J5 5V Regulated
+Added Member To Class: ClassName=Sheet1 Member=Component J6 Humidity Sensor
+Added Member To Class: ClassName=Sheet1 Member=Component J7 Temperature Sensor
+Added Member To Class: ClassName=Sheet1 Member=Component Q2 FQP30N06L
+Added Member To Class: ClassName=Sheet1 Member=Component Q4 FQP30N06L
+Added Member To Class: ClassName=Sheet1 Member=Component R1 CFR0W4J0225A50
+Added Member To Class: ClassName=Sheet1 Member=Component R3 CFR0W4J0225A50
+Added Member To Class: ClassName=Sheet1 Member=Component R4 CFR0W4J0225A50
+Added Member To Class: ClassName=Sheet1 Member=Component R5 ROX1SJ1K8
+Added Room: Name=Sheet1

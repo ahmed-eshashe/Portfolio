@@ -1,0 +1,71 @@
+Net Status Report
+Filename     : E:\Science\Engineering\Electronics\Courses\Electronics Design Bootcamp\Arduino Project\Arduino\SAMEH_PCB.PcbDoc
+Date         : 4/28/2024
+Time         : 7:02:53 PM
+Time Elapsed : 00:00:00
+
+Nets, Layer, Length
+    +3V3, Signal Layers Only, 38.5373mm
+    4, Signal Layers Only, 30.1651mm
+    8, Signal Layers Only, 293.4223mm
+    AD_0, Signal Layers Only, 9.309mm
+    AD_1, Signal Layers Only, 9.309mm
+    AD_2, Signal Layers Only, 9.309mm
+    AD_3, Signal Layers Only, 9.309mm
+    AD_4, Signal Layers Only, 76.2821mm
+    AD_5, Signal Layers Only, 79.1992mm
+    AREF, Signal Layers Only, 66.0719mm
+    CMP, Signal Layers Only, 8.4129mm
+    D+, Signal Layers Only, 29.1569mm
+    D-, Signal Layers Only, 17.5971mm
+    DTR, Signal Layers Only, 29.1505mm
+    GATE_CMD, Signal Layers Only, 19.6585mm
+    IO_0, Signal Layers Only, 49.4597mm
+    IO_1, Signal Layers Only, 38.6684mm
+    IO_2, Signal Layers Only, 40.4115mm
+    IO_3, Signal Layers Only, 41.7547mm
+    IO_4, Signal Layers Only, 35.7094mm
+    IO_5, Signal Layers Only, 37.623mm
+    IO_6, Signal Layers Only, 37.623mm
+    IO_7, Signal Layers Only, 37.623mm
+    IO_8, Signal Layers Only, 52.6595mm
+    IO_9, Signal Layers Only, 57.799mm
+    L13, Signal Layers Only, 40.3894mm
+    M8RXD, Signal Layers Only, 60.1667mm
+    M8TXD, Signal Layers Only, 49.8783mm
+    MISO, Signal Layers Only, 89.5363mm
+    MISO_2, Signal Layers Only, 56.8359mm
+    MOSI, Signal Layers Only, 67.2995mm
+    MOSI_2, Signal Layers Only, 51.0305mm
+    NetC5_2, Signal Layers Only, 16.8281mm
+    NetD1_1, Signal Layers Only, 34.9299mm
+    PB_4, Signal Layers Only, 5.0425mm
+    PB_5, Signal Layers Only, 7.8065mm
+    PB_6, Signal Layers Only, 4.2274mm
+    PB_7, Signal Layers Only, 11.7157mm
+    PowerIn, Signal Layers Only, 17.5424mm
+    RD+, Signal Layers Only, 4.0193mm
+    RD-, Signal Layers Only, 8.3036mm
+    RN1D-2, Signal Layers Only, 61.6141mm
+    RN2A-2, Signal Layers Only, 2.3mm
+    RN2B-2, Signal Layers Only, 10.2869mm
+    RN2C-2, Signal Layers Only, 4.9093mm
+    RN4C-2, Signal Layers Only, 4.4866mm
+    RXLED, Signal Layers Only, 9.8434mm
+    Reset, Signal Layers Only, 75.5511mm
+    Reset_2, Signal Layers Only, 41.4703mm
+    SCK, Signal Layers Only, 106.5319mm
+    SCK_2, Signal Layers Only, 51.4514mm
+    SS, Signal Layers Only, 60.7524mm
+    TP_VUCAP, Signal Layers Only, 7.2723mm
+    TXLED, Signal Layers Only, 8.793mm
+    UGND, Signal Layers Only, 63.1105mm
+    USBVCC, Signal Layers Only, 13.9967mm
+    USHIELD, Signal Layers Only, 42.6116mm
+    Vin, Signal Layers Only, 17.7231mm
+    XTAL_1, Signal Layers Only, 5.3644mm
+    XTAL_1_2, Signal Layers Only, 26.0503mm
+    XTAL_2, Signal Layers Only, 5.2732mm
+    XTAL_2_2, Signal Layers Only, 12.2932mm
+    XUSB, Signal Layers Only, 17.9315mm
+count : 63

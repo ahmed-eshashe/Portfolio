@@ -1,0 +1,17 @@
+Change Component Designator: OldDesignator=R? NewDesignator=R1
+Add Component: Footprint Not Found MY_E2.5-5mm
+Add Component: Footprint Not Found MY_(0.25w)_0207_10
+Add Component: Footprint Not Found MY_(0.25w)_0207_10
+Add Pin To Net: Unknown Pin: Pin C1-+
+Add Pin To Net: Unknown Pin: Pin C1--
+Added Pin To Net: NetName=Net _2 Pin=R1-1
+Add Pin To Net: Unknown Pin: Pin R2-1
+Add Pin To Net: Unknown Pin: Pin R2-2
+Add Pin To Net: Unknown Pin: Pin R3-1
+Add Pin To Net: Unknown Pin: Pin R3-2
+Added Pin To Net: NetName=NetR1_2 Pin=R1-2
+Added Pin To Net: NetName=NetR1_2 Pin=U-3
+Added Net: Name=NetR1_2
+Add Class Member: Failed to add class member : Component C1 1u
+Add Class Member: Failed to add class member : Component R2 220
+Add Class Member: Failed to add class member : Component R3 220

@@ -1,0 +1,2 @@
+Change Component Designator: OldDesignator=ESP32 NewDesignator=U?
+Added Pin To Net: NetName=+3.3V Pin=U?-J5_19

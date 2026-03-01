@@ -1,0 +1,38 @@
+Removed Pin From Net: NetName=WATER_RX_PIN Pin=EC-1
+Removed Pin From Net: NetName=WATER_TX_PIN Pin=EC-2
+Removed Pin From Net: NetName=GND Pin=Water_Level-2
+Removed Pin From Net: NetName=WATER_RX_PIN Pin=Water_Level-3
+Removed Pin From Net: NetName=WATER_TX_PIN Pin=Water_Level-4
+Change Component Footprint: Designator=EC Old Footprint=1935161 New Footprint=TE_796683-4
+Change Component Comment : Designator=EC Old Comment=EC Sensor New Comment=
+Change component parameters: Designator = "EC" ("EC"); Footprint = "1935161"; UniqueID = "\CHUINAQL" ("\CHUINAQL")
+Change component parameters (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/796683-4/TE+Connectivity/view-part/?ref=eda"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "EU_RoHS_Compliance"; Value = "Compliant with Exemptions"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "MF"; Value = "TE Connectivity"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "MP"; Value = "796683-4"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Package"; Value = "None"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/796683-4/TE+Connectivity/view-part/?ref=snap"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=DO(TE_1776118-3)
+Add component (AddParameter): Name = "Availability"; Value = "In Stock"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/1776118-3/TE+Connectivity+AMP+Connectors/view-part/?ref=eda"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "EU_RoHS_Compliance"; Value = "Compliant with Exemptions"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "TE Connectivity"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "1776118-3"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Price"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Purchase-URL"; Value = "https://pricing.snapeda.com/search/part/1776118-3/?ref=eda"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/1776118-3/TE+Connectivity+AMP+Connectors/view-part/?ref=snap"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Pin To Net: NetName=+5V protected Pin=DO-1
+Added Pin To Net: NetName=Gravity_DO Pin=DO-2
+Added Pin To Net: NetName=GND Pin=DO-3
+Added Pin To Net: NetName=+5V protected Pin=EC-1
+Added Pin To Net: NetName=EC_RX_PIN Pin=EC-2
+Added Pin To Net: NetName=EC_TX_PIN Pin=EC-3
+Added Pin To Net: NetName=GND Pin=EC-4
+Added Pin To Net: NetName=WATER_RX_PIN Pin=Water_Level-2
+Added Pin To Net: NetName=WATER_TX_PIN Pin=Water_Level-3
+Added Pin To Net: NetName=GND Pin=Water_Level-4
+Added Member To Class: ClassName=SP_schematic Member=Component DO DO Sensor
+Added Room: Name=SP_schematic

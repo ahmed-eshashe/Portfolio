@@ -1,0 +1,9 @@
+Removed Pin From Net: NetName=+5 Pin=C1-2
+Change Component Designator: OldDesignator=4.7K R NewDesignator=R1
+Add Component: Footprint Not Found CAPPRD350W60D800H1150
+Added Pin To Net: NetName=+5V protected Pin=C1-2
+Add Pin To Net: Unknown Pin: Pin C4-N
+Add Pin To Net: Unknown Pin: Pin C4-P
+Add Class Member: Failed to add class member : Component C4 EEUHD1H101
+Added Member To Class: ClassName=WL Member=Component J3 ESW-119-12-L-S
+Added Room: Name=WL

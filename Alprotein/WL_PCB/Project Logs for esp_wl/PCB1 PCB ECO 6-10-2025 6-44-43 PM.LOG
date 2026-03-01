@@ -1,0 +1,5 @@
+Change Component Designator: OldDesignator=  NewDesignator=J4
+Change Component Designator: OldDesignator=J1 NewDesignator=Water
+Change Component Designator: OldDesignator=J2 NewDesignator=Temperature
+Change Component Designator: OldDesignator=J3 NewDesignator=Light
+Added Room: Name=Sheet1

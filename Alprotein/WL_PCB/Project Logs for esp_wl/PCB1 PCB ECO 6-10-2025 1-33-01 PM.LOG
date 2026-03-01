@@ -1,0 +1,5 @@
+Added Component: Designator=J?(1935161)
+Add component (AddParameter): Name = "DigiKey Link"; Value = "https://www.digikey.com/en/products/detail/phoenix-contact/1935161/568614?s=N4IgTCBcDaIIwE4DMBWOA2OACEBdAvkA"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "2 Screw Terminals"; VariantName = "[No Variations]"
+Added Class: Name=Sheet1
+Added Room: Name=Sheet1

@@ -1,0 +1,14 @@
+Change Component Designator: OldDesignator=J? NewDesignator=J9
+Added Component: Designator=J8(1935161)
+Add component (AddParameter): Name = "DigiKey Link"; Value = "https://www.digikey.com/en/products/detail/phoenix-contact/1935161/568614?s=N4IgTCBcDaIIwE4DMBWOA2OACEBdAvkA"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "2 Screw Terminals"; VariantName = "[No Variations]"
+Added Component: Designator=J10(1935161)
+Add component (AddParameter): Name = "DigiKey Link"; Value = "https://www.digikey.com/en/products/detail/phoenix-contact/1935161/568614?s=N4IgTCBcDaIIwE4DMBWOA2OACEBdAvkA"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "2 Screw Terminals"; VariantName = "[No Variations]"
+Added Pin To Net: NetName=NetIC2_6 Pin=J8-1
+Added Pin To Net: NetName=GND_sens Pin=J8-2
+Added Pin To Net: NetName=NetIC2_1 Pin=J10-1
+Added Pin To Net: NetName=GND_sens Pin=J10-2
+Added Member To Class: ClassName=Sheet1 Member=Component J8 Current Signal
+Added Member To Class: ClassName=Sheet1 Member=Component J10 Voltage Signal
+Added Room: Name=Sheet1

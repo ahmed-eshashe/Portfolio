@@ -1,0 +1,18 @@
+Change Designator: Invalid Designator
+Added Component: Designator=C1(MY_E2.5-7mm)
+Add component (AddParameter): Name = "ASiD Part Number"; Value = "C-AS"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "1u"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Volte"; Value = "25v"; VariantName = "[No Variations]"
+Added Pin To Net: NetName=GND Pin=C1--
+Change Net Name : Old Net Name=Net _1 New Net Name=Net_1
+Added Pin To Net: NetName=Net_2 Pin= -2
+Added Pin To Net: NetName=Net_2 Pin=C1-+
+Added Pin To Net: NetName=Net_2 Pin=R1-1
+Added Net: Name=Net_2
+Added Member To Class: ClassName=BSPD_task Member=Component C1 1u
+Added Member To Class: ClassName=BSPD_task Member=Component D1 1N4007
+Added Member To Class: ClassName=BSPD_task Member=Component J3 PRESSURE SENSOR
+Added Member To Class: ClassName=BSPD_task Member=Component K? SRD-05VDC-SL-C
+Added Member To Class: ClassName=BSPD_task Member=Component R1 10K
+Add Class Member: Failed to add class member : Component  1N4731A
+Added Room: Name=BSPD_task

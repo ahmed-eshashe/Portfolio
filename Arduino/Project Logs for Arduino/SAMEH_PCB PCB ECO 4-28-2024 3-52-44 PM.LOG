@@ -1,0 +1,9 @@
+Change Component Description : Designator=X2 Old Description=Conn Data USB TypeB Socket 4Cnts RightAngle ThruHole Black New Description=Conn Data USB TypeB Socket 4Cnts RightAngle ThruHole Black | Amphenol FCI (Amphenol CS) 61729-1011BLF
+Add Net: Net with name "Reset_2" already exists
+Add Net: Net with name "Reset" already exists
+Added Room: Name=U_ATMEGA16U2-MUR
+Added Room: Name=U_ATMEGA328P-PU
+Added Room: Name=U_connectors
+Added Room: Name=U_LEDs
+Added Room: Name=U_Power
+Added Room: Name=U_Resistor Arrays

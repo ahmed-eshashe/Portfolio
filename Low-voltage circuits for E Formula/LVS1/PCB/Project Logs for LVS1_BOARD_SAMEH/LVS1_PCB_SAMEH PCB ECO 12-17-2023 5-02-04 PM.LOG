@@ -1,0 +1,75 @@
+Remove Pin from Net: Failed to remove Pin
+Removed Pin From Net: NetName=+5 Pin=C2.2mF-+
+Remove Pin from Net: Failed to remove Pin
+Removed Pin From Net: NetName=GND Pin=C2.2mF--
+Remove Pin from Net: Failed to remove Pin
+Remove Pin from Net: Failed to remove Pin
+Change Component Designator: OldDesignator=J? NewDesignator=J1
+Change Component Designator: OldDesignator=P? NewDesignator=P1
+Change Component Designator: OldDesignator=R_1K NewDesignator=R2
+Change Component Designator: OldDesignator=R_1K NewDesignator=R3
+Change Component Designator: OldDesignator=R_1K NewDesignator=R4
+Change Component Designator: OldDesignator=R_1K NewDesignator=R5
+Change Component Designator: OldDesignator=R_1K NewDesignator=R6
+Change Component Designator: OldDesignator=R_1K NewDesignator=R7
+Change Component Designator: OldDesignator=R_1K NewDesignator=R8
+Change Component Designator: OldDesignator=R_1K NewDesignator=R9
+Change Component Designator: OldDesignator=R_1K NewDesignator=R10
+Change Component Designator: OldDesignator=R_1K NewDesignator=R11
+Change Component Designator: OldDesignator=R_1K NewDesignator=R12
+Change Component Designator: OldDesignator=R_1K NewDesignator=R15
+Change Component Designator: OldDesignator=R_1K NewDesignator=R16
+Change Component Designator: OldDesignator=R_1K NewDesignator=R17
+Change Component Designator: OldDesignator=R_1K NewDesignator=R18
+Change Component Designator: OldDesignator=R_1K NewDesignator=R19
+Change Component Designator: OldDesignator=R_1K NewDesignator=R20
+Change Component Designator: OldDesignator=R_1K NewDesignator=R21
+Change Component Designator: OldDesignator=R_1K NewDesignator=R22
+Change Component Designator: OldDesignator=R_1K NewDesignator=R23
+Change Component Designator: OldDesignator=R_1K NewDesignator=R24
+Change Component Designator: OldDesignator=U? NewDesignator=U1
+Added Component: Designator=C4(MY_E2.5-6mm)
+Add component (AddParameter): Name = "ASiD Part Number"; Value = "C-AS"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "2200u"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Volte"; Value = "25v"; VariantName = "[No Variations]"
+Added Component: Designator=C5(MY_E2.5-6mm)
+Add component (AddParameter): Name = "ASiD Part Number"; Value = "C-AS"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "2200u"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Volte"; Value = "25v"; VariantName = "[No Variations]"
+Added Component: Designator=C6(MY_E2.5-6mm)
+Add component (AddParameter): Name = "ASiD Part Number"; Value = "C-AS"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "2200u"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Volte"; Value = "25v"; VariantName = "[No Variations]"
+Added Pin To Net: NetName=+3.3V Pin=C4-+
+Added Pin To Net: NetName=GND Pin=C4--
+Added Pin To Net: NetName=+5 Pin=C5-+
+Added Pin To Net: NetName=GND Pin=C5--
+Added Pin To Net: NetName=+12 Pin=C6-+
+Added Pin To Net: NetName=GND Pin=C6--
+Added Member To Class: ClassName=LVS1_SCH_SAMEH Member=Component C3
+Added Member To Class: ClassName=LVS1_SCH_SAMEH Member=Component C4
+Added Member To Class: ClassName=LVS1_SCH_SAMEH Member=Component C4 2200u
+Added Member To Class: ClassName=LVS1_SCH_SAMEH Member=Component C5 2200u
+Added Member To Class: ClassName=LVS1_SCH_SAMEH Member=Component C6 2200u
+Added Member To Class: ClassName=LVS1_SCH_SAMEH Member=Component CAN 1935161
+Added Member To Class: ClassName=LVS1_SCH_SAMEH Member=Component R2 MFR-25FBF52-1K
+Added Member To Class: ClassName=LVS1_SCH_SAMEH Member=Component R4 MFR-25FBF52-1K
+Added Member To Class: ClassName=LVS1_SCH_SAMEH Member=Component R5 MFR-25FBF52-1K
+Added Member To Class: ClassName=LVS1_SCH_SAMEH Member=Component R6 MFR-25FBF52-1K
+Added Member To Class: ClassName=LVS1_SCH_SAMEH Member=Component R7 MFR-25FBF52-1K
+Added Member To Class: ClassName=LVS1_SCH_SAMEH Member=Component R8 MFR-25FBF52-1K
+Added Member To Class: ClassName=LVS1_SCH_SAMEH Member=Component R9 MFR-25FBF52-1K
+Added Member To Class: ClassName=LVS1_SCH_SAMEH Member=Component R10 MFR-25FBF52-1K
+Added Member To Class: ClassName=LVS1_SCH_SAMEH Member=Component R11 MFR-25FBF52-1K
+Added Member To Class: ClassName=LVS1_SCH_SAMEH Member=Component R12 Res2_2
+Added Member To Class: ClassName=LVS1_SCH_SAMEH Member=Component R15 Res2_2
+Added Member To Class: ClassName=LVS1_SCH_SAMEH Member=Component R16 Res2_2
+Added Member To Class: ClassName=LVS1_SCH_SAMEH Member=Component R17 Res2_2
+Added Member To Class: ClassName=LVS1_SCH_SAMEH Member=Component R18 Res2_2
+Added Member To Class: ClassName=LVS1_SCH_SAMEH Member=Component R19 Res2_2
+Added Member To Class: ClassName=LVS1_SCH_SAMEH Member=Component R20 Res2_2
+Added Member To Class: ClassName=LVS1_SCH_SAMEH Member=Component R21 Res2_2
+Added Member To Class: ClassName=LVS1_SCH_SAMEH Member=Component R22 Res2_2
+Added Member To Class: ClassName=LVS1_SCH_SAMEH Member=Component R23 Res2_2
+Added Member To Class: ClassName=LVS1_SCH_SAMEH Member=Component R24 Res2_2
+Added Room: Name=LVS1_SCH_SAMEH

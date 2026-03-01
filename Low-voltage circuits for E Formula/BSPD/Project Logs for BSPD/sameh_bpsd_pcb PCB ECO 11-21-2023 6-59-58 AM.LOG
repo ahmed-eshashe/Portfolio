@@ -1,0 +1,4 @@
+Change Component Footprint: Designator=C1 Old Footprint=MY_E2.5-7mm New Footprint=MY_E2.5-5mm
+Change Designator: Invalid Designator
+Add Class Member: Failed to add class member : Component  1N4731A
+Added Room: Name=BSPD_task

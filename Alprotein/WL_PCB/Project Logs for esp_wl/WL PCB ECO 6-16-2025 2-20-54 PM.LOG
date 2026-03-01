@@ -1,0 +1,61 @@
+Removed Pin From Net: NetName=+5 Pin=D1-A
+Removed Pin From Net: NetName=+5V protected Pin=D1-C
+Removed Member From Class: ClassName=WL Member=D1
+Added Component: Designator=D?(DO41-10)
+Add component (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/1N5819/STMicroelectronics/view-part/?ref=eda"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "STMicroelectronics"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "1N5819"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "DO-41 ON Semiconductor"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/1N5819/STMicroelectronics/view-part/?ref=snap"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=J?(DO41-10)
+Add component (AddParameter): Name = "Availability"; Value = "Unavailable"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "ESW-119-12-L-S"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Price"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Pin To Net: NetName=+5 Pin=D?-A
+Added Pin To Net: NetName=+5V protected Pin=D?-C
+Add Pin To Net: Unknown Pin: Pin J?-01
+Add Pin To Net: Unknown Pin: Pin J?-01
+Add Pin To Net: Unknown Pin: Pin J?-02
+Add Pin To Net: Unknown Pin: Pin J?-03
+Add Pin To Net: Unknown Pin: Pin J?-03
+Add Pin To Net: Unknown Pin: Pin J?-04
+Add Pin To Net: Unknown Pin: Pin J?-05
+Add Pin To Net: Unknown Pin: Pin J?-06
+Add Pin To Net: Unknown Pin: Pin J?-06
+Add Pin To Net: Unknown Pin: Pin J?-07
+Add Pin To Net: Unknown Pin: Pin J?-08
+Add Pin To Net: Unknown Pin: Pin J?-09
+Add Pin To Net: Unknown Pin: Pin J?-09
+Add Pin To Net: Unknown Pin: Pin J?-10
+Add Pin To Net: Unknown Pin: Pin J?-10
+Add Pin To Net: Unknown Pin: Pin J?-11
+Add Pin To Net: Unknown Pin: Pin J?-12
+Add Pin To Net: Unknown Pin: Pin J?-13
+Add Pin To Net: Unknown Pin: Pin J?-14
+Add Pin To Net: Unknown Pin: Pin J?-15
+Add Pin To Net: Unknown Pin: Pin J?-16
+Add Pin To Net: Unknown Pin: Pin J?-17
+Add Pin To Net: Unknown Pin: Pin J?-18
+Add Pin To Net: Unknown Pin: Pin J?-19
+Add Pin To Net: Unknown Pin: Pin J?-19
+Add Net: Net with name "NetJ?_02" already exists
+Add Net: Net with name "NetJ?_04" already exists
+Add Net: Net with name "NetJ?_05" already exists
+Add Net: Net with name "NetJ?_07" already exists
+Add Net: Net with name "NetJ?_08" already exists
+Add Net: Net with name "NetJ?_11" already exists
+Add Net: Net with name "NetJ?_12" already exists
+Add Net: Net with name "NetJ?_13" already exists
+Add Net: Net with name "NetJ?_14" already exists
+Add Net: Net with name "NetJ?_15" already exists
+Add Net: Net with name "NetJ?_16" already exists
+Add Net: Net with name "NetJ?_17" already exists
+Add Net: Net with name "NetJ?_18" already exists
+Added Member To Class: ClassName=WL Member=Component D? 1N5819
+Added Member To Class: ClassName=WL Member=Component J? ESW-119-12-L-S
+Added Member To Class: ClassName=WL Member=Component J? ESW-119-12-L-S
+Added Member To Class: ClassName=WL Member=Component J? ESW-119-12-L-S

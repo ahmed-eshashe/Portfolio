@@ -1,0 +1,5 @@
+Change Component Designator: OldDesignator=J1 NewDesignator=SDC RELAY
+Change Component Designator: OldDesignator=J2 NewDesignator=CURRENT
+Change Component Designator: OldDesignator=J NewDesignator=POWER 12V
+Change Component Designator: OldDesignator=PRESSURE SENSOR NewDesignator=PRESSURE
+Change Net Name : Old Net Name=NetJ1_1 New Net Name=NetK?_NO

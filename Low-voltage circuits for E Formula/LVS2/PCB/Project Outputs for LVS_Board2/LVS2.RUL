@@ -1,0 +1,25 @@
+DRC Rules Export File for PCB: D:\Formula'24\Assigned Tasks'24\Assigned Tasks_24\LVS2\PCB_Project\LVS_Board21 2023\LVS2.PcbDoc
+RuleKind=Clearance|RuleName=poly|Scope=Board|Minimum=393.70
+RuleKind=Clearance|RuleName=Clearance|Scope=Board|Minimum=10.00
+RuleKind=Width|RuleName=Width_AIR(+)_REL|Scope=Board|Minimum=40.00
+RuleKind=Width|RuleName=Width_AIR(-)_FB|Scope=Board|Minimum=40.00
+RuleKind=Width|RuleName=Width_AIR(+)_FB|Scope=Board|Minimum=40.00
+RuleKind=Width|RuleName=Width_ST_BTN_SIG|Scope=Board|Minimum=15.00
+RuleKind=Width|RuleName=Width_SKIDPAD_BTN_SIG|Scope=Board|Minimum=15.00
+RuleKind=Width|RuleName=Width_RTD_BTN_SIG|Scope=Board|Minimum=15.00
+RuleKind=Width|RuleName=Width_RFE_EN_SIG|Scope=Board|Minimum=15.00
+RuleKind=Width|RuleName=Width_PRE_CHG_FB_SIG|Scope=Board|Minimum=15.00
+RuleKind=Width|RuleName=Width_DC_I/P 90_SIG|Scope=Board|Minimum=15.00
+RuleKind=Width|RuleName=Width_NETAPPS_1,2_SIG|Scope=Board|Minimum=15.00
+RuleKind=Width|RuleName=Width_MOTOR_PWM_O/P_SIG|Scope=Board|Minimum=15.00
+RuleKind=Width|RuleName=Width_FRG_EN_SIG|Scope=Board|Minimum=15.00
+RuleKind=Width|RuleName=Width_END_BTN_SIG|Scope=Board|Minimum=15.00
+RuleKind=Width|RuleName=Width_DC_I/P 60_SIG|Scope=Board|Minimum=15.00
+RuleKind=Width|RuleName=Width_BMC_ERR_SIG|Scope=Board|Minimum=15.00
+RuleKind=Width|RuleName=Width_AIR_FB_SIG|Scope=Board|Minimum=15.00
+RuleKind=Width|RuleName=Width_AIR(+)_FB_SIG|Scope=Board|Minimum=15.00
+RuleKind=Width|RuleName=Width_PWR_3.3V|Scope=Board|Minimum=30.00
+RuleKind=Width|RuleName=Width_PWR_12V|Scope=Board|Minimum=35.00
+RuleKind=SolderMaskExpansion|RuleName=SolderMaskExpansion|Scope=Board|Minimum=4.00
+RuleKind=Width|RuleName=Width_ACC_BTN_SIG|Scope=Board|Minimum=15.00
+RuleKind=ShortCircuit|RuleName=ShortCircuit|Scope=Board|Allowed=0

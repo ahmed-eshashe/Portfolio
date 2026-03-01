@@ -1,0 +1,10 @@
+Removed Member From Class: ClassName=Sheet1 Member=J14
+Change Component Designator: OldDesignator=J8 NewDesignator=G12
+Change Component Designator: OldDesignator=J9 NewDesignator=V_REG_13
+Change Component Designator: OldDesignator=J10 NewDesignator=G13
+Change Component Designator: OldDesignator=J11 NewDesignator=G23
+Change Component Designator: OldDesignator=J12 NewDesignator=V23
+Change Component Designator: OldDesignator=J13 NewDesignator=C23
+Change Net Name : Old Net Name=NetIC2_1 New Net Name=NetC23_1
+Change Net Name : Old Net Name=NetJ12_2 New Net Name=NetV23_2
+Added Room: Name=Sheet1

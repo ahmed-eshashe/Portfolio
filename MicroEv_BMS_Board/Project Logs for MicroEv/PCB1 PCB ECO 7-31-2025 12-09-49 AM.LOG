@@ -1,0 +1,32 @@
+Change Component Designator: OldDesignator=I2C NewDesignator=I2C_1
+Added Component: Designator=I2C_0(HDRV4W63P0X254_1X4_1016X250X950P)
+Add component (AddParameter): Name = "Arrow Part Number"; Value = "826629-4"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Arrow Price/Stock"; Value = "https://www.arrow.com/en/products/826629-4/te-connectivity?utm_currency=USD&region=europe"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Datasheet Link"; Value = "https://componentsearchengine.com/Datasheets/2/826629-4.pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Height"; Value = "9.5mm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer_Name"; Value = "TE Connectivity"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer_Part_Number"; Value = "826629-4"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Mouser Part Number"; Value = "571-826629-4"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Mouser Price/Stock"; Value = "https://www.mouser.co.uk/ProductDetail/TE-Connectivity/826629-4?qs=FazuUmncXom81cYQ0o6zwQ%3D%3D"; VariantName = "[No Variations]"
+Added Component: Designator=I2C_2(HDRV4W63P0X254_1X4_1016X250X950P)
+Add component (AddParameter): Name = "Arrow Part Number"; Value = "826629-4"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Arrow Price/Stock"; Value = "https://www.arrow.com/en/products/826629-4/te-connectivity?utm_currency=USD&region=europe"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Datasheet Link"; Value = "https://componentsearchengine.com/Datasheets/2/826629-4.pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Height"; Value = "9.5mm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer_Name"; Value = "TE Connectivity"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer_Part_Number"; Value = "826629-4"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Mouser Part Number"; Value = "571-826629-4"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Mouser Price/Stock"; Value = "https://www.mouser.co.uk/ProductDetail/TE-Connectivity/826629-4?qs=FazuUmncXom81cYQ0o6zwQ%3D%3D"; VariantName = "[No Variations]"
+Added Pin To Net: NetName=GND_mcu Pin=I2C_0-1
+Added Pin To Net: NetName=NetI2C_2 Pin=I2C_0-2
+Added Pin To Net: NetName=NetI2C_3 Pin=I2C_0-3
+Added Pin To Net: NetName=V_mcu_5V Pin=I2C_0-4
+Added Pin To Net: NetName=GND_mcu Pin=I2C_2-1
+Added Pin To Net: NetName=NetI2C_2 Pin=I2C_2-2
+Added Pin To Net: NetName=NetI2C_3 Pin=I2C_2-3
+Added Pin To Net: NetName=V_mcu_5V Pin=I2C_2-4
+Change Net Name : Old Net Name=NetI2C_2 New Net Name=NetI2C_0_2
+Change Net Name : Old Net Name=NetI2C_3 New Net Name=NetI2C_0_3
+Added Member To Class: ClassName=Sheet1 Member=Component I2C_0 I2C
+Added Member To Class: ClassName=Sheet1 Member=Component I2C_2 I2C
+Added Room: Name=Sheet1

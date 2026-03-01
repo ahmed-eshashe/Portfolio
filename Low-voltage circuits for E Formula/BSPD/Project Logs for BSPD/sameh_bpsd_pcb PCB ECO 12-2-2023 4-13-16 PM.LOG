@@ -1,0 +1,20 @@
+Removed Pin From Net: NetName=NetD1_K Pin=Q1-1
+Removed Pin From Net: NetName=GND Pin=Q1-3
+Change Component Footprint: Designator=Q1 Old Footprint=TO-226-AA New Footprint=TO92-EBC
+Change Component Comment : Designator=Q1 Old Comment=BC547BP New Comment=BC549*
+Change Component Designator: OldDesignator=1uF  NewDesignator=C2
+Change Component Designator: OldDesignator=Cermaic 100n NewDesignator=C3
+Change component parameters: Designator = "Q1" ("Q1"); Footprint = "TO-226-AA"; UniqueID = "\TDOOGWDS" ("\TDOOGWDS")
+Change component parameters (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/BC549/Onsemi/view-part/?ref=eda"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "MF"; Value = "ON"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "MP"; Value = "BC549"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Package"; Value = "E-PKG AXIAL-LEADED-2 ON Semiconductor"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/BC549/Onsemi/view-part/?ref=snap"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Pin To Net: NetName=NetD1_K Pin=Q1-C
+Added Pin To Net: NetName=GND Pin=Q1-E
+Added Pin To Net: NetName=NetQ1_B Pin=Q1-B
+Added Pin To Net: NetName=NetQ1_B Pin=R 220-1
+Added Net: Name=NetQ1_B
+Added Member To Class: ClassName=BSPD_task Member=Component C2 1u
+Added Room: Name=BSPD_task

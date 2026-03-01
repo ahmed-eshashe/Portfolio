@@ -1,0 +1,38 @@
+Removed Pin From Net: NetName=V_regulated Pin=C1-1
+Removed Pin From Net: NetName=V_battery_reg Pin=C2-1
+Removed Pin From Net: NetName=V_battery_reg Pin=IC1-1
+Removed Pin From Net: NetName=NetD1_1 Pin=IC1-2
+Removed Pin From Net: NetName=GND_reg Pin=IC1-3
+Removed Pin From Net: NetName=V_regulated Pin=IC1-4
+Removed Pin From Net: NetName=GND_reg Pin=IC1-5
+Change Component Footprint: Designator=C2 Old Footprint=CAPPRD500W60D1025H1400 New Footprint=CAPPRD750W85D1600H2700
+Change Component Footprint: Designator=C1 Old Footprint=CAPPRD750W85D1600H2700 New Footprint=CAPPRD500W60D1025H1400
+Change Component Comment : Designator=C1 Old Comment=ECA-1JM102 New Comment=ELXZ630ELL101MJC5S
+Change Component Comment : Designator=C2 Old Comment=ELXZ630ELL101MJC5S New Comment=ECA-1JM102
+Change Component Designator: OldDesignator=IC? NewDesignator=IC1
+Change component parameters: Designator = "C1" ("C1"); Footprint = "CAPPRD750W85D1600H2700"; UniqueID = "\XWKIPEAF" ("\XWKIPEAF")
+Change component parameters (AddParameter): Name = "Arrow Part Number"; Value = "ELXZ630ELL101MJC5S"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Arrow Price/Stock"; Value = "https://www.arrow.com/en/products/elxz630ell101mjc5s/united-chemi-con?region=nac"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Datasheet Link"; Value = "https://componentsearchengine.com/Datasheets/1/ELXZ630ELL101MJC5S.pdf"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Height"; Value = "14mm"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer_Name"; Value = "Chemi-Con"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer_Part_Number"; Value = "ELXZ630ELL101MJC5S"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Mouser Part Number"; Value = "661-ELXZ630ELL101MJC"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Mouser Price/Stock"; Value = "https://www.mouser.co.uk/ProductDetail/United-Chemi-Con/ELXZ630ELL101MJC5S?qs=8LsMxZbc%2FVcA3hsRdXKXLg%3D%3D"; VariantName = "[No Variations]"
+Change component parameters: Designator = "C2" ("C2"); Footprint = "CAPPRD500W60D1025H1400"; UniqueID = "\VWWDWICO" ("\VWWDWICO")
+Change component parameters (AddParameter): Name = "Arrow Part Number"; Value = "ECA-1JM102"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Arrow Price/Stock"; Value = "https://www.arrow.com/en/products/eca-1jm102/panasonic"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Datasheet Link"; Value = "http://industrial.panasonic.com/cdbs/www-data/pdf/RDF0000/ABA0000C1218.pdf"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Height"; Value = "27mm"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer_Name"; Value = "Panasonic"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer_Part_Number"; Value = "ECA-1JM102"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Mouser Part Number"; Value = "667-ECA-1JM102"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Mouser Price/Stock"; Value = "https://www.mouser.co.uk/ProductDetail/Panasonic/ECA-1JM102?qs=EZwXiknEaqTHw%252BmBjjudqg%3D%3D"; VariantName = "[No Variations]"
+Added Pin To Net: NetName=V_battery_reg Pin=C1-1
+Added Pin To Net: NetName=V_regulated Pin=C2-1
+Added Pin To Net: NetName=V_battery_reg Pin=IC1-1
+Added Pin To Net: NetName=NetD1_1 Pin=IC1-2
+Added Pin To Net: NetName=GND_reg Pin=IC1-3
+Added Pin To Net: NetName=V_regulated Pin=IC1-4
+Added Pin To Net: NetName=GND_reg Pin=IC1-5
+Added Room: Name=Sheet1

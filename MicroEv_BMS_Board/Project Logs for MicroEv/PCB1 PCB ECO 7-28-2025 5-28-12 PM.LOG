@@ -1,0 +1,100 @@
+Added Component: Designator=J?(7966834)
+Add component (AddParameter): Name = "Arrow Part Number"; Value = "796683-4"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Arrow Price/Stock"; Value = "https://www.arrow.com/en/products/796683-4/te-connectivity"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Datasheet Link"; Value = "https://www.te.com/commerce/DocumentDelivery/DDEController?Action=srchrtrv&DocNm=1-1773458-1_EURO_STYLE_QRG&DocType=Data%20Sheet&DocLang=English&PartCntxt=796683-4&DocFormat=pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Height"; Value = "15.45mm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer_Name"; Value = "TE Connectivity"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer_Part_Number"; Value = "796683-4"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Mouser Part Number"; Value = "571-796683-4"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Mouser Price/Stock"; Value = "https://www.mouser.co.uk/ProductDetail/TE-Connectivity/796683-4?qs=OL7aVb8O99WVuCGQu0ojRg%3D%3D"; VariantName = "[No Variations]"
+Added Component: Designator=J?(1935161)
+Add component (AddParameter): Name = "DigiKey Link"; Value = "https://www.digikey.com/en/products/detail/phoenix-contact/1935161/568614?s=N4IgTCBcDaIIwE4DMBWOA2OACEBdAvkA"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "2 Screw Terminals"; VariantName = "[No Variations]"
+Added Component: Designator=Q1(TO254P470X1016X2019-3P)
+Add component (AddParameter): Name = "Arrow Part Number"; Value = "FQP30N06L"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Arrow Price/Stock"; Value = "https://www.arrow.com/en/products/fqp30n06l/on-semiconductor?region=europe"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Datasheet Link"; Value = "https://www.onsemi.com/pub/Collateral/FQP30N06L-D.pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Height"; Value = "4.7mm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer_Name"; Value = "onsemi"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer_Part_Number"; Value = "FQP30N06L"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Mouser Part Number"; Value = "512-FQP30N06L"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Mouser Price/Stock"; Value = "https://www.mouser.co.uk/ProductDetail/onsemi-Fairchild/FQP30N06L?qs=%252Beu4QTTVkDqugBwFplJ%252Bug%3D%3D"; VariantName = "[No Variations]"
+Added Component: Designator=Q?(TO254P470X1016X2019-3P)
+Add component (AddParameter): Name = "Arrow Part Number"; Value = "FQP30N06L"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Arrow Price/Stock"; Value = "https://www.arrow.com/en/products/fqp30n06l/on-semiconductor?region=europe"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Datasheet Link"; Value = "https://www.onsemi.com/pub/Collateral/FQP30N06L-D.pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Height"; Value = "4.7mm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer_Name"; Value = "onsemi"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer_Part_Number"; Value = "FQP30N06L"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Mouser Part Number"; Value = "512-FQP30N06L"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Mouser Price/Stock"; Value = "https://www.mouser.co.uk/ProductDetail/onsemi-Fairchild/FQP30N06L?qs=%252Beu4QTTVkDqugBwFplJ%252Bug%3D%3D"; VariantName = "[No Variations]"
+Added Component: Designator=Q?(TO254P470X1016X2019-3P)
+Add component (AddParameter): Name = "Arrow Part Number"; Value = "FQP30N06L"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Arrow Price/Stock"; Value = "https://www.arrow.com/en/products/fqp30n06l/on-semiconductor?region=europe"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Datasheet Link"; Value = "https://www.onsemi.com/pub/Collateral/FQP30N06L-D.pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Height"; Value = "4.7mm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer_Name"; Value = "onsemi"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer_Part_Number"; Value = "FQP30N06L"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Mouser Part Number"; Value = "512-FQP30N06L"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Mouser Price/Stock"; Value = "https://www.mouser.co.uk/ProductDetail/onsemi-Fairchild/FQP30N06L?qs=%252Beu4QTTVkDqugBwFplJ%252Bug%3D%3D"; VariantName = "[No Variations]"
+Added Component: Designator=Q?(TO254P470X1016X2019-3P)
+Add component (AddParameter): Name = "Arrow Part Number"; Value = "FQP30N06L"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Arrow Price/Stock"; Value = "https://www.arrow.com/en/products/fqp30n06l/on-semiconductor?region=europe"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Datasheet Link"; Value = "https://www.onsemi.com/pub/Collateral/FQP30N06L-D.pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Height"; Value = "4.7mm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer_Name"; Value = "onsemi"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer_Part_Number"; Value = "FQP30N06L"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Mouser Part Number"; Value = "512-FQP30N06L"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Mouser Price/Stock"; Value = "https://www.mouser.co.uk/ProductDetail/onsemi-Fairchild/FQP30N06L?qs=%252Beu4QTTVkDqugBwFplJ%252Bug%3D%3D"; VariantName = "[No Variations]"
+Added Component: Designator=U?(MODULE_ESP32-DEVKITC-32D)
+Add component (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/ESP32-DEVKITC-32D/Espressif+Systems/view-part/?ref=eda"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "Espressif Systems"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "ESP32-DEVKITC-32D"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/ESP32-DEVKITC-32D/Espressif+Systems/view-part/?ref=snap"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Pin To Net: NetName=GND_mcu Pin=J?-2
+Added Pin To Net: NetName=GND_mcu Pin=J?-2
+Added Pin To Net: NetName=GND_mcu Pin=U?-J3-1
+Added Net: Name=GND_mcu
+Added Pin To Net: NetName=NetJ?_3 Pin=J?-3
+Added Pin To Net: NetName=NetJ?_3 Pin=Q?-3
+Added Net: Name=NetJ?_3
+Added Pin To Net: NetName=NetJ?_4 Pin=J?-4
+Added Pin To Net: NetName=NetJ?_4 Pin=Q?-3
+Added Net: Name=NetJ?_4
+Added Pin To Net: NetName=NetQ1_1 Pin=Q1-1
+Added Pin To Net: NetName=NetQ1_1 Pin=Q1-3
+Added Pin To Net: NetName=NetQ1_1 Pin=Q?-1
+Added Pin To Net: NetName=NetQ1_1 Pin=Q?-3
+Added Pin To Net: NetName=NetQ1_1 Pin=U?-J2-7
+Added Net: Name=NetQ1_1
+Added Pin To Net: NetName=NetQ?_1 Pin=Q?-1
+Added Pin To Net: NetName=NetQ?_1 Pin=U?-J2-5
+Added Net: Name=NetQ?_1
+Add Net: Net with name "NetQ?_1" already exists
+Added Pin To Net: NetName=NetQ?_2 Pin=Q?-2
+Added Pin To Net: NetName=NetQ?_2 Pin=Q?-2
+Added Pin To Net: NetName=NetQ?_2 Pin=Q?-2
+Added Net: Name=NetQ?_2
+Added Pin To Net: NetName=V_batt_mcu Pin=J?-1
+Added Pin To Net: NetName=V_batt_mcu Pin=Q1-2
+Added Net: Name=V_batt_mcu
+Added Pin To Net: NetName=V_mcu Pin=J?-1
+Added Pin To Net: NetName=V_mcu Pin=U?-J2-19
+Added Net: Name=V_mcu
+Added Member To Class: ClassName=Sheet1 Member=Component C? ELXZ630ELL101MJC5S
+Added Member To Class: ClassName=Sheet1 Member=Component IC? LM1458N
+Added Member To Class: ClassName=Sheet1 Member=Component J? 796683-4
+Added Member To Class: ClassName=Sheet1 Member=Component J? 1935161
+Added Member To Class: ClassName=Sheet1 Member=Component J? 282836-3
+Added Member To Class: ClassName=Sheet1 Member=Component Q1 FQP30N06L
+Added Member To Class: ClassName=Sheet1 Member=Component Q? FQP30N06L
+Added Member To Class: ClassName=Sheet1 Member=Component Q? FQP30N06L
+Added Member To Class: ClassName=Sheet1 Member=Component Q? FQP30N06L
+Added Member To Class: ClassName=Sheet1 Member=Component R? ROX1SJ1K8
+Added Member To Class: ClassName=Sheet1 Member=Component R? CFR0W4J0225A50
+Added Member To Class: ClassName=Sheet1 Member=Component R? CFR0W4J0225A50
+Added Member To Class: ClassName=Sheet1 Member=Component R? CFR0W4J0225A50
+Added Member To Class: ClassName=Sheet1 Member=Component U? ESP32-DEVKITC-32D
+Added Room: Name=Sheet1

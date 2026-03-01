@@ -1,0 +1,48 @@
+Removed Pin From Net: NetName=+5 Pin=J4-1
+Removed Pin From Net: NetName=+5 Pin=J?-1
+Added Component: Designator=C?(ECA-1HHG4R7I)
+Add component (AddParameter): Name = "ID"; Value = "ECA-1HHG4R7I"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Link"; Value = "https://www.digikey.com/en/products/detail/panasonic-electronic-components/ECA-1HHG4R7I/2688704"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "10uF, 50V"; VariantName = "[No Variations]"
+Added Component: Designator=C?(CAPRR254W50L508T317H508)
+Add component (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/SR201C104KARTR/Kyocera/view-part/?ref=eda"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "KYOCERA AVX"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "SR201C104KARTR"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/SR201C104KARTR/Kyocera/view-part/?ref=snap"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=D?(DO41-10)
+Add component (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/1N5819/STMicroelectronics/view-part/?ref=eda"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "STMicroelectronics"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "1N5819"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "DO-41 ON Semiconductor"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/1N5819/STMicroelectronics/view-part/?ref=snap"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Pin To Net: NetName=+5 Pin=C?-1
+Added Pin To Net: NetName=GND Pin=C?-1
+Added Pin To Net: NetName=GND Pin=C?-2
+Added Pin To Net: NetName=+5 Pin=D?-C
+Change Net Name : Old Net Name=+5 New Net Name=+5V protected
+Added Pin To Net: NetName=+5 Pin=C?-2
+Added Pin To Net: NetName=+5 Pin=D?-A
+Added Pin To Net: NetName=+5 Pin=J4-1
+Added Pin To Net: NetName=+5 Pin=J?-1
+Added Net: Name=+5
+Add Net: Net with name "NetJ?_02" already exists
+Add Net: Net with name "NetJ?_04" already exists
+Add Net: Net with name "NetJ?_05" already exists
+Add Net: Net with name "NetJ?_07" already exists
+Add Net: Net with name "NetJ?_08" already exists
+Add Net: Net with name "NetJ?_11" already exists
+Add Net: Net with name "NetJ?_12" already exists
+Add Net: Net with name "NetJ?_13" already exists
+Add Net: Net with name "NetJ?_14" already exists
+Add Net: Net with name "NetJ?_15" already exists
+Add Net: Net with name "NetJ?_16" already exists
+Add Net: Net with name "NetJ?_17" already exists
+Add Net: Net with name "NetJ?_18" already exists
+Added Member To Class: ClassName=Sheet1 Member=Component C? 10uF
+Added Member To Class: ClassName=Sheet1 Member=Component C? SR201C104KARTR
+Added Member To Class: ClassName=Sheet1 Member=Component D? 1N5819
+Added Member To Class: ClassName=Sheet1 Member=Component J? ESW-119-12-L-S
+Added Member To Class: ClassName=Sheet1 Member=Component J? EJ503A

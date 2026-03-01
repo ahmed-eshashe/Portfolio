@@ -1,0 +1,4 @@
+Added Pin To Net: NetName=GND_reg Pin=IC1-3
+Added Pin To Net: NetName=GND_reg Pin=IC1-5
+Added Member To Class: ClassName=Sheet1 Member=Component C2 ELXZ630ELL101MJC5S
+Added Room: Name=Sheet1

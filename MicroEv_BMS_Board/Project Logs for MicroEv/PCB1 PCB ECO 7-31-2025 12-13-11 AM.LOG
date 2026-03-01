@@ -1,0 +1,8 @@
+Change Component Comment : Designator=J2 Old Comment=282836-3 New Comment=Input_Battery
+Change Component Designator: OldDesignator=J1 NewDesignator=current_signal
+Change Component Designator: OldDesignator=J2 NewDesignator=Input_batt
+Change Component Designator: OldDesignator=J3 NewDesignator=batt_reg_in
+Change Component Designator: OldDesignator=J4 NewDesignator=batt_reg_out
+Change Component Designator: OldDesignator=J5 NewDesignator=voltage_signal
+Change Net Name : Old Net Name=NetIC2_6 New Net Name=Netcurrent_signal_1
+Added Room: Name=Sheet1

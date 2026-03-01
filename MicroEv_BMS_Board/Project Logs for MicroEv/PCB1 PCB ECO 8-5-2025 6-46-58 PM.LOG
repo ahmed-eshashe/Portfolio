@@ -1,0 +1,32 @@
+Removed Pin From Net: NetName=V_mcu_3.3V Pin=+3.3V_1-01
+Removed Pin From Net: NetName=V_mcu_3.3V Pin=+3.3V_1-02
+Removed Pin From Net: NetName=V_mcu_3.3V Pin=+3.3V_1-03
+Removed Pin From Net: NetName=V_mcu_3.3V Pin=+3.3V_1-04
+Removed Pin From Net: NetName=V_mcu_3.3V Pin=+3.3V_1-05
+Removed Pin From Net: NetName=V_mcu_3.3V Pin=+3.3V_1-06
+Removed Pin From Net: NetName=V_mcu_3.3V Pin=+3.3V_1-07
+Removed Pin From Net: NetName=V_mcu_3.3V Pin=+3.3V_1-08
+Removed Pin From Net: NetName=V_mcu_3.3V Pin=+3.3V_1-09
+Removed Pin From Net: NetName=V_mcu_3.3V Pin=+3.3V_1-10
+Removed Pin From Net: NetName=V_mcu_3.3V Pin=+3.3V_1-11
+Removed Pin From Net: NetName=V_mcu_3.3V Pin=+3.3V_1-12
+Removed Pin From Net: NetName=V_mcu_3.3V Pin=+3.3V_1-13
+Removed Pin From Net: NetName=V_mcu_3.3V Pin=+3.3V_1-14
+Removed Pin From Net: NetName=V_mcu_3.3V Pin=+3.3V_1-15
+Removed Pin From Net: NetName=V_mcu_3.3V Pin=+3.3V_1-16
+Removed Pin From Net: NetName=V_mcu_3.3V Pin=+3.3V_1-17
+Removed Pin From Net: NetName=V_mcu_3.3V Pin=+3.3V_1-18
+Removed Pin From Net: NetName=V_mcu_3.3V Pin=+3.3V_1-19
+Removed Member From Class: ClassName=Sheet1 Member=+3.3V_1
+Added Component: Designator=1(RESAD8600W85L4800D950)
+Add component (AddParameter): Name = "Arrow Part Number"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Arrow Price/Stock"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Datasheet Link"; Value = "https://componentsearchengine.com/Datasheets/1/SQP10AJB-2K4.pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer_Name"; Value = "KEMET"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer_Part_Number"; Value = "SQP10AJB-2K4"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Mouser Part Number"; Value = "603-SQP10AJB-2K4"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Mouser Price/Stock"; Value = "https://www.mouser.co.uk/ProductDetail/YAGEO/SQP10AJB-2K4?qs=yNCrj0CQcyKSoSRXfwUgVA%3D%3D"; VariantName = "[No Variations]"
+Added Pin To Net: NetName=Net1_1 Pin=1-1
+Added Pin To Net: NetName=V_bat_sens Pin=1-2
+Added Member To Class: ClassName=Sheet1 Member=Component 1 SQP10AJB-2K4
+Added Room: Name=Sheet1

@@ -1,0 +1,5 @@
+Removed Pin From Net: NetName=NC Pin=J1-3
+Added Pin To Net: NetName=NetJ1_1 Pin=J1-1
+Added Pin To Net: NetName=NetJ1_1 Pin=K?-NO
+Added Net: Name=NetJ1_1
+Added Room: Name=BSPD_task

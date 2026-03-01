@@ -1,0 +1,25 @@
+Net Status Report
+Filename     : E:\CURT\Formula Hardware's 24\BSPD\BSPD\sameh_bpsd_pcb.PcbDoc
+Date         : 11/20/2023
+Time         : 3:01:37 PM
+Time Elapsed : 00:00:00
+
+Nets, Layer, Length
+    +12, Signal Layers Only, 0mils
+    +5, Signal Layers Only, 0mils
+    CURRENT SENSOR SIGNAL, Signal Layers Only, 0mils
+    GND, Signal Layers Only, 0mils
+    NC, Signal Layers Only, 0mils
+    NetCURRENT POT_3, Signal Layers Only, 0mils
+    NetD1_K, Signal Layers Only, 0mils
+    NetD2_K, Signal Layers Only, 0mils
+    NetD4_A, Signal Layers Only, 0mils
+    NetP POT_3, Signal Layers Only, 0mils
+    NetQ1_2, Signal Layers Only, 0mils
+    NetR1_2, Signal Layers Only, 0mils
+    NetU1_1, Signal Layers Only, 0mils
+    NetU1_7, Signal Layers Only, 0mils
+    Net_1, Signal Layers Only, 0mils
+    Net_2, Signal Layers Only, 0mils
+    P SENSOR SIGNAL, Signal Layers Only, 0mils
+count : 17

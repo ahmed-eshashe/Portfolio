@@ -1,0 +1,68 @@
+Removed Pin From Net: NetName=+12 Pin=U3-1
+Removed Pin From Net: NetName=GND Pin=U3-2
+Removed Pin From Net: NetName=+5 Pin=U3-3
+Add Component: Footprint Not Found MY_E2.5-5mm
+Add Component: Footprint Not Found MY_TRIM3296W
+Add Component: Footprint Not Found MY_LED5MM
+Add Component: Footprint Not Found 691214110003
+Add Component: Footprint Not Found 691214110003
+Add Component: Footprint Not Found 691214110003
+Add Component: Footprint Not Found MY_TRIM3296W
+Add Component: Footprint Not Found MY_(0.25w)_0207_10
+Add Component: Footprint Not Found MY_(0.25w)_0207_10
+Add Component: Footprint Not Found MY_(0.25w)_0207_10
+Add Component: Footprint Not Found My_rel
+Added Component: Designator=U3(TO255P1040X460X1968-3)
+Add component (AddParameter): Name = "Availability"; Value = "In Stock"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/L7805CV/STMicroelectronics/view-part/?ref=eda"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "STMicroelectronics"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "L7805CV"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "TO-220-3 ON Semiconductor"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Price"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Purchase-URL"; Value = "https://pricing.snapeda.com/search/part/L7805CV/?ref=eda"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/L7805CV/STMicroelectronics/view-part/?ref=snap"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Add Pin To Net: Unknown Pin: Pin C1-+
+Add Pin To Net: Unknown Pin: Pin C1--
+Add Pin To Net: Unknown Pin: Pin CURRENT POT-1
+Add Pin To Net: Unknown Pin: Pin CURRENT POT-2
+Add Pin To Net: Unknown Pin: Pin CURRENT POT-3
+Add Pin To Net: Unknown Pin: Pin D2-A
+Add Pin To Net: Unknown Pin: Pin D2-K
+Add Pin To Net: Unknown Pin: Pin J?-1
+Add Pin To Net: Unknown Pin: Pin J?-1
+Add Pin To Net: Unknown Pin: Pin J?-1
+Add Pin To Net: Unknown Pin: Pin J?-2
+Add Pin To Net: Unknown Pin: Pin J?-2
+Add Pin To Net: Unknown Pin: Pin J?-2
+Add Pin To Net: Unknown Pin: Pin J?-3
+Add Pin To Net: Unknown Pin: Pin J?-3
+Add Pin To Net: Unknown Pin: Pin J?-3
+Add Pin To Net: Unknown Pin: Pin P POT-1
+Add Pin To Net: Unknown Pin: Pin P POT-2
+Add Pin To Net: Unknown Pin: Pin P POT-3
+Add Pin To Net: Unknown Pin: Pin R1-1
+Add Pin To Net: Unknown Pin: Pin R1-2
+Add Pin To Net: Unknown Pin: Pin R2-1
+Add Pin To Net: Unknown Pin: Pin R2-2
+Add Pin To Net: Unknown Pin: Pin R3-1
+Add Pin To Net: Unknown Pin: Pin R3-2
+Add Pin To Net: Unknown Pin: Pin RL1-1
+Add Pin To Net: Unknown Pin: Pin RL1-2
+Add Pin To Net: Unknown Pin: Pin RL1-3
+Add Pin To Net: Unknown Pin: Pin RL1-4
+Add Pin To Net: Unknown Pin: Pin RL1-5
+Added Pin To Net: NetName=+12 Pin=U3-1
+Added Pin To Net: NetName=GND Pin=U3-2
+Added Pin To Net: NetName=+5 Pin=U3-3
+Add Class Member: Failed to add class member : Component C1 1u
+Add Class Member: Failed to add class member : Component CURRENT POT 100K
+Add Class Member: Failed to add class member : Component D2 LED
+Add Class Member: Failed to add class member : Component J? PRESSURE SENSOR
+Add Class Member: Failed to add class member : Component J? CURRENT SENSOR
+Add Class Member: Failed to add class member : Component J? BSPD SDC RELAY
+Add Class Member: Failed to add class member : Component P POT 100K
+Add Class Member: Failed to add class member : Component R1 10K
+Add Class Member: Failed to add class member : Component R2 220
+Add Class Member: Failed to add class member : Component R3 220
+Add Class Member: Failed to add class member : Component RL1 TEXTELL-KBE-12V

@@ -1,0 +1,13 @@
+Output: NC Drill Files
+Type  : NC Drill
+From  : Project [esp_wl.PrjPcb]
+   Generated File[WL.TXT]
+   Generated File[WL-RectHoles.TXT]
+   Generated File[WL.LDP]
+   Generated File[WL.DRR]
+
+
+Files Generated   : 4
+Documents Printed : 0
+
+Finished Output Generation At 11:49:16 AM On 7/15/2025

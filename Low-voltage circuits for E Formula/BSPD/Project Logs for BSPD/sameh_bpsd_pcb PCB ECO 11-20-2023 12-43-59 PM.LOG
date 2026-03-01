@@ -1,0 +1,41 @@
+Add Component: Footprint Not Found MY_E2.5-5mm
+Add Component: Footprint Not Found 691214110003
+Add Component: Footprint Not Found 691214110003
+Add Component: Footprint Not Found 691214110003
+Add Component: Footprint Not Found 691214110003
+Add Component: Footprint Not Found RELAY_SRD-05VDC-SL-C
+Add Component: Footprint Not Found MY_(0.25w)_0207_10
+Add Component: Footprint Not Found MY_(0.25w)_0207_10
+Add Component: Footprint Not Found MY_(0.25w)_0207_10
+Add Pin To Net: Unknown Pin: Pin C1-+
+Add Pin To Net: Unknown Pin: Pin C1--
+Add Pin To Net: Unknown Pin: Pin J1-1
+Add Pin To Net: Unknown Pin: Pin J1-2
+Add Pin To Net: Unknown Pin: Pin J1-3
+Add Pin To Net: Unknown Pin: Pin J2-1
+Add Pin To Net: Unknown Pin: Pin J2-2
+Add Pin To Net: Unknown Pin: Pin J2-3
+Add Pin To Net: Unknown Pin: Pin J?-1
+Add Pin To Net: Unknown Pin: Pin J?-2
+Add Pin To Net: Unknown Pin: Pin J?-3
+Add Pin To Net: Unknown Pin: Pin K1-A1
+Add Pin To Net: Unknown Pin: Pin K1-A2
+Add Pin To Net: Unknown Pin: Pin K1-COM
+Add Pin To Net: Unknown Pin: Pin K1-NC
+Add Pin To Net: Unknown Pin: Pin R1-1
+Add Pin To Net: Unknown Pin: Pin R1-2
+Add Pin To Net: Unknown Pin: Pin R2-1
+Add Pin To Net: Unknown Pin: Pin R2-2
+Add Pin To Net: Unknown Pin: Pin R3-1
+Add Pin To Net: Unknown Pin: Pin R3-2
+Add Class Member: Failed to add class member : Component C1 1u
+Added Member To Class: ClassName=BSPD_task Member=Component D? 1N4007
+Add Class Member: Failed to add class member : Component J1 CURRENT SENSOR
+Add Class Member: Failed to add class member : Component J2 PRESSURE SENSOR
+Add Class Member: Failed to add class member : Component J? 691214110003
+Add Class Member: Failed to add class member : Component J? BSPD SDC RELAY
+Add Class Member: Failed to add class member : Component K1 SRD-05VDC-SL-C
+Add Class Member: Failed to add class member : Component R1 10K
+Add Class Member: Failed to add class member : Component R2 220
+Add Class Member: Failed to add class member : Component R3 220
+Added Room: Name=BSPD_task

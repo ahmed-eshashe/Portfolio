@@ -1,0 +1,62 @@
+Change Component Designator: OldDesignator=D? NewDesignator=D1
+Change Component Designator: OldDesignator=J? NewDesignator=J2
+Change Component Designator: OldDesignator=J? NewDesignator=J3
+Change Net Name : Old Net Name=NetJ?_01 New Net Name=NetJ3_01
+Change Net Name : Old Net Name=NetJ?_02 New Net Name=NetJ2_02
+Change Net Name : Old Net Name=NetJ?_03 New Net Name=NetJ2_03
+Change Net Name : Old Net Name=NetJ?_04 New Net Name=NetJ2_04
+Change Net Name : Old Net Name=NetJ?_05 New Net Name=NetJ2_05
+Change Net Name : Old Net Name=NetJ?_06 New Net Name=NetJ2_06
+Change Net Name : Old Net Name=NetJ?_07 New Net Name=NetJ2_07
+Change Net Name : Old Net Name=NetJ?_08 New Net Name=NetJ2_08
+Change Net Name : Old Net Name=NetJ?_09 New Net Name=NetJ3_09
+Change Net Name : Old Net Name=NetJ?_10 New Net Name=NetJ3_10
+Change Net Name : Old Net Name=NetJ?_11 New Net Name=NetJ2_11
+Change Net Name : Old Net Name=NetJ?_12 New Net Name=NetJ2_12
+Change Net Name : Old Net Name=NetJ?_13 New Net Name=NetJ2_13
+Change Net Name : Old Net Name=NetJ?_14 New Net Name=NetJ2_14
+Change Net Name : Old Net Name=NetJ?_15 New Net Name=NetJ2_15
+Change Net Name : Old Net Name=NetJ?_16 New Net Name=NetJ2_16
+Change Net Name : Old Net Name=NetJ?_17 New Net Name=NetJ2_17
+Change Net Name : Old Net Name=NetJ?_18 New Net Name=NetJ2_18
+Change Net Name : Old Net Name=NetJ?_19 New Net Name=NetJ3_19
+Added Pin To Net: NetName=NetJ3_02 Pin=J3-02
+Added Pin To Net: NetName=NetJ3_02 Pin=U1-J3-2
+Added Net: Name=NetJ3_02
+Added Pin To Net: NetName=NetJ3_04 Pin=J3-04
+Added Pin To Net: NetName=NetJ3_04 Pin=U1-J3-4
+Added Net: Name=NetJ3_04
+Added Pin To Net: NetName=NetJ3_05 Pin=J3-05
+Added Pin To Net: NetName=NetJ3_05 Pin=U1-J3-5
+Added Net: Name=NetJ3_05
+Added Pin To Net: NetName=NetJ3_07 Pin=J3-07
+Added Pin To Net: NetName=NetJ3_07 Pin=U1-J3-7
+Added Net: Name=NetJ3_07
+Added Pin To Net: NetName=NetJ3_08 Pin=J3-08
+Added Pin To Net: NetName=NetJ3_08 Pin=U1-J3-8
+Added Net: Name=NetJ3_08
+Added Pin To Net: NetName=NetJ3_11 Pin=J3-11
+Added Pin To Net: NetName=NetJ3_11 Pin=U1-J3-11
+Added Net: Name=NetJ3_11
+Added Pin To Net: NetName=NetJ3_12 Pin=J3-12
+Added Pin To Net: NetName=NetJ3_12 Pin=U1-J3-12
+Added Net: Name=NetJ3_12
+Added Pin To Net: NetName=NetJ3_13 Pin=J3-13
+Added Pin To Net: NetName=NetJ3_13 Pin=U1-J3-13
+Added Net: Name=NetJ3_13
+Added Pin To Net: NetName=NetJ3_14 Pin=J3-14
+Added Pin To Net: NetName=NetJ3_14 Pin=U1-J3-14
+Added Net: Name=NetJ3_14
+Added Pin To Net: NetName=NetJ3_15 Pin=J3-15
+Added Pin To Net: NetName=NetJ3_15 Pin=U1-J3-15
+Added Net: Name=NetJ3_15
+Added Pin To Net: NetName=NetJ3_16 Pin=J3-16
+Added Pin To Net: NetName=NetJ3_16 Pin=U1-J3-16
+Added Net: Name=NetJ3_16
+Added Pin To Net: NetName=NetJ3_17 Pin=J3-17
+Added Pin To Net: NetName=NetJ3_17 Pin=U1-J3-17
+Added Net: Name=NetJ3_17
+Added Pin To Net: NetName=NetJ3_18 Pin=J3-18
+Added Pin To Net: NetName=NetJ3_18 Pin=U1-J3-18
+Added Net: Name=NetJ3_18
+Added Member To Class: ClassName=WL Member=Component J2 ESW-119-12-L-S

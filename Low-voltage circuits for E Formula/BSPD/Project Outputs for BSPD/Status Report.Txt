@@ -1,0 +1,13 @@
+Output: NC Drill Files
+Type  : NC Drill
+From  : Project [BSPD.PrjPcb]
+   Generated File[sameh_bpsd_pcb.TXT]
+   Generated File[sameh_bpsd_pcb.DRL]
+   Generated File[sameh_bpsd_pcb.LDP]
+   Generated File[sameh_bpsd_pcb.DRR]
+
+
+Files Generated   : 4
+Documents Printed : 0
+
+Finished Output Generation At 5:20:24 PM On 12/23/2023

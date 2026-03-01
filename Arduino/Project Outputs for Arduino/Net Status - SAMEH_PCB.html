@@ -1,0 +1,590 @@
+<html>
+<head>
+<META http-equiv="Content-Type" content="text/html">
+<style type="text/css">
+		h1, h2, h3, h4, h5, h6 { 
+			font-family : segoe ui;
+			color : black;
+			background-color : #EDE7D9;
+			padding: 0.3em;
+		}
+
+		h1 {
+			font-size: 1.2em;
+		}		
+
+		h2 {
+			font-size: 1.2em;
+		}
+
+		body { 
+			font-family : segoe ui;
+		}
+
+		td, th {  
+			padding: 0.5em;
+			text-align : left;
+		}
+		th { 
+			background-color : #EEEEEE;
+		
+		}
+		th.column1, td.column1 { 
+			width : 50%; 
+		}
+
+        th.column2, td.column2 {
+            width : 25%;
+        }
+
+		table { 
+			width : 100%; 
+            font-size: 0.9em;
+		}
+		.front_matter, .front_matter_column1, .front_matter_column2, .front_matter_column3
+		{
+			left : 0;
+			top : 0;
+			padding: 0em;
+			padding-top : 0.1em;
+			border : 0px solid black;
+			width : 100%;
+			vertical-align: top;
+			text-align: left;
+		}
+
+		.front_matter_column1 {
+			width : 5em;
+			font-weight: bold;
+		}
+
+		.front_matter_column2 {
+			width: 0.1em;
+		}
+
+		.front_matter_column3 {
+			width : auto;
+		}
+
+		.total_column1, .total_column {
+			font-weight : bold;
+		}
+		.total_column1 {
+			text-align : left;
+		}
+		.warning, .error { 
+			color : red;
+			font-weight : bold;
+		}	
+		tr.onmouseout_odd { 
+			background-color : #white;
+		}
+		tr.onmouseout_even { 
+			background-color : #FAFAFA;
+		}
+		tr.onmouseover_odd, tr.onmouseover_even { 
+			background-color : #EEEEEE;
+		} 
+		a:link, a:visited, .q a:link,.q a:active,.q {
+			color: #21489e; 
+		}
+		a:link.callback, a:visited.callback { 
+			color: #21489e;
+		}
+		a:link.customize, a:visited.customize {
+			color: #C0C0C0;
+			position: absolute; 
+			right: 10px;
+		}	
+		p.contents_level1 {
+			font-weight : bold;
+			font-size : 110%;
+			margin : 0.5em;
+		}
+		p.contents_level2 {
+			position : relative;
+			left : 20px;
+			margin : 0.5em;
+		}
+	</style><script type="text/javascript">
+		function coordToMils(coord) {
+			var number = coord / 10000;
+			
+			if (number != number.toFixed(3))
+				number = number.toFixed(3);
+			
+			return number + 'mil'
+		}
+
+		function coordToMM(coord) {
+			var number = 0.0254 * coord / 10000;
+			
+			if (number != number.toFixed(4))
+				number = number.toFixed(4);
+			
+			return number + 'mm'
+		}
+	
+		function convertCoord(coordNode, units) {
+			for (var i = 0; i < coordNode.childNodes.length; i++) {
+				coordNode.removeChild(coordNode.childNodes[i]);		
+			}
+
+			var coord = coordNode.getAttribute('value');
+			if (coord != null) {
+				if (units == 'mm') {	
+					textNode = document.createTextNode(coordToMM(coord));
+					coordNode.appendChild(textNode);
+				} else if (units == 'mil') {
+					textNode = document.createTextNode(coordToMils(coord));		
+					coordNode.appendChild(textNode);	
+				}
+			}
+		}
+	
+		function convertUnits(unitNode, units) {
+			for (var i = 0; i < unitNode.childNodes.length; i++) {
+				unitNode.removeChild(unitNode.childNodes[i]);		
+			}
+		
+			textNode = document.createTextNode(units); 
+			unitNode.appendChild(textNode);
+		}
+	
+		function changeUnits(radio_input, units) {
+			if (radio_input.checked) {
+			
+				var elements = document.getElementsByName('coordinate');
+				if (elements) {
+					for (var i = 0; i < elements.length; i++) {
+						convertCoord(elements[i], units);
+					}
+				}
+	
+				var elements = document.getElementsByName('units');
+				if (elements) {
+					for (var i = 0; i < elements.length; i++) {
+						convertUnits(elements[i], units);
+					}
+				}
+			}
+		}	
+	</script><title>Net Status Report</title>
+</head>
+<body onload="document.getElementById('radio_mm').click()"><img ALT="Altium" src="
+			file://D:\Programs_C\Altium\Templates\AD_logo.png
+		"><a href="dxpprocess://Client:SetupPreferences?Server=PCB|PageName=Reports" class="customize"><acronym title="dxpprocess://Client:SetupPreferences?Server=PCB|PageName=Reports">customize</acronym></a><h1>Net Status Report</h1>
+<table class="front_matter">
+<tr class="front_matter">
+<td class="front_matter_column1">Date:</td>
+<td class="front_matter_column2"></td>
+<td class="front_matter_column3">4/28/2024</td>
+</tr>
+<tr class="front_matter">
+<td class="front_matter_column1">Time:</td>
+<td class="front_matter_column2"></td>
+<td class="front_matter_column3">7:02:53 PM</td>
+</tr>
+<tr class="front_matter">
+<td class="front_matter_column1">Elapsed Time:</td>
+<td class="front_matter_column2"></td>
+<td class="front_matter_column3">00:00:00</td>
+</tr>
+<tr class="front_matter">
+<td class="front_matter_column1">Filename:</td>
+<td class="front_matter_column2"></td>
+<td class="front_matter_column3"><a href="file:///E:\Science\Engineering\Electronics\Courses\Electronics Design Bootcamp\Arduino Project\Arduino\SAMEH_PCB.PcbDoc" class="file"><acronym title="E:\Science\Engineering\Electronics\Courses\Electronics Design Bootcamp\Arduino Project\Arduino\SAMEH_PCB.PcbDoc">E:\Science\Engineering\Electronics\Courses\Electronics Design Bootcamp\Arduino Project\Arduino\SAMEH_PCB.PcbDoc</acronym></a></td>
+</tr>
+<tr class="front_matter">
+<td class="front_matter_column1">Units:</td>
+<td class="front_matter_column2"></td>
+<td class="front_matter_column3">
+<form><input type="radio" name="radio_units" id="radio_mm" onclick="changeUnits(this, 'mm')">mm<input type="radio" name="radio_units" id="radio_mil" onclick="changeUnits(this, 'mil')">mils</form>
+</td>
+</tr>
+</table><a name="IDZJQXX5ZDU1IBKNBHSW4SESRBBPEG1QUSDD0TDNJ34RGQBUHV11SJ"><table>
+<tr>
+<th class="column1">Nets</th>
+<th class="column2">Layer</th>
+<th class="column3">Length</th>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=E:\Science\Engineering\Electronics\Courses\Electronics Design Bootcamp\Arduino Project\Arduino\SAMEH_PCB.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2679.072mil|Location2.X=3415.102mil|Location1.Y=1415.192mil|Location2.Y=2204.788mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=E:\Science\Engineering\Electronics\Courses\Electronics Design Bootcamp\Arduino Project\Arduino\SAMEH_PCB.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2679.072mil|Location2.X=3415.102mil|Location1.Y=1415.192mil|Location2.Y=2204.788mil|Absolute=True">+3V3</acronym></a></td>
+<td class="column2">Signal Layers Only</td>
+<td class="column3"><a name="coordinate" value="15172181">38.5373mm
+			</a></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=E:\Science\Engineering\Electronics\Courses\Electronics Design Bootcamp\Arduino Project\Arduino\SAMEH_PCB.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1836.552mil|Location2.X=4436.818mil|Location1.Y=1390.824mil|Location2.Y=3486.382mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=E:\Science\Engineering\Electronics\Courses\Electronics Design Bootcamp\Arduino Project\Arduino\SAMEH_PCB.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1836.552mil|Location2.X=4436.818mil|Location1.Y=1390.824mil|Location2.Y=3486.382mil|Absolute=True">4</acronym></a></td>
+<td class="column2">Signal Layers Only</td>
+<td class="column3"><a name="coordinate" value="11876041">30.1651mm
+			</a></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=E:\Science\Engineering\Electronics\Courses\Electronics Design Bootcamp\Arduino Project\Arduino\SAMEH_PCB.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1845.41mil|Location2.X=4436.818mil|Location1.Y=1391.189mil|Location2.Y=3264.872mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=E:\Science\Engineering\Electronics\Courses\Electronics Design Bootcamp\Arduino Project\Arduino\SAMEH_PCB.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1845.41mil|Location2.X=4436.818mil|Location1.Y=1391.189mil|Location2.Y=3264.872mil|Absolute=True">8</acronym></a></td>
+<td class="column2">Signal Layers Only</td>
+<td class="column3"><a name="coordinate" value="115520590">293.4223mm
+			</a></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=E:\Science\Engineering\Electronics\Courses\Electronics Design Bootcamp\Arduino Project\Arduino\SAMEH_PCB.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3827.792mil|Location2.X=4022.367mil|Location1.Y=1412.83mil|Location2.Y=1797.957mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=E:\Science\Engineering\Electronics\Courses\Electronics Design Bootcamp\Arduino Project\Arduino\SAMEH_PCB.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3827.792mil|Location2.X=4022.367mil|Location1.Y=1412.83mil|Location2.Y=1797.957mil|Absolute=True">AD_0</acronym></a></td>
+<td class="column2">Signal Layers Only</td>
+<td class="column3"><a name="coordinate" value="3664943">9.309mm
+			</a></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=E:\Science\Engineering\Electronics\Courses\Electronics Design Bootcamp\Arduino Project\Arduino\SAMEH_PCB.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3927.792mil|Location2.X=4122.367mil|Location1.Y=1412.83mil|Location2.Y=1797.957mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=E:\Science\Engineering\Electronics\Courses\Electronics Design Bootcamp\Arduino Project\Arduino\SAMEH_PCB.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3927.792mil|Location2.X=4122.367mil|Location1.Y=1412.83mil|Location2.Y=1797.957mil|Absolute=True">AD_1</acronym></a></td>
+<td class="column2">Signal Layers Only</td>
+<td class="column3"><a name="coordinate" value="3664943">9.309mm
+			</a></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=E:\Science\Engineering\Electronics\Courses\Electronics Design Bootcamp\Arduino Project\Arduino\SAMEH_PCB.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=4027.792mil|Location2.X=4222.367mil|Location1.Y=1412.83mil|Location2.Y=1797.957mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=E:\Science\Engineering\Electronics\Courses\Electronics Design Bootcamp\Arduino Project\Arduino\SAMEH_PCB.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=4027.792mil|Location2.X=4222.367mil|Location1.Y=1412.83mil|Location2.Y=1797.957mil|Absolute=True">AD_2</acronym></a></td>
+<td class="column2">Signal Layers Only</td>
+<td class="column3"><a name="coordinate" value="3664943">9.309mm
+			</a></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=E:\Science\Engineering\Electronics\Courses\Electronics Design Bootcamp\Arduino Project\Arduino\SAMEH_PCB.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=4127.792mil|Location2.X=4322.367mil|Location1.Y=1412.83mil|Location2.Y=1797.957mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=E:\Science\Engineering\Electronics\Courses\Electronics Design Bootcamp\Arduino Project\Arduino\SAMEH_PCB.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=4127.792mil|Location2.X=4322.367mil|Location1.Y=1412.83mil|Location2.Y=1797.957mil|Absolute=True">AD_3</acronym></a></td>
+<td class="column2">Signal Layers Only</td>
+<td class="column3"><a name="coordinate" value="3664943">9.309mm
+			</a></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=E:\Science\Engineering\Electronics\Courses\Electronics Design Bootcamp\Arduino Project\Arduino\SAMEH_PCB.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3295.922mil|Location2.X=4422.367mil|Location1.Y=1412.83mil|Location2.Y=3486.382mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=E:\Science\Engineering\Electronics\Courses\Electronics Design Bootcamp\Arduino Project\Arduino\SAMEH_PCB.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3295.922mil|Location2.X=4422.367mil|Location1.Y=1412.83mil|Location2.Y=3486.382mil|Absolute=True">AD_4</acronym></a></td>
+<td class="column2">Signal Layers Only</td>
+<td class="column3"><a name="coordinate" value="30032337">76.2821mm
+			</a></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=E:\Science\Engineering\Electronics\Courses\Electronics Design Bootcamp\Arduino Project\Arduino\SAMEH_PCB.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3395.922mil|Location2.X=4522.367mil|Location1.Y=1412.83mil|Location2.Y=3486.382mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=E:\Science\Engineering\Electronics\Courses\Electronics Design Bootcamp\Arduino Project\Arduino\SAMEH_PCB.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3395.922mil|Location2.X=4522.367mil|Location1.Y=1412.83mil|Location2.Y=3486.382mil|Absolute=True">AD_5</acronym></a></td>
+<td class="column2">Signal Layers Only</td>
+<td class="column3"><a name="coordinate" value="31180777">79.1992mm
+			</a></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=E:\Science\Engineering\Electronics\Courses\Electronics Design Bootcamp\Arduino Project\Arduino\SAMEH_PCB.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2985.63mil|Location2.X=3822.367mil|Location1.Y=1745.351mil|Location2.Y=3486.382mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=E:\Science\Engineering\Electronics\Courses\Electronics Design Bootcamp\Arduino Project\Arduino\SAMEH_PCB.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2985.63mil|Location2.X=3822.367mil|Location1.Y=1745.351mil|Location2.Y=3486.382mil|Absolute=True">AREF</acronym></a></td>
+<td class="column2">Signal Layers Only</td>
+<td class="column3"><a name="coordinate" value="26012540">66.0719mm
+			</a></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=E:\Science\Engineering\Electronics\Courses\Electronics Design Bootcamp\Arduino Project\Arduino\SAMEH_PCB.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2712.535mil|Location2.X=2966.599mil|Location1.Y=2129.366mil|Location2.Y=2230.378mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=E:\Science\Engineering\Electronics\Courses\Electronics Design Bootcamp\Arduino Project\Arduino\SAMEH_PCB.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2712.535mil|Location2.X=2966.599mil|Location1.Y=2129.366mil|Location2.Y=2230.378mil|Absolute=True">CMP</acronym></a></td>
+<td class="column2">Signal Layers Only</td>
+<td class="column3"><a name="coordinate" value="3312173">8.4129mm
+			</a></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=E:\Science\Engineering\Electronics\Courses\Electronics Design Bootcamp\Arduino Project\Arduino\SAMEH_PCB.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1975.705mil|Location2.X=2337.381mil|Location1.Y=2719.918mil|Location2.Y=3022.293mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=E:\Science\Engineering\Electronics\Courses\Electronics Design Bootcamp\Arduino Project\Arduino\SAMEH_PCB.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1975.705mil|Location2.X=2337.381mil|Location1.Y=2719.918mil|Location2.Y=3022.293mil|Absolute=True">D+</acronym></a></td>
+<td class="column2">Signal Layers Only</td>
+<td class="column3"><a name="coordinate" value="11479106">29.1569mm
+			</a></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=E:\Science\Engineering\Electronics\Courses\Electronics Design Bootcamp\Arduino Project\Arduino\SAMEH_PCB.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2054.445mil|Location2.X=2344.55mil|Location1.Y=2614.673mil|Location2.Y=3022.293mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=E:\Science\Engineering\Electronics\Courses\Electronics Design Bootcamp\Arduino Project\Arduino\SAMEH_PCB.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2054.445mil|Location2.X=2344.55mil|Location1.Y=2614.673mil|Location2.Y=3022.293mil|Absolute=True">D-</acronym></a></td>
+<td class="column2">Signal Layers Only</td>
+<td class="column3"><a name="coordinate" value="6928001">17.5971mm
+			</a></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=E:\Science\Engineering\Electronics\Courses\Electronics Design Bootcamp\Arduino Project\Arduino\SAMEH_PCB.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2449.15mil|Location2.X=2964.631mil|Location1.Y=2767.655mil|Location2.Y=3015.417mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=E:\Science\Engineering\Electronics\Courses\Electronics Design Bootcamp\Arduino Project\Arduino\SAMEH_PCB.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2449.15mil|Location2.X=2964.631mil|Location1.Y=2767.655mil|Location2.Y=3015.417mil|Absolute=True">DTR</acronym></a></td>
+<td class="column2">Signal Layers Only</td>
+<td class="column3"><a name="coordinate" value="11476579">29.1505mm
+			</a></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=E:\Science\Engineering\Electronics\Courses\Electronics Design Bootcamp\Arduino Project\Arduino\SAMEH_PCB.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2220.41mil|Location2.X=2775.653mil|Location1.Y=2153.48mil|Location2.Y=2379.985mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=E:\Science\Engineering\Electronics\Courses\Electronics Design Bootcamp\Arduino Project\Arduino\SAMEH_PCB.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2220.41mil|Location2.X=2775.653mil|Location1.Y=2153.48mil|Location2.Y=2379.985mil|Absolute=True">GATE_CMD</acronym></a></td>
+<td class="column2">Signal Layers Only</td>
+<td class="column3"><a name="coordinate" value="7739585">19.6585mm
+			</a></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=E:\Science\Engineering\Electronics\Courses\Electronics Design Bootcamp\Arduino Project\Arduino\SAMEH_PCB.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=4204.662mil|Location2.X=4422.367mil|Location1.Y=2057.871mil|Location2.Y=3486.382mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=E:\Science\Engineering\Electronics\Courses\Electronics Design Bootcamp\Arduino Project\Arduino\SAMEH_PCB.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=4204.662mil|Location2.X=4422.367mil|Location1.Y=2057.871mil|Location2.Y=3486.382mil|Absolute=True">IO_0</acronym></a></td>
+<td class="column2">Signal Layers Only</td>
+<td class="column3"><a name="coordinate" value="19472336">49.4597mm
+			</a></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=E:\Science\Engineering\Electronics\Courses\Electronics Design Bootcamp\Arduino Project\Arduino\SAMEH_PCB.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=4153.008mil|Location2.X=4322.367mil|Location1.Y=2057.871mil|Location2.Y=3486.382mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=E:\Science\Engineering\Electronics\Courses\Electronics Design Bootcamp\Arduino Project\Arduino\SAMEH_PCB.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=4153.008mil|Location2.X=4322.367mil|Location1.Y=2057.871mil|Location2.Y=3486.382mil|Absolute=True">IO_1</acronym></a></td>
+<td class="column2">Signal Layers Only</td>
+<td class="column3"><a name="coordinate" value="15223764">38.6684mm
+			</a></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=E:\Science\Engineering\Electronics\Courses\Electronics Design Bootcamp\Arduino Project\Arduino\SAMEH_PCB.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=4053.008mil|Location2.X=4222.367mil|Location1.Y=2057.871mil|Location2.Y=3486.382mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=E:\Science\Engineering\Electronics\Courses\Electronics Design Bootcamp\Arduino Project\Arduino\SAMEH_PCB.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=4053.008mil|Location2.X=4222.367mil|Location1.Y=2057.871mil|Location2.Y=3486.382mil|Absolute=True">IO_2</acronym></a></td>
+<td class="column2">Signal Layers Only</td>
+<td class="column3"><a name="coordinate" value="15910033">40.4115mm
+			</a></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=E:\Science\Engineering\Electronics\Courses\Electronics Design Bootcamp\Arduino Project\Arduino\SAMEH_PCB.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3953.008mil|Location2.X=4122.367mil|Location1.Y=2057.871mil|Location2.Y=3486.382mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=E:\Science\Engineering\Electronics\Courses\Electronics Design Bootcamp\Arduino Project\Arduino\SAMEH_PCB.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3953.008mil|Location2.X=4122.367mil|Location1.Y=2057.871mil|Location2.Y=3486.382mil|Absolute=True">IO_3</acronym></a></td>
+<td class="column2">Signal Layers Only</td>
+<td class="column3"><a name="coordinate" value="16438862">41.7547mm
+			</a></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=E:\Science\Engineering\Electronics\Courses\Electronics Design Bootcamp\Arduino Project\Arduino\SAMEH_PCB.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3853.008mil|Location2.X=4022.367mil|Location1.Y=2057.871mil|Location2.Y=3486.382mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=E:\Science\Engineering\Electronics\Courses\Electronics Design Bootcamp\Arduino Project\Arduino\SAMEH_PCB.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3853.008mil|Location2.X=4022.367mil|Location1.Y=2057.871mil|Location2.Y=3486.382mil|Absolute=True">IO_4</acronym></a></td>
+<td class="column2">Signal Layers Only</td>
+<td class="column3"><a name="coordinate" value="14058805">35.7094mm
+			</a></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=E:\Science\Engineering\Electronics\Courses\Electronics Design Bootcamp\Arduino Project\Arduino\SAMEH_PCB.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3469.761mil|Location2.X=3821.008mil|Location1.Y=2057.871mil|Location2.Y=3486.382mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=E:\Science\Engineering\Electronics\Courses\Electronics Design Bootcamp\Arduino Project\Arduino\SAMEH_PCB.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3469.761mil|Location2.X=3821.008mil|Location1.Y=2057.871mil|Location2.Y=3486.382mil|Absolute=True">IO_5</acronym></a></td>
+<td class="column2">Signal Layers Only</td>
+<td class="column3"><a name="coordinate" value="14812210">37.623mm
+			</a></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=E:\Science\Engineering\Electronics\Courses\Electronics Design Bootcamp\Arduino Project\Arduino\SAMEH_PCB.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3369.761mil|Location2.X=3721.008mil|Location1.Y=2057.871mil|Location2.Y=3486.382mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=E:\Science\Engineering\Electronics\Courses\Electronics Design Bootcamp\Arduino Project\Arduino\SAMEH_PCB.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3369.761mil|Location2.X=3721.008mil|Location1.Y=2057.871mil|Location2.Y=3486.382mil|Absolute=True">IO_6</acronym></a></td>
+<td class="column2">Signal Layers Only</td>
+<td class="column3"><a name="coordinate" value="14812209">37.623mm
+			</a></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=E:\Science\Engineering\Electronics\Courses\Electronics Design Bootcamp\Arduino Project\Arduino\SAMEH_PCB.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3269.761mil|Location2.X=3621.008mil|Location1.Y=2057.871mil|Location2.Y=3486.382mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=E:\Science\Engineering\Electronics\Courses\Electronics Design Bootcamp\Arduino Project\Arduino\SAMEH_PCB.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3269.761mil|Location2.X=3621.008mil|Location1.Y=2057.871mil|Location2.Y=3486.382mil|Absolute=True">IO_7</acronym></a></td>
+<td class="column2">Signal Layers Only</td>
+<td class="column3"><a name="coordinate" value="14812210">37.623mm
+			</a></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=E:\Science\Engineering\Electronics\Courses\Electronics Design Bootcamp\Arduino Project\Arduino\SAMEH_PCB.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2495.922mil|Location2.X=3222.367mil|Location1.Y=2057.871mil|Location2.Y=3486.382mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=E:\Science\Engineering\Electronics\Courses\Electronics Design Bootcamp\Arduino Project\Arduino\SAMEH_PCB.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2495.922mil|Location2.X=3222.367mil|Location1.Y=2057.871mil|Location2.Y=3486.382mil|Absolute=True">IO_8</acronym></a></td>
+<td class="column2">Signal Layers Only</td>
+<td class="column3"><a name="coordinate" value="20732082">52.6595mm
+			</a></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=E:\Science\Engineering\Electronics\Courses\Electronics Design Bootcamp\Arduino Project\Arduino\SAMEH_PCB.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2595.922mil|Location2.X=3222.367mil|Location1.Y=1745.351mil|Location2.Y=3486.382mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=E:\Science\Engineering\Electronics\Courses\Electronics Design Bootcamp\Arduino Project\Arduino\SAMEH_PCB.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2595.922mil|Location2.X=3222.367mil|Location1.Y=1745.351mil|Location2.Y=3486.382mil|Absolute=True">IO_9</acronym></a></td>
+<td class="column2">Signal Layers Only</td>
+<td class="column3"><a name="coordinate" value="22755511">57.799mm
+			</a></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=E:\Science\Engineering\Electronics\Courses\Electronics Design Bootcamp\Arduino Project\Arduino\SAMEH_PCB.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2539.307mil|Location2.X=2964.631mil|Location1.Y=2179.072mil|Location2.Y=3091.106mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=E:\Science\Engineering\Electronics\Courses\Electronics Design Bootcamp\Arduino Project\Arduino\SAMEH_PCB.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2539.307mil|Location2.X=2964.631mil|Location1.Y=2179.072mil|Location2.Y=3091.106mil|Absolute=True">L13</acronym></a></td>
+<td class="column2">Signal Layers Only</td>
+<td class="column3"><a name="coordinate" value="15901322">40.3894mm
+			</a></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=E:\Science\Engineering\Electronics\Courses\Electronics Design Bootcamp\Arduino Project\Arduino\SAMEH_PCB.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2642.654mil|Location2.X=4181.164mil|Location1.Y=2688.914mil|Location2.Y=3008.43mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=E:\Science\Engineering\Electronics\Courses\Electronics Design Bootcamp\Arduino Project\Arduino\SAMEH_PCB.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2642.654mil|Location2.X=4181.164mil|Location1.Y=2688.914mil|Location2.Y=3008.43mil|Absolute=True">M8RXD</acronym></a></td>
+<td class="column2">Signal Layers Only</td>
+<td class="column3"><a name="coordinate" value="23687659">60.1667mm
+			</a></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=E:\Science\Engineering\Electronics\Courses\Electronics Design Bootcamp\Arduino Project\Arduino\SAMEH_PCB.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2612.732mil|Location2.X=4181.164mil|Location1.Y=2589.11mil|Location2.Y=2977mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=E:\Science\Engineering\Electronics\Courses\Electronics Design Bootcamp\Arduino Project\Arduino\SAMEH_PCB.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2612.732mil|Location2.X=4181.164mil|Location1.Y=2589.11mil|Location2.Y=2977mil|Absolute=True">M8TXD</acronym></a></td>
+<td class="column2">Signal Layers Only</td>
+<td class="column3"><a name="coordinate" value="19637135">49.8783mm
+			</a></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=E:\Science\Engineering\Electronics\Courses\Electronics Design Bootcamp\Arduino Project\Arduino\SAMEH_PCB.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2704.796mil|Location2.X=3522.367mil|Location1.Y=1745.351mil|Location2.Y=3486.382mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=E:\Science\Engineering\Electronics\Courses\Electronics Design Bootcamp\Arduino Project\Arduino\SAMEH_PCB.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2704.796mil|Location2.X=3522.367mil|Location1.Y=1745.351mil|Location2.Y=3486.382mil|Absolute=True">MISO</acronym></a></td>
+<td class="column2">Signal Layers Only</td>
+<td class="column3"><a name="coordinate" value="35250515">89.5363mm
+			</a></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=E:\Science\Engineering\Electronics\Courses\Electronics Design Bootcamp\Arduino Project\Arduino\SAMEH_PCB.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2625.921mil|Location2.X=4536.818mil|Location1.Y=2483.11mil|Location2.Y=2884.906mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=E:\Science\Engineering\Electronics\Courses\Electronics Design Bootcamp\Arduino Project\Arduino\SAMEH_PCB.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2625.921mil|Location2.X=4536.818mil|Location1.Y=2483.11mil|Location2.Y=2884.906mil|Absolute=True">MISO_2</acronym></a></td>
+<td class="column2">Signal Layers Only</td>
+<td class="column3"><a name="coordinate" value="22376335">56.8359mm
+			</a></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=E:\Science\Engineering\Electronics\Courses\Electronics Design Bootcamp\Arduino Project\Arduino\SAMEH_PCB.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2604.796mil|Location2.X=3422.367mil|Location1.Y=1745.351mil|Location2.Y=3486.382mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=E:\Science\Engineering\Electronics\Courses\Electronics Design Bootcamp\Arduino Project\Arduino\SAMEH_PCB.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2604.796mil|Location2.X=3422.367mil|Location1.Y=1745.351mil|Location2.Y=3486.382mil|Absolute=True">MOSI</acronym></a></td>
+<td class="column2">Signal Layers Only</td>
+<td class="column3"><a name="coordinate" value="26495858">67.2995mm
+			</a></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=E:\Science\Engineering\Electronics\Courses\Electronics Design Bootcamp\Arduino Project\Arduino\SAMEH_PCB.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2642.654mil|Location2.X=4436.818mil|Location1.Y=2583.11mil|Location2.Y=2846.521mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=E:\Science\Engineering\Electronics\Courses\Electronics Design Bootcamp\Arduino Project\Arduino\SAMEH_PCB.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2642.654mil|Location2.X=4436.818mil|Location1.Y=2583.11mil|Location2.Y=2846.521mil|Absolute=True">MOSI_2</acronym></a></td>
+<td class="column2">Signal Layers Only</td>
+<td class="column3"><a name="coordinate" value="20090732">51.0305mm
+			</a></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=E:\Science\Engineering\Electronics\Courses\Electronics Design Bootcamp\Arduino Project\Arduino\SAMEH_PCB.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2161.355mil|Location2.X=2432.74mil|Location1.Y=2968.835mil|Location2.Y=3159.512mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=E:\Science\Engineering\Electronics\Courses\Electronics Design Bootcamp\Arduino Project\Arduino\SAMEH_PCB.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2161.355mil|Location2.X=2432.74mil|Location1.Y=2968.835mil|Location2.Y=3159.512mil|Absolute=True">NetC5_2</acronym></a></td>
+<td class="column2">Signal Layers Only</td>
+<td class="column3"><a name="coordinate" value="6625252">16.8281mm
+			</a></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=E:\Science\Engineering\Electronics\Courses\Electronics Design Bootcamp\Arduino Project\Arduino\SAMEH_PCB.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2113.126mil|Location2.X=2806.165mil|Location1.Y=1418.983mil|Location2.Y=2199.867mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=E:\Science\Engineering\Electronics\Courses\Electronics Design Bootcamp\Arduino Project\Arduino\SAMEH_PCB.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2113.126mil|Location2.X=2806.165mil|Location1.Y=1418.983mil|Location2.Y=2199.867mil|Absolute=True">NetD1_1</acronym></a></td>
+<td class="column2">Signal Layers Only</td>
+<td class="column3"><a name="coordinate" value="13751919">34.9299mm
+			</a></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=E:\Science\Engineering\Electronics\Courses\Electronics Design Bootcamp\Arduino Project\Arduino\SAMEH_PCB.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2606.236mil|Location2.X=2737.426mil|Location1.Y=2843.442mil|Location2.Y=3041.862mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=E:\Science\Engineering\Electronics\Courses\Electronics Design Bootcamp\Arduino Project\Arduino\SAMEH_PCB.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2606.236mil|Location2.X=2737.426mil|Location1.Y=2843.442mil|Location2.Y=3041.862mil|Absolute=True">PB_4</acronym></a></td>
+<td class="column2">Signal Layers Only</td>
+<td class="column3"><a name="coordinate" value="1985232">5.0425mm
+			</a></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=E:\Science\Engineering\Electronics\Courses\Electronics Design Bootcamp\Arduino Project\Arduino\SAMEH_PCB.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2586.55mil|Location2.X=2737.426mil|Location1.Y=2843.442mil|Location2.Y=3141.862mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=E:\Science\Engineering\Electronics\Courses\Electronics Design Bootcamp\Arduino Project\Arduino\SAMEH_PCB.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2586.55mil|Location2.X=2737.426mil|Location1.Y=2843.442mil|Location2.Y=3141.862mil|Absolute=True">PB_5</acronym></a></td>
+<td class="column2">Signal Layers Only</td>
+<td class="column3"><a name="coordinate" value="3073440">7.8065mm
+			</a></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=E:\Science\Engineering\Electronics\Courses\Electronics Design Bootcamp\Arduino Project\Arduino\SAMEH_PCB.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2559.426mil|Location2.X=2637.426mil|Location1.Y=2843.442mil|Location2.Y=3041.862mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=E:\Science\Engineering\Electronics\Courses\Electronics Design Bootcamp\Arduino Project\Arduino\SAMEH_PCB.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2559.426mil|Location2.X=2637.426mil|Location1.Y=2843.442mil|Location2.Y=3041.862mil|Absolute=True">PB_6</acronym></a></td>
+<td class="column2">Signal Layers Only</td>
+<td class="column3"><a name="coordinate" value="1664329">4.2274mm
+			</a></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=E:\Science\Engineering\Electronics\Courses\Electronics Design Bootcamp\Arduino Project\Arduino\SAMEH_PCB.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2547.18mil|Location2.X=2637.426mil|Location1.Y=2843.442mil|Location2.Y=3141.862mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=E:\Science\Engineering\Electronics\Courses\Electronics Design Bootcamp\Arduino Project\Arduino\SAMEH_PCB.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2547.18mil|Location2.X=2637.426mil|Location1.Y=2843.442mil|Location2.Y=3141.862mil|Absolute=True">PB_7</acronym></a></td>
+<td class="column2">Signal Layers Only</td>
+<td class="column3"><a name="coordinate" value="4612463">11.7157mm
+			</a></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=E:\Science\Engineering\Electronics\Courses\Electronics Design Bootcamp\Arduino Project\Arduino\SAMEH_PCB.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1949.878mil|Location2.X=2644.747mil|Location1.Y=1418.983mil|Location2.Y=1770.594mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=E:\Science\Engineering\Electronics\Courses\Electronics Design Bootcamp\Arduino Project\Arduino\SAMEH_PCB.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1949.878mil|Location2.X=2644.747mil|Location1.Y=1418.983mil|Location2.Y=1770.594mil|Absolute=True">PowerIn</acronym></a></td>
+<td class="column2">Signal Layers Only</td>
+<td class="column3"><a name="coordinate" value="6906455">17.5424mm
+			</a></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=E:\Science\Engineering\Electronics\Courses\Electronics Design Bootcamp\Arduino Project\Arduino\SAMEH_PCB.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2301.117mil|Location2.X=2491.204mil|Location1.Y=2719.918mil|Location2.Y=2767.782mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=E:\Science\Engineering\Electronics\Courses\Electronics Design Bootcamp\Arduino Project\Arduino\SAMEH_PCB.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2301.117mil|Location2.X=2491.204mil|Location1.Y=2719.918mil|Location2.Y=2767.782mil|Absolute=True">RD+</acronym></a></td>
+<td class="column2">Signal Layers Only</td>
+<td class="column3"><a name="coordinate" value="1582386">4.0193mm
+			</a></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=E:\Science\Engineering\Electronics\Courses\Electronics Design Bootcamp\Arduino Project\Arduino\SAMEH_PCB.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2234.189mil|Location2.X=2491.204mil|Location1.Y=2728.285mil|Location2.Y=2839.138mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=E:\Science\Engineering\Electronics\Courses\Electronics Design Bootcamp\Arduino Project\Arduino\SAMEH_PCB.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2234.189mil|Location2.X=2491.204mil|Location1.Y=2728.285mil|Location2.Y=2839.138mil|Absolute=True">RD-</acronym></a></td>
+<td class="column2">Signal Layers Only</td>
+<td class="column3"><a name="coordinate" value="3269142">8.3036mm
+			</a></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=E:\Science\Engineering\Electronics\Courses\Electronics Design Bootcamp\Arduino Project\Arduino\SAMEH_PCB.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2923.166mil|Location2.X=4522.367mil|Location1.Y=1645.063mil|Location2.Y=2271.937mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=E:\Science\Engineering\Electronics\Courses\Electronics Design Bootcamp\Arduino Project\Arduino\SAMEH_PCB.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2923.166mil|Location2.X=4522.367mil|Location1.Y=1645.063mil|Location2.Y=2271.937mil|Absolute=True">RN1D-2</acronym></a></td>
+<td class="column2">Signal Layers Only</td>
+<td class="column3"><a name="coordinate" value="24257501">61.6141mm
+			</a></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=E:\Science\Engineering\Electronics\Courses\Electronics Design Bootcamp\Arduino Project\Arduino\SAMEH_PCB.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2988.126mil|Location2.X=3031.559mil|Location1.Y=3066.374mil|Location2.Y=3200.851mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=E:\Science\Engineering\Electronics\Courses\Electronics Design Bootcamp\Arduino Project\Arduino\SAMEH_PCB.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2988.126mil|Location2.X=3031.559mil|Location1.Y=3066.374mil|Location2.Y=3200.851mil|Absolute=True">RN2A-2</acronym></a></td>
+<td class="column2">Signal Layers Only</td>
+<td class="column3"><a name="coordinate" value="905520">2.3mm
+			</a></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=E:\Science\Engineering\Electronics\Courses\Electronics Design Bootcamp\Arduino Project\Arduino\SAMEH_PCB.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2899.606mil|Location2.X=3031.559mil|Location1.Y=2704.661mil|Location2.Y=3059.61mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=E:\Science\Engineering\Electronics\Courses\Electronics Design Bootcamp\Arduino Project\Arduino\SAMEH_PCB.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2899.606mil|Location2.X=3031.559mil|Location1.Y=2704.661mil|Location2.Y=3059.61mil|Absolute=True">RN2B-2</acronym></a></td>
+<td class="column2">Signal Layers Only</td>
+<td class="column3"><a name="coordinate" value="4049972">10.2869mm
+			</a></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=E:\Science\Engineering\Electronics\Courses\Electronics Design Bootcamp\Arduino Project\Arduino\SAMEH_PCB.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2988.126mil|Location2.X=3031.559mil|Location1.Y=2822.771mil|Location2.Y=3028.114mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=E:\Science\Engineering\Electronics\Courses\Electronics Design Bootcamp\Arduino Project\Arduino\SAMEH_PCB.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2988.126mil|Location2.X=3031.559mil|Location1.Y=2822.771mil|Location2.Y=3028.114mil|Absolute=True">RN2C-2</acronym></a></td>
+<td class="column2">Signal Layers Only</td>
+<td class="column3"><a name="coordinate" value="1932778">4.9093mm
+			</a></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=E:\Science\Engineering\Electronics\Courses\Electronics Design Bootcamp\Arduino Project\Arduino\SAMEH_PCB.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=4137.731mil|Location2.X=4205.771mil|Location1.Y=3015.194mil|Location2.Y=3211.677mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=E:\Science\Engineering\Electronics\Courses\Electronics Design Bootcamp\Arduino Project\Arduino\SAMEH_PCB.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=4137.731mil|Location2.X=4205.771mil|Location1.Y=3015.194mil|Location2.Y=3211.677mil|Absolute=True">RN4C-2</acronym></a></td>
+<td class="column2">Signal Layers Only</td>
+<td class="column3"><a name="coordinate" value="1766367">4.4866mm
+			</a></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=E:\Science\Engineering\Electronics\Courses\Electronics Design Bootcamp\Arduino Project\Arduino\SAMEH_PCB.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2642.654mil|Location2.X=3017.843mil|Location1.Y=2704.661mil|Location2.Y=2767.779mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=E:\Science\Engineering\Electronics\Courses\Electronics Design Bootcamp\Arduino Project\Arduino\SAMEH_PCB.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2642.654mil|Location2.X=3017.843mil|Location1.Y=2704.661mil|Location2.Y=2767.779mil|Absolute=True">RXLED</acronym></a></td>
+<td class="column2">Signal Layers Only</td>
+<td class="column3"><a name="coordinate" value="3875372">9.8434mm
+			</a></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=E:\Science\Engineering\Electronics\Courses\Electronics Design Bootcamp\Arduino Project\Arduino\SAMEH_PCB.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1836.552mil|Location2.X=4226.441mil|Location1.Y=2670.213mil|Location2.Y=3504.001mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=E:\Science\Engineering\Electronics\Courses\Electronics Design Bootcamp\Arduino Project\Arduino\SAMEH_PCB.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1836.552mil|Location2.X=4226.441mil|Location1.Y=2670.213mil|Location2.Y=3504.001mil|Absolute=True">Reset</acronym></a></td>
+<td class="column2">Signal Layers Only</td>
+<td class="column3"><a name="coordinate" value="29744510">75.5511mm
+			</a></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=E:\Science\Engineering\Electronics\Courses\Electronics Design Bootcamp\Arduino Project\Arduino\SAMEH_PCB.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2447mil|Location2.X=3072.937mil|Location1.Y=2128mil|Location2.Y=2937mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=E:\Science\Engineering\Electronics\Courses\Electronics Design Bootcamp\Arduino Project\Arduino\SAMEH_PCB.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2447mil|Location2.X=3072.937mil|Location1.Y=2128mil|Location2.Y=2937mil|Absolute=True">Reset_2</acronym></a></td>
+<td class="column2">Signal Layers Only</td>
+<td class="column3"><a name="coordinate" value="16326883">41.4703mm
+			</a></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=E:\Science\Engineering\Electronics\Courses\Electronics Design Bootcamp\Arduino Project\Arduino\SAMEH_PCB.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2539.307mil|Location2.X=3622.367mil|Location1.Y=1745.351mil|Location2.Y=3486.382mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=E:\Science\Engineering\Electronics\Courses\Electronics Design Bootcamp\Arduino Project\Arduino\SAMEH_PCB.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2539.307mil|Location2.X=3622.367mil|Location1.Y=1745.351mil|Location2.Y=3486.382mil|Absolute=True">SCK</acronym></a></td>
+<td class="column2">Signal Layers Only</td>
+<td class="column3"><a name="coordinate" value="41941708">106.5319mm
+			</a></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=E:\Science\Engineering\Electronics\Courses\Electronics Design Bootcamp\Arduino Project\Arduino\SAMEH_PCB.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2642.654mil|Location2.X=4536.818mil|Location1.Y=2583.11mil|Location2.Y=2826.836mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=E:\Science\Engineering\Electronics\Courses\Electronics Design Bootcamp\Arduino Project\Arduino\SAMEH_PCB.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2642.654mil|Location2.X=4536.818mil|Location1.Y=2583.11mil|Location2.Y=2826.836mil|Absolute=True">SCK_2</acronym></a></td>
+<td class="column2">Signal Layers Only</td>
+<td class="column3"><a name="coordinate" value="20256447">51.4514mm
+			</a></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=E:\Science\Engineering\Electronics\Courses\Electronics Design Bootcamp\Arduino Project\Arduino\SAMEH_PCB.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2695.922mil|Location2.X=3322.367mil|Location1.Y=1745.351mil|Location2.Y=3486.382mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=E:\Science\Engineering\Electronics\Courses\Electronics Design Bootcamp\Arduino Project\Arduino\SAMEH_PCB.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2695.922mil|Location2.X=3322.367mil|Location1.Y=1745.351mil|Location2.Y=3486.382mil|Absolute=True">SS</acronym></a></td>
+<td class="column2">Signal Layers Only</td>
+<td class="column3"><a name="coordinate" value="23918285">60.7524mm
+			</a></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=E:\Science\Engineering\Electronics\Courses\Electronics Design Bootcamp\Arduino Project\Arduino\SAMEH_PCB.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2293.835mil|Location2.X=2491.204mil|Location1.Y=2787.34mil|Location2.Y=3040.452mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=E:\Science\Engineering\Electronics\Courses\Electronics Design Bootcamp\Arduino Project\Arduino\SAMEH_PCB.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2293.835mil|Location2.X=2491.204mil|Location1.Y=2787.34mil|Location2.Y=3040.452mil|Absolute=True">TP_VUCAP</acronym></a></td>
+<td class="column2">Signal Layers Only</td>
+<td class="column3"><a name="coordinate" value="2863118">7.2723mm
+			</a></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=E:\Science\Engineering\Electronics\Courses\Electronics Design Bootcamp\Arduino Project\Arduino\SAMEH_PCB.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2642.654mil|Location2.X=2956.756mil|Location1.Y=2728.285mil|Location2.Y=2885.889mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=E:\Science\Engineering\Electronics\Courses\Electronics Design Bootcamp\Arduino Project\Arduino\SAMEH_PCB.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2642.654mil|Location2.X=2956.756mil|Location1.Y=2728.285mil|Location2.Y=2885.889mil|Absolute=True">TXLED</acronym></a></td>
+<td class="column2">Signal Layers Only</td>
+<td class="column3"><a name="coordinate" value="3461797">8.793mm
+			</a></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=E:\Science\Engineering\Electronics\Courses\Electronics Design Bootcamp\Arduino Project\Arduino\SAMEH_PCB.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1975.705mil|Location2.X=2962.66mil|Location1.Y=2377.889mil|Location2.Y=3040.452mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=E:\Science\Engineering\Electronics\Courses\Electronics Design Bootcamp\Arduino Project\Arduino\SAMEH_PCB.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1975.705mil|Location2.X=2962.66mil|Location1.Y=2377.889mil|Location2.Y=3040.452mil|Absolute=True">UGND</acronym></a></td>
+<td class="column2">Signal Layers Only</td>
+<td class="column3"><a name="coordinate" value="24846666">63.1105mm
+			</a></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=E:\Science\Engineering\Electronics\Courses\Electronics Design Bootcamp\Arduino Project\Arduino\SAMEH_PCB.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2037.339mil|Location2.X=2491.204mil|Location1.Y=2334.582mil|Location2.Y=2728.412mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=E:\Science\Engineering\Electronics\Courses\Electronics Design Bootcamp\Arduino Project\Arduino\SAMEH_PCB.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2037.339mil|Location2.X=2491.204mil|Location1.Y=2334.582mil|Location2.Y=2728.412mil|Absolute=True">USBVCC</acronym></a></td>
+<td class="column2">Signal Layers Only</td>
+<td class="column3"><a name="coordinate" value="5510498">13.9967mm
+			</a></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=E:\Science\Engineering\Electronics\Courses\Electronics Design Bootcamp\Arduino Project\Arduino\SAMEH_PCB.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1829.269mil|Location2.X=2274.387mil|Location1.Y=2546.197mil|Location2.Y=3249.833mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=E:\Science\Engineering\Electronics\Courses\Electronics Design Bootcamp\Arduino Project\Arduino\SAMEH_PCB.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1829.269mil|Location2.X=2274.387mil|Location1.Y=2546.197mil|Location2.Y=3249.833mil|Absolute=True">USHIELD</acronym></a></td>
+<td class="column2">Signal Layers Only</td>
+<td class="column3"><a name="coordinate" value="16776208">42.6116mm
+			</a></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=E:\Science\Engineering\Electronics\Courses\Electronics Design Bootcamp\Arduino Project\Arduino\SAMEH_PCB.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2947.102mil|Location2.X=3033.528mil|Location1.Y=1415.192mil|Location2.Y=2154.098mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=E:\Science\Engineering\Electronics\Courses\Electronics Design Bootcamp\Arduino Project\Arduino\SAMEH_PCB.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2947.102mil|Location2.X=3033.528mil|Location1.Y=1415.192mil|Location2.Y=2154.098mil|Absolute=True">Vin</acronym></a></td>
+<td class="column2">Signal Layers Only</td>
+<td class="column3"><a name="coordinate" value="6977605">17.7231mm
+			</a></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=E:\Science\Engineering\Electronics\Courses\Electronics Design Bootcamp\Arduino Project\Arduino\SAMEH_PCB.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3651.512mil|Location2.X=3722.367mil|Location1.Y=2057.871mil|Location2.Y=2318.96mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=E:\Science\Engineering\Electronics\Courses\Electronics Design Bootcamp\Arduino Project\Arduino\SAMEH_PCB.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3651.512mil|Location2.X=3722.367mil|Location1.Y=2057.871mil|Location2.Y=2318.96mil|Absolute=True">XTAL_1</acronym></a></td>
+<td class="column2">Signal Layers Only</td>
+<td class="column3"><a name="coordinate" value="2111953">5.3644mm
+			</a></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=E:\Science\Engineering\Electronics\Courses\Electronics Design Bootcamp\Arduino Project\Arduino\SAMEH_PCB.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2488.124mil|Location2.X=2916.937mil|Location1.Y=2348.063mil|Location2.Y=2691.992mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=E:\Science\Engineering\Electronics\Courses\Electronics Design Bootcamp\Arduino Project\Arduino\SAMEH_PCB.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2488.124mil|Location2.X=2916.937mil|Location1.Y=2348.063mil|Location2.Y=2691.992mil|Absolute=True">XTAL_1_2</acronym></a></td>
+<td class="column2">Signal Layers Only</td>
+<td class="column3"><a name="coordinate" value="10256008">26.0503mm
+			</a></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=E:\Science\Engineering\Electronics\Courses\Electronics Design Bootcamp\Arduino Project\Arduino\SAMEH_PCB.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3569.761mil|Location2.X=3631.952mil|Location1.Y=2057.871mil|Location2.Y=2318.96mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=E:\Science\Engineering\Electronics\Courses\Electronics Design Bootcamp\Arduino Project\Arduino\SAMEH_PCB.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3569.761mil|Location2.X=3631.952mil|Location1.Y=2057.871mil|Location2.Y=2318.96mil|Absolute=True">XTAL_2</acronym></a></td>
+<td class="column2">Signal Layers Only</td>
+<td class="column3"><a name="coordinate" value="2076065">5.2732mm
+			</a></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=E:\Science\Engineering\Electronics\Courses\Electronics Design Bootcamp\Arduino Project\Arduino\SAMEH_PCB.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2507.811mil|Location2.X=2722.505mil|Location1.Y=2373.952mil|Location2.Y=2691.992mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=E:\Science\Engineering\Electronics\Courses\Electronics Design Bootcamp\Arduino Project\Arduino\SAMEH_PCB.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2507.811mil|Location2.X=2722.505mil|Location1.Y=2373.952mil|Location2.Y=2691.992mil|Absolute=True">XTAL_2_2</acronym></a></td>
+<td class="column2">Signal Layers Only</td>
+<td class="column3"><a name="coordinate" value="4839833">12.2932mm
+			</a></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=E:\Science\Engineering\Electronics\Courses\Electronics Design Bootcamp\Arduino Project\Arduino\SAMEH_PCB.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1871.985mil|Location2.X=2118.783mil|Location1.Y=2334.582mil|Location2.Y=2923.867mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=E:\Science\Engineering\Electronics\Courses\Electronics Design Bootcamp\Arduino Project\Arduino\SAMEH_PCB.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1871.985mil|Location2.X=2118.783mil|Location1.Y=2334.582mil|Location2.Y=2923.867mil|Absolute=True">XUSB</acronym></a></td>
+<td class="column2">Signal Layers Only</td>
+<td class="column3"><a name="coordinate" value="7059650">17.9315mm
+			</a></td>
+</tr>
+</table></a><hr color="#EEEEEE"><a href="#top" style="font-size: 0.9em">Back to top</a><br><br></body>
+</html>

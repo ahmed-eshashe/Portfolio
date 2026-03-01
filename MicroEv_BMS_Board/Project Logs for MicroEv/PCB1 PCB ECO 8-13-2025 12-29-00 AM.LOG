@@ -1,0 +1,2 @@
+Added Pin To Net: NetName=GND Pin=Temperature-2
+Added Pin To Net: NetName=V_mcu Pin=Temperature-3

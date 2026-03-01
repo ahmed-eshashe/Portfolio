@@ -1,0 +1,8 @@
+Added Component: Designator=J?(1935161)
+Add component (AddParameter): Name = "DigiKey Link"; Value = "https://www.digikey.com/en/products/detail/phoenix-contact/1935161/568614?s=N4IgTCBcDaIIwE4DMBWOA2OACEBdAvkA"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "2 Screw Terminals"; VariantName = "[No Variations]"
+Added Pin To Net: NetName=V_regulated Pin=J?-1
+Added Pin To Net: NetName=GND_reg Pin=J?-2
+Added Member To Class: ClassName=Sheet1 Member=Component IC1 LM2576HVT-5.0_LF03
+Added Member To Class: ClassName=Sheet1 Member=Component J? 1935161
+Added Room: Name=Sheet1

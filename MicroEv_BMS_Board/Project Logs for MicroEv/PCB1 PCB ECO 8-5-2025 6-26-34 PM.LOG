@@ -1,0 +1,9 @@
+Added Component: Designator=R?(RESAD5460W80L4800D950)
+Add component (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/SQP10AJB-10R/Yageo/view-part/?ref=eda"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "Yageo"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "SQP10AJB-10R"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "Axial Yageo"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/SQP10AJB-10R/Yageo/view-part/?ref=snap"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Member To Class: ClassName=Sheet1 Member=Component R? SQP10AJB-10R
+Added Room: Name=Sheet1
