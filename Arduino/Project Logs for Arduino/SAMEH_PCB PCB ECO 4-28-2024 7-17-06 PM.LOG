@@ -1,9 +1,0 @@
-Added Pin To Net: NetName=4 Pin=U3-3
-Add Net: Net with name "Reset_2" already exists
-Add Net: Net with name "Reset" already exists
-Added Room: Name=U_ATMEGA16U2-MUR
-Added Room: Name=U_ATMEGA328P-PU
-Added Room: Name=U_connectors
-Added Room: Name=U_LEDs
-Added Room: Name=U_Power
-Added Room: Name=U_Resistor Arrays
